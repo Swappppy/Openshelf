@@ -18,6 +18,7 @@ import 'app_localizations_pt.dart';
 import 'app_localizations_ro.dart';
 import 'app_localizations_ru.dart';
 import 'app_localizations_tr.dart';
+import 'app_localizations_zh.dart';
 
 // ignore_for_file: type=lint
 
@@ -119,6 +120,7 @@ abstract class AppLocalizations {
     Locale('ro'),
     Locale('ru'),
     Locale('tr'),
+    Locale('zh'),
   ];
 
   /// Nombre de la aplicación
@@ -4148,6 +4150,7 @@ class _AppLocalizationsDelegate
     'ro',
     'ru',
     'tr',
+    'zh',
   ].contains(locale.languageCode);
 
   @override
@@ -4195,6 +4198,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsRu();
     case 'tr':
       return AppLocalizationsTr();
+    case 'zh':
+      return AppLocalizationsZh();
   }
 
   throw FlutterError(

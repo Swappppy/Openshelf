@@ -9,2244 +9,2137 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'Openshelf';
+  String get appTitle => '';
 
   @override
   String errorPrefix(String message) {
-    return 'Error: $message';
+    return '';
   }
 
   @override
   String errorGeneric(String error) {
-    return 'Error: $error';
+    return '';
   }
 
   @override
   String criticalStartError(String error) {
-    return 'Error al iniciar la aplicación: $error';
+    return '';
   }
 
   @override
-  String get navLibrary => 'Biblioteca';
+  String get navLibrary => '';
 
   @override
-  String get navShelves => 'Estanterías';
+  String get navShelves => '';
 
   @override
-  String get navStats => 'Estadísticas';
+  String get navStats => '';
 
   @override
-  String get libraryTitle => 'Biblioteca';
+  String get libraryTitle => '';
 
   @override
-  String get libraryEmpty => 'Tu biblioteca está vacía';
+  String get libraryEmpty => '';
 
   @override
-  String get libraryEmptyHint => '¿Cuál será tu primer libro?';
+  String get libraryEmptyHint => '';
 
   @override
-  String get libraryAddFirstBook => 'Añadir primer libro';
+  String get libraryAddFirstBook => '';
 
   @override
-  String get libraryNoResults => 'Sin resultados';
+  String get libraryNoResults => '';
 
   @override
-  String get libraryNoResultsHint => 'Prueba con otros filtros';
+  String get libraryNoResultsHint => '';
 
   @override
-  String get addBook => 'Añadir libro';
+  String get addBook => '';
 
   @override
-  String get displaySettings => 'Mostrar en la biblioteca';
+  String get displaySettings => '';
 
   @override
-  String get displaySettingsDragHint => 'Arrastra para reordenar';
+  String get displaySettingsDragHint => '';
 
   @override
-  String get settingsButton => 'Ajustes';
+  String get settingsButton => '';
 
   @override
-  String get fieldAuthor => 'Autor';
+  String get fieldAuthor => '';
 
   @override
-  String get fieldPublisher => 'Editorial';
+  String get fieldPublisher => '';
 
   @override
-  String get fieldYear => 'Año de publicación';
+  String get fieldYear => '';
 
   @override
-  String get fieldRating => 'Valoración';
+  String get fieldRating => '';
 
   @override
-  String get fieldTags => 'Etiquetas';
+  String get fieldTags => '';
 
   @override
-  String get fieldReadingProgress => 'Progreso de lectura';
+  String get fieldReadingProgress => '';
 
   @override
-  String get fieldStatusChip => 'Chip de estado';
+  String get fieldStatusChip => '';
 
   @override
-  String get searchHint => 'Buscar por título...';
+  String get searchHint => '';
 
   @override
-  String get filterAuthor => 'Autor';
+  String get filterAuthor => '';
 
   @override
-  String get filterIsbn => 'ISBN';
+  String get filterIsbn => '';
 
   @override
-  String get filterPublisher => 'Editorial';
+  String get filterPublisher => '';
 
   @override
-  String get filterCollection => 'Colección';
+  String get filterCollection => '';
 
   @override
-  String get filterImprintLabel => 'Sello editorial';
+  String get filterImprintLabel => '';
 
   @override
   String imprintBookCount(int count) {
-    return '$count libros';
+    return '';
   }
 
   @override
-  String get filterTagsLabel => 'Categorías';
+  String get filterTagsLabel => '';
 
   @override
-  String get done => 'Hecho';
+  String get done => '';
 
   @override
-  String get loading => 'Cargando...';
+  String get loading => '';
 
   @override
-  String get loadingImport => 'Importando libros, por favor espera...';
+  String get loadingImport => '';
 
   @override
-  String get loadingExport => 'Exportando libros, por favor espera...';
+  String get loadingExport => '';
 
   @override
-  String get exportProgressData => 'Exportando datos...';
+  String get exportProgressData => '';
 
   @override
-  String get exportProgressMedia => 'Preparando archivos multimedia...';
+  String get exportProgressMedia => '';
 
   @override
-  String get exportProgressCompress => 'Comprimiendo copia de seguridad...';
+  String get exportProgressCompress => '';
 
   @override
-  String get exportProgressFinalize => 'Abriendo menú de compartir...';
+  String get exportProgressFinalize => '';
 
   @override
   String exportSaveSuccess(String path) {
-    return 'Copia de seguridad guardada en $path';
+    return '';
   }
 
   @override
-  String get cancel => 'Cancelar';
+  String get cancel => '';
 
   @override
-  String get save => 'Guardar';
+  String get save => '';
 
   @override
-  String get delete => 'Eliminar';
+  String get delete => '';
 
   @override
-  String get create => 'Crear';
+  String get create => '';
 
   @override
-  String get edit => 'Editar';
+  String get edit => '';
 
   @override
-  String get duplicate => 'Duplicar';
+  String get duplicate => '';
 
   @override
-  String get photo => 'Foto';
+  String get photo => '';
 
   @override
-  String get url => 'URL';
+  String get url => '';
 
   @override
-  String get download => 'Descargar';
+  String get download => '';
 
   @override
-  String get retry => 'Reintentar';
+  String get retry => '';
 
   @override
-  String get share => 'Compartir';
+  String get share => '';
 
   @override
-  String get saveToDevice => 'Guardar en dispositivo';
+  String get saveToDevice => '';
 
   @override
-  String get addBookModalTitle => 'Añadir libro';
+  String get addBookModalTitle => '';
 
   @override
-  String get addBookModalSubtitle => 'Elige cómo quieres añadir tu libro';
+  String get addBookModalSubtitle => '';
 
   @override
-  String get addManually => 'Añadir manualmente';
+  String get addManually => '';
 
   @override
-  String get addManuallySubtitle => 'Rellena los datos tú mismo';
+  String get addManuallySubtitle => '';
 
   @override
-  String get searchBook => 'Buscar libro';
+  String get searchBook => '';
 
   @override
-  String get searchBookSubtitle => 'Por título, autor o ISBN';
+  String get searchBookSubtitle => '';
 
   @override
-  String get scanBarcode => 'Escanear código de barras';
+  String get scanBarcode => '';
 
   @override
-  String get scanBarcodeSubtitle => 'Apunta la cámara al ISBN';
+  String get scanBarcodeSubtitle => '';
 
   @override
-  String get scanIsbnText => 'Escanear número ISBN';
+  String get scanIsbnText => '';
 
   @override
-  String get scanIsbnTextSubtitle => 'Apunta al número impreso';
+  String get scanIsbnTextSubtitle => '';
 
   @override
-  String get scanIsbnSelect => 'Toca un ISBN para seleccionarlo';
+  String get scanIsbnSelect => '';
 
   @override
-  String get scanOcrHoldMessage => 'Mantén la imagen unos segundos...';
+  String get scanOcrHoldMessage => '';
 
   @override
-  String get scanBarcodePermission =>
-      'Se requiere permiso de cámara para escanear códigos';
+  String get scanBarcodePermission => '';
 
   @override
-  String get scanBatch => 'Escanear en lote';
+  String get scanBatch => '';
 
   @override
-  String get scanBatchSubtitle => 'Escanea varios libros seguidos';
+  String get scanBatchSubtitle => '';
 
   @override
-  String get searchHistoryTitle => 'Historial de búsquedas y escaneos';
+  String get searchHistoryTitle => '';
 
   @override
-  String get searchHistorySubtitle =>
-      'Ver búsquedas pasadas y escaneos fallidos u offline';
+  String get searchHistorySubtitle => '';
 
   @override
-  String get searchHistoryEmpty =>
-      'No hay historial de búsquedas o escaneos aún';
+  String get searchHistoryEmpty => '';
 
   @override
-  String get searchHistoryClear => 'Borrar historial';
+  String get searchHistoryClear => '';
 
   @override
-  String get searchHistoryTypeBarcode => 'Escaneo de código de barras';
+  String get searchHistoryTypeBarcode => '';
 
   @override
-  String get searchHistoryTypeBatch => 'Escaneo en lote';
+  String get searchHistoryTypeBatch => '';
 
   @override
-  String get searchHistoryTypeText => 'Búsqueda de texto';
+  String get searchHistoryTypeText => '';
 
   @override
-  String get searchHistoryStatusSuccess => 'ÉXITO';
+  String get searchHistoryStatusSuccess => '';
 
   @override
-  String get searchHistoryStatusFailed => 'FALLIDO';
+  String get searchHistoryStatusFailed => '';
 
   @override
-  String get searchHistoryStatusPending => 'PENDIENTE';
+  String get searchHistoryStatusPending => '';
 
   @override
-  String get searchHistorySaved => 'Guardado en el historial';
+  String get searchHistorySaved => '';
 
   @override
-  String get scanModeBarcode => 'Código de barras';
+  String get scanModeBarcode => '';
 
   @override
-  String get scanModeIsbn => 'Número ISBN';
+  String get scanModeIsbn => '';
 
   @override
-  String get bookFormNewTitle => 'Nuevo libro';
+  String get bookFormNewTitle => '';
 
   @override
-  String get bookFormEditTitle => 'Editar libro';
+  String get bookFormEditTitle => '';
 
   @override
-  String get tabMain => 'Principal';
+  String get tabMain => '';
 
   @override
-  String get tabDetails => 'Detalles';
+  String get tabDetails => '';
 
   @override
-  String get fieldTitle => 'Título';
+  String get fieldTitle => '';
 
   @override
-  String get fieldSubtitle => 'Subtítulo';
+  String get fieldSubtitle => '';
 
   @override
-  String get fieldDescription => 'Sinopsis';
+  String get fieldDescription => '';
 
   @override
-  String get fieldIsbn => 'ISBN';
+  String get fieldIsbn => '';
 
   @override
-  String get fieldLanguage => 'Idioma';
+  String get fieldLanguage => '';
 
   @override
-  String get fieldIsTranslation => '¿Es una traducción?';
+  String get fieldIsTranslation => '';
 
   @override
-  String get fieldOriginalTitle => 'Título original';
+  String get fieldOriginalTitle => '';
 
   @override
-  String get fieldOriginalLanguage => 'Idioma original';
+  String get fieldOriginalLanguage => '';
 
   @override
-  String get fieldTranslator => 'Traductor';
+  String get fieldTranslator => '';
 
   @override
-  String get fieldReads => 'Lecturas';
+  String get fieldReads => '';
 
   @override
-  String get fieldCopies => 'Copias';
+  String get fieldCopies => '';
 
   @override
-  String get fieldTotalPages => 'Páginas totales';
+  String get fieldTotalPages => '';
 
   @override
-  String get fieldTotalBooks => 'Libros totales';
+  String get fieldTotalBooks => '';
 
   @override
-  String get fieldCurrentPage => 'Página actual';
+  String get fieldCurrentPage => '';
 
   @override
-  String get fieldNotes => 'Notas';
+  String get fieldNotes => '';
 
   @override
-  String get fieldCollection => 'Colección / Serie';
+  String get fieldCollection => '';
 
   @override
-  String get fieldCollectionNumber => 'Número en la colección';
+  String get fieldCollectionNumber => '';
 
   @override
-  String get sectionBasicInfo => 'Información básica';
+  String get sectionBasicInfo => '';
 
   @override
-  String get sectionCategories => 'Categorías';
+  String get sectionCategories => '';
 
   @override
-  String get sectionReadingStatus => 'Estado de lectura';
+  String get sectionReadingStatus => '';
 
   @override
-  String get sectionFormat => 'Formato';
+  String get sectionFormat => '';
 
   @override
-  String get sectionRating => 'Valoración';
+  String get sectionRating => '';
 
   @override
-  String get sectionImprint => 'Sello editorial';
+  String get sectionImprint => '';
 
   @override
-  String get coverPickPhoto => 'Foto';
+  String get coverPickPhoto => '';
 
   @override
-  String get coverPickUrl => 'URL';
+  String get coverPickUrl => '';
 
   @override
-  String get coverSearch => 'Buscar';
+  String get coverSearch => '';
 
   @override
-  String get coverUrlDialogTitle => 'URL de la portada';
+  String get coverUrlDialogTitle => '';
 
   @override
-  String get coverUrlHint => 'https://ejemplo.com/portada.jpg';
+  String get coverUrlHint => '';
 
   @override
-  String get coverDownloadError => 'No se pudo descargar la imagen';
+  String get coverDownloadError => '';
 
   @override
-  String get imageProcessError => 'No se pudo procesar la imagen';
+  String get imageProcessError => '';
 
   @override
-  String get imageProcessing => 'Procesando imagen...';
+  String get imageProcessing => '';
 
   @override
-  String get imagePreparing => 'Preparando imagen...';
+  String get imagePreparing => '';
 
   @override
-  String get imageOptimizing => 'Optimizando imagen...';
+  String get imageOptimizing => '';
 
   @override
-  String get cropCoverTitle => 'Recortar portada';
+  String get cropCoverTitle => '';
 
   @override
-  String get cropImprintTitle => 'Recortar sello';
+  String get cropImprintTitle => '';
 
   @override
-  String get tagSearchOrCreate => 'Buscar o crear categoría';
+  String get tagSearchOrCreate => '';
 
   @override
-  String get tagCreateHint => 'Escribe y pulsa Enter para añadir o crear';
+  String get tagCreateHint => '';
 
   @override
-  String get tagNoCategories => 'No hay categorías creadas todavía';
+  String get tagNoCategories => '';
 
   @override
-  String get imprintSearch => 'Buscar sello editorial';
+  String get imprintSearch => '';
 
   @override
-  String get requiredField => 'Campo obligatorio';
+  String get requiredField => '';
 
   @override
-  String get statusWantToRead => 'Por leer';
+  String get statusWantToRead => '';
 
   @override
-  String get statusReading => 'Leyendo';
+  String get statusReading => '';
 
   @override
-  String get statusRead => 'Leído';
+  String get statusRead => '';
 
   @override
-  String get statusAbandoned => 'Abandonado';
+  String get statusAbandoned => '';
 
   @override
-  String get statusPaused => 'Pausado';
+  String get statusPaused => '';
 
   @override
-  String get ownershipStatusBought => 'Comprado';
+  String get ownershipStatusBought => '';
 
   @override
-  String get ownershipStatusGifted => 'Regalado';
+  String get ownershipStatusGifted => '';
 
   @override
-  String get ownershipStatusBorrowed => 'Prestado';
+  String get ownershipStatusBorrowed => '';
 
   @override
-  String get ownershipStatusReturned => 'Devuelto';
+  String get ownershipStatusReturned => '';
 
   @override
-  String get ownershipStatusSold => 'Vendido';
+  String get ownershipStatusSold => '';
 
   @override
-  String get ownershipStatusOther => 'Otro';
+  String get ownershipStatusOther => '';
 
   @override
-  String get formatPaperback => 'Tapa blanda';
+  String get formatPaperback => '';
 
   @override
-  String get formatHardcover => 'Tapa dura';
+  String get formatHardcover => '';
 
   @override
-  String get formatLeatherbound => 'Piel';
+  String get formatLeatherbound => '';
 
   @override
-  String get formatRustic => 'Rústica';
+  String get formatRustic => '';
 
   @override
-  String get formatDigital => 'Digital';
+  String get formatDigital => '';
 
   @override
-  String get formatOther => 'Otro';
+  String get formatOther => '';
 
   @override
-  String get bookDetailNotFound => 'Libro no encontrado';
+  String get bookDetailNotFound => '';
 
   @override
-  String get bookDetailPagePickerTitle => 'Página actual';
+  String get bookDetailPagePickerTitle => '';
 
   @override
-  String get bookDetailNotesTitle => 'Notas personales';
+  String get bookDetailNotesTitle => '';
 
   @override
-  String get bookDetailNotesHint => 'Escribe tus notas aquí...';
+  String get bookDetailNotesHint => '';
 
   @override
-  String get bookDetailNotesEmpty => 'Toca para añadir notas...';
+  String get bookDetailNotesEmpty => '';
 
   @override
-  String get bookDetailDeleteTitle => 'Eliminar libro';
+  String get bookDetailDeleteTitle => '';
 
   @override
   String bookDetailDeleteConfirm(String title) {
-    return '¿Eliminar \"$title\"? Esta acción no se puede deshacer.';
+    return '';
   }
 
   @override
-  String get bookDetailDuplicateTitle => 'Duplicar libro';
+  String get bookDetailDuplicateTitle => '';
 
   @override
   String bookDetailDuplicateConfirm(String title) {
-    return '¿Quieres crear una copia exacta de \"$title\"?';
+    return '';
   }
 
   @override
-  String get bookDetailNewReadingWholeBook => 'Todo el libro';
+  String get bookDetailNewReadingWholeBook => '';
 
   @override
-  String get bookDetailNewReadingWholeBookDescription =>
-      'Se registrará una relectura completa a partir de hoy.';
+  String get bookDetailNewReadingWholeBookDescription => '';
 
   @override
-  String get bookDetailNewReadingSections => 'Secciones';
+  String get bookDetailNewReadingSections => '';
 
   @override
   String bookDetailNewReadingSectionsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count secciones',
-      one: '1 sección',
-    );
-    return '$_temp0';
+    return '';
   }
 
   @override
   String bookDetailNewReadingReadCount(Object count) {
-    return 'Leída ${count}x';
+    return '';
   }
 
   @override
-  String get bookDetailNewReadingSelectSections =>
-      'Seleccionar secciones para releer';
+  String get bookDetailNewReadingSelectSections => '';
 
   @override
-  String get bookDetailStartNewReadingPrompt =>
-      '¿Quieres empezar una nueva lectura?';
+  String get bookDetailStartNewReadingPrompt => '';
 
   @override
-  String get bookDetailStartNewReadingTitle => 'Nueva lectura';
+  String get bookDetailStartNewReadingTitle => '';
 
   @override
-  String get bookDetailStartNewReadingButton => 'Empezar nueva lectura';
+  String get bookDetailStartNewReadingButton => '';
 
   @override
-  String get selectAll => 'Seleccionar todo';
+  String get selectAll => '';
 
   @override
-  String get bookDetailDeleteReadPrompt =>
-      '¿Eliminar la última lectura en curso? Se perderán las fechas de esta sesión.';
+  String get bookDetailDeleteReadPrompt => '';
 
   @override
-  String get bookDetailReadHistoryTitle => 'HISTORIAL DE LECTURAS';
+  String get bookDetailReadHistoryTitle => '';
 
   @override
-  String get bookDetailReadOngoing => 'en curso';
+  String get bookDetailReadOngoing => '';
 
   @override
   String bookDetailReadNumber(int number) {
-    return 'Lectura $number';
+    return '';
   }
 
   @override
   String bookDetailReadEditDialogTitle(Object number) {
-    return 'Editar lectura $number';
+    return '';
   }
 
   @override
-  String get bookDetailReadDeleteConfirm =>
-      '¿Eliminar esta entrada del historial?';
+  String get bookDetailReadDeleteConfirm => '';
 
   @override
-  String get bookDetailReadNumberLabel => 'Número de lectura';
+  String get bookDetailReadNumberLabel => '';
 
   @override
-  String get bookDetailFieldPages => 'PÁGINAS';
+  String get bookDetailFieldPages => '';
 
   @override
-  String get bookDetailFieldCategories => 'CATEGORÍAS';
+  String get bookDetailFieldCategories => '';
 
   @override
-  String get bookDetailFieldFormat => 'Formato';
+  String get bookDetailFieldFormat => '';
 
   @override
-  String get bookDetailFieldRating => 'VALORACIÓN';
+  String get bookDetailFieldRating => '';
 
   @override
-  String get bookDetailFieldImprintSection => 'SELLO EDITORIAL';
+  String get bookDetailFieldImprintSection => '';
 
   @override
-  String get bookDetailFieldPersonalNotes => 'NOTAS PERSONALES';
+  String get bookDetailFieldPersonalNotes => '';
 
   @override
-  String get bookDetailFieldAdded => 'Añadido';
+  String get bookDetailFieldAdded => '';
 
   @override
-  String get bookDetailFieldStarted => 'Inicio lectura';
+  String get bookDetailFieldStarted => '';
 
   @override
-  String get bookDetailFieldFinished => 'Fin lectura';
+  String get bookDetailFieldFinished => '';
 
   @override
-  String get fieldOwnershipStatus => 'Estado de propiedad';
+  String get fieldOwnershipStatus => '';
 
   @override
-  String get ownershipHistoryTitle => 'HISTORIAL DE PROPIEDAD';
+  String get ownershipHistoryTitle => '';
 
   @override
-  String get ownershipLogEmpty => 'No hay eventos de propiedad registrados.';
+  String get ownershipLogEmpty => '';
 
   @override
-  String get ownershipEventPerson => 'Persona / Quién';
+  String get ownershipEventPerson => '';
 
   @override
-  String get ownershipEventDate => 'Fecha';
+  String get ownershipEventDate => '';
 
   @override
-  String get ownershipEventNotes => 'Notas';
+  String get ownershipEventNotes => '';
 
   @override
   String pageProgress(String current, String total, String percent) {
-    return '$current / $total págs · $percent%';
+    return '';
   }
 
   @override
   String pageProgressShort(String current, String total) {
-    return '$current / $total';
+    return '';
   }
 
   @override
   String pageSuffix(int count) {
-    return '$count págs.';
+    return '';
   }
 
   @override
-  String get pagesLabel => 'páginas';
+  String get pagesLabel => '';
 
   @override
-  String get shelvesTitle => 'Estanterías';
+  String get shelvesTitle => '';
 
   @override
-  String get shelvesSectionByStatus => 'Por estado';
+  String get shelvesSectionByStatus => '';
 
   @override
-  String get shelvesSectionMine => 'Estanterías';
+  String get shelvesSectionMine => '';
 
   @override
-  String get shelvesSectionManagement => 'Gestión';
+  String get shelvesSectionManagement => '';
 
   @override
-  String get shelfAllBooks => 'Todos los libros';
+  String get shelfAllBooks => '';
 
   @override
-  String get shelfReading => 'Leyendo';
+  String get shelfReading => '';
 
   @override
-  String get shelfRead => 'Leídos';
+  String get shelfRead => '';
 
   @override
   String booksReadProgress(int readCount, int totalCount) {
-    return '$readCount / $totalCount libros leídos';
+    return '';
   }
 
   @override
-  String get shelfWantToRead => 'Por leer';
+  String get shelfWantToRead => '';
 
   @override
-  String get shelfAbandoned => 'Abandonados';
+  String get shelfAbandoned => '';
 
   @override
-  String get shelfPaused => 'Pausados';
+  String get shelfPaused => '';
 
   @override
-  String get shelfNewTooltip => 'Nueva estantería';
+  String get shelfNewTooltip => '';
 
   @override
-  String get shelfEmpty => 'No tienes estanterías personalizadas';
+  String get shelfEmpty => '';
 
   @override
-  String get shelfEmptySubtitle => 'Organiza tus lecturas como quieras';
+  String get shelfEmptySubtitle => '';
 
   @override
-  String get shelvesAddFirstShelf => 'Crear estantería';
+  String get shelvesAddFirstShelf => '';
 
   @override
-  String get shelfBooksEmpty => 'Esta estantería está vacía';
+  String get shelfBooksEmpty => '';
 
   @override
-  String get shelfBooksEmptyHint =>
-      'Los libros que coincidan con sus filtros aparecerán aquí.';
+  String get shelfBooksEmptyHint => '';
 
   @override
-  String get shelfStatusBooksEmpty => 'No hay libros aquí';
+  String get shelfStatusBooksEmpty => '';
 
   @override
-  String get shelfFormNew => 'Nueva estantería';
+  String get shelfFormNew => '';
 
   @override
-  String get shelfFormEdit => 'Editar estantería';
+  String get shelfFormEdit => '';
 
   @override
-  String get shelfFormNameLabel => 'Nombre de la estantería';
+  String get shelfFormNameLabel => '';
 
   @override
-  String get collectionNameLabel => 'Nombre de la colección';
+  String get collectionNameLabel => '';
 
   @override
-  String get shelfFormSectionStatus => 'Estado de lectura';
+  String get shelfFormSectionStatus => '';
 
   @override
-  String get shelfFormSectionTitle => 'Título';
+  String get shelfFormSectionTitle => '';
 
   @override
-  String get shelfFormSectionAuthor => 'Autor';
+  String get shelfFormSectionAuthor => '';
 
   @override
-  String get shelfFormSectionPublisher => 'Editorial';
+  String get shelfFormSectionPublisher => '';
 
   @override
-  String get shelfFormSectionIsbn => 'ISBN';
+  String get shelfFormSectionIsbn => '';
 
   @override
-  String get shelfFormSectionCollection => 'Colección';
+  String get shelfFormSectionCollection => '';
 
   @override
-  String get shelfFormSectionCategories => 'Categorías';
+  String get shelfFormSectionCategories => '';
 
   @override
-  String get shelfFormSectionImprint => 'Sello editorial';
+  String get shelfFormSectionImprint => '';
 
   @override
-  String get shelfFormHintTitle => 'Buscar en título';
+  String get shelfFormHintTitle => '';
 
   @override
-  String get shelfFormHintAuthor => 'Nombre del autor';
+  String get shelfFormHintAuthor => '';
 
   @override
-  String get shelfFormHintPublisher => 'Nombre de la editorial';
+  String get shelfFormHintPublisher => '';
 
   @override
-  String get shelfFormHintIsbn => 'ISBN';
+  String get shelfFormHintIsbn => '';
 
   @override
-  String get shelfFormHintCollection => 'Nombre de la colección';
+  String get shelfFormHintCollection => '';
 
   @override
-  String get shelfFormStatusAny => 'Cualquiera';
+  String get shelfFormStatusAny => '';
 
   @override
-  String get shelfOptionEdit => 'Editar estantería';
+  String get shelfOptionEdit => '';
 
   @override
-  String get shelfOptionDelete => 'Eliminar';
+  String get shelfOptionDelete => '';
 
   @override
-  String get shelfStatusLabelReading => 'Leyendo';
+  String get shelfStatusLabelReading => '';
 
   @override
-  String get shelfStatusLabelRead => 'Leídos';
+  String get shelfStatusLabelRead => '';
 
   @override
-  String get shelfStatusLabelWantToRead => 'Por leer';
+  String get shelfStatusLabelWantToRead => '';
 
   @override
-  String get shelfStatusLabelAbandoned => 'Abandonados';
+  String get shelfStatusLabelAbandoned => '';
 
   @override
-  String get shelfStatusLabelPaused => 'Pausados';
+  String get shelfStatusLabelPaused => '';
 
   @override
-  String get managementCategories => 'Categorías';
+  String get managementCategories => '';
 
   @override
-  String get managementCategoryCount => 'Nº de libros';
+  String get managementCategoryCount => '';
 
   @override
-  String get managementImprints => 'Sellos';
+  String get managementImprints => '';
 
   @override
-  String get managementCollections => 'Colecciones';
+  String get managementCollections => '';
 
   @override
-  String get managementCategoryCloudCurve => 'Curva algorítmica (Libros)';
+  String get managementCategoryCloudCurve => '';
 
   @override
-  String get tagNone => 'No hay categorías todavía';
+  String get tagNone => '';
 
   @override
-  String get tagNoneSubtitle =>
-      'Las categorías te ayudan a encontrar libros y a construir un mapa mental de tu biblioteca';
+  String get tagNoneSubtitle => '';
 
   @override
-  String get categoriesAddFirst => 'Nueva categoría';
+  String get categoriesAddFirst => '';
 
   @override
-  String get tagNew => 'Nueva categoría';
+  String get tagNew => '';
 
   @override
-  String get tagNewDialogTitle => 'Nueva categoría';
+  String get tagNewDialogTitle => '';
 
   @override
-  String get tagNameLabel => 'Nombre';
+  String get tagNameLabel => '';
 
   @override
-  String get tagColorLabel => 'Color';
+  String get tagColorLabel => '';
 
   @override
-  String get tagDeleteTitle => 'Eliminar categoría';
+  String get tagDeleteTitle => '';
 
   @override
   String tagDeleteConfirm(String name) {
-    return '¿Eliminar \"$name\"?';
+    return '';
   }
 
   @override
-  String get imprintNone => 'No hay sellos todavía';
+  String get imprintNone => '';
 
   @override
-  String get imprintNoneSubtitle =>
-      'Agrupa tus libros por editoriales o sus sellos';
+  String get imprintNoneSubtitle => '';
 
   @override
-  String get imprintsAddFirst => 'Añadir sello';
+  String get imprintsAddFirst => '';
 
   @override
-  String get imprintNew => 'Nuevo sello';
+  String get imprintNew => '';
 
   @override
-  String get imprintNewDialogTitle => 'Nuevo sello editorial';
+  String get imprintNewDialogTitle => '';
 
   @override
-  String get imprintEditDialogTitle => 'Editar sello';
+  String get imprintEditDialogTitle => '';
 
   @override
-  String get imprintNameLabel => 'Nombre del sello';
+  String get imprintNameLabel => '';
 
   @override
-  String get imprintAddImageHint => 'Pulsa para añadir imagen';
+  String get imprintAddImageHint => '';
 
   @override
-  String get imprintChangeImageHint => 'Pulsa para cambiar imagen';
+  String get imprintChangeImageHint => '';
 
   @override
-  String get imprintUrlDialogTitle => 'URL de la imagen';
+  String get imprintUrlDialogTitle => '';
 
   @override
-  String get imprintUrlHint => 'https://ejemplo.com/sello.jpg';
+  String get imprintUrlHint => '';
 
   @override
-  String get imprintDeleteTitle => 'Eliminar sello';
+  String get imprintDeleteTitle => '';
 
   @override
   String imprintDeleteConfirm(String name) {
-    return '¿Eliminar \"$name\"?';
+    return '';
   }
 
   @override
-  String get imprintNoImprints => 'No hay sellos creados';
+  String get imprintNoImprints => '';
 
   @override
-  String get collectionNone => 'No hay colecciones todavía';
+  String get collectionNone => '';
 
   @override
-  String get collectionNoneSubtitle => 'Crea colecciones y organiza tus libros';
+  String get collectionNoneSubtitle => '';
 
   @override
-  String get collectionsAddFirst => 'Nueva colección';
+  String get collectionsAddFirst => '';
 
   @override
-  String get collectionDeleteTitle => 'Eliminar colección';
+  String get collectionDeleteTitle => '';
 
   @override
   String collectionDeleteConfirm(String name) {
-    return '¿Eliminar \"$name\"?';
+    return '';
   }
 
   @override
-  String get onboardingWelcomeTitle => 'Bienvenido a Openshelf';
+  String get onboardingWelcomeTitle => '';
 
   @override
-  String get onboardingWelcomeSub => 'Tu biblioteca personal, reimaginada';
+  String get onboardingWelcomeSub => '';
 
   @override
-  String get onboardingOrganizeTitle => 'Organiza tu mundo';
+  String get onboardingOrganizeTitle => '';
 
   @override
-  String get onboardingOrganizeSub =>
-      'Crea estanterías inteligentes y colecciones temáticas';
+  String get onboardingOrganizeSub => '';
 
   @override
-  String get onboardingProgressTitle => 'Sigue tu progreso';
+  String get onboardingProgressTitle => '';
 
   @override
-  String get onboardingProgressSub =>
-      'Metas de lectura y estadísticas detalladas';
+  String get onboardingProgressSub => '';
 
   @override
-  String get onboardingAddTitle => 'Añade al instante';
+  String get onboardingAddTitle => '';
 
   @override
-  String get onboardingAddSub => 'Escanea códigos de barras o busca en la nube';
+  String get onboardingAddSub => '';
 
   @override
-  String get onboardingNext => 'Siguiente';
+  String get onboardingNext => '';
 
   @override
-  String get onboardingStart => 'Empezar ahora';
+  String get onboardingStart => '';
 
   @override
-  String get settingsApplyIcon => 'Aplicar cambio de icono';
+  String get settingsApplyIcon => '';
 
   @override
-  String get settingsDynamicIcon => 'Icono de la app dinámico';
+  String get settingsDynamicIcon => '';
 
   @override
-  String get settingsDynamicIconSub =>
-      'Cambia el icono de la pantalla de inicio para que coincida con el color elegido (La app se reiniciará)';
+  String get settingsDynamicIconSub => '';
 
   @override
-  String get settingsLibraryColumns => 'Columnas en la biblioteca';
+  String get settingsLibraryColumns => '';
 
   @override
-  String get settingsLibraryColumnsSub =>
-      'Ajusta el número de libros por fila en la vista de cuadrícula';
+  String get settingsLibraryColumnsSub => '';
 
   @override
-  String get settingsTitle => 'Ajustes';
+  String get settingsTitle => '';
 
   @override
-  String get settingsSectionAppearance => 'Apariencia';
+  String get settingsSectionAppearance => '';
 
   @override
-  String get settingsLanguage => 'Idioma';
+  String get settingsLanguage => '';
 
   @override
-  String get settingsLanguageSystem => 'Sistema (automático)';
+  String get settingsLanguageSystem => '';
 
   @override
-  String get settingsLanguageSpanish => 'Español';
+  String get settingsLanguageSpanish => '';
 
   @override
-  String get settingsLanguageEnglish => 'Inglés';
+  String get settingsLanguageEnglish => '';
 
   @override
-  String get settingsLanguageFrench => 'Francés';
+  String get settingsLanguageFrench => '';
 
   @override
-  String get settingsLanguageItalian => 'Italiano';
+  String get settingsLanguageItalian => '';
 
   @override
-  String get settingsLanguageCatalan => 'Catalán';
+  String get settingsLanguageCatalan => '';
 
   @override
-  String get settingsLanguagePortuguese => 'Portugués (Portugal)';
+  String get settingsLanguagePortuguese => '';
 
   @override
-  String get settingsLanguagePortugueseBR => 'Portugués (Brasil)';
+  String get settingsLanguagePortugueseBR => '';
 
   @override
-  String get settingsLanguageRussian => 'Ruso';
+  String get settingsLanguageRussian => '';
 
   @override
-  String get settingsThemeMode => 'Modo de tema';
+  String get settingsThemeMode => '';
 
   @override
-  String get settingsThemeLight => 'Claro';
+  String get settingsThemeLight => '';
 
   @override
-  String get settingsThemeSystem => 'Sistema';
+  String get settingsThemeSystem => '';
 
   @override
-  String get settingsThemeDark => 'Oscuro';
+  String get settingsThemeDark => '';
 
   @override
-  String get settingsAccentColor => 'Color de acento';
+  String get settingsAccentColor => '';
 
   @override
-  String get settingsAccentColorHint => 'Toca un color para aplicarlo';
+  String get settingsAccentColorHint => '';
 
   @override
-  String get settingsSectionStorage => 'Almacenamiento';
+  String get settingsSectionStorage => '';
 
   @override
-  String get settingsCoversFolder => 'Carpeta de portadas';
+  String get settingsCoversFolder => '';
 
   @override
-  String get settingsDatabase => 'Base de datos';
+  String get settingsDatabase => '';
 
   @override
-  String get settingsDefaultDir => 'Directorio por defecto';
+  String get settingsDefaultDir => '';
 
   @override
-  String get settingsDbMoveTitle => 'Mover base de datos';
+  String get settingsDbMoveTitle => '';
 
   @override
-  String get settingsDbMoveContent =>
-      'Mover la base de datos requiere reiniciar la app. Los datos se copiarán al nuevo directorio. ¿Continuar?';
+  String get settingsDbMoveContent => '';
 
   @override
-  String get settingsDbMoveConfirm => 'Mover y reiniciar';
+  String get settingsDbMoveConfirm => '';
 
   @override
-  String get settingsSectionSearch => 'Búsqueda de libros';
+  String get settingsSectionSearch => '';
 
   @override
-  String get settingsSearchServer => 'Servidor';
+  String get settingsSearchServer => '';
 
   @override
-  String get settingsSearchServerHint =>
-      'Se usará para buscar libros por ISBN o título';
+  String get settingsSearchServerHint => '';
 
   @override
-  String get settingsSectionData => 'Gestión de datos';
+  String get settingsSectionData => '';
 
   @override
-  String get dataManagementOpenShelf => 'OpenShelf';
+  String get dataManagementOpenShelf => '';
 
   @override
-  String get dataManagementBookshelf => 'Bookshelf';
+  String get dataManagementBookshelf => '';
 
   @override
-  String get dataManagementGoodreads => 'Goodreads';
+  String get dataManagementGoodreads => '';
 
   @override
-  String get dataManagementLibraryThing => 'LibraryThing';
+  String get dataManagementLibraryThing => '';
 
   @override
-  String get dataManagementImport => 'Importar libros';
+  String get dataManagementImport => '';
 
   @override
-  String get dataManagementExport => 'Exportar libros';
+  String get dataManagementExport => '';
 
   @override
   String dataManagementImportHint(String source) {
-    return 'Importar desde CSV de $source';
+    return '';
   }
 
   @override
   String dataManagementImportHintJson(Object source) {
-    return 'Importar desde JSON de $source';
+    return '';
   }
 
   @override
   String dataManagementExportHint(String source) {
-    return 'Exportar a CSV de $source';
+    return '';
   }
 
   @override
   String dataManagementExportHintJson(Object source) {
-    return 'Exportar a JSON de $source';
+    return '';
   }
 
   @override
-  String get dataManagementRestoreBackup => 'Restaurar copia de seguridad';
+  String get dataManagementRestoreBackup => '';
 
   @override
-  String get dataManagementRestoreBackupHint =>
-      'Restaurar desde CSV/ZIP de OpenShelf';
+  String get dataManagementRestoreBackupHint => '';
 
   @override
-  String get dataManagementCreateBackup => 'Crear copia de seguridad';
+  String get dataManagementCreateBackup => '';
 
   @override
-  String get dataManagementCreateBackupHint =>
-      'Exportación completa con opción de portadas';
+  String get dataManagementCreateBackupHint => '';
 
   @override
-  String get settingsImportBookshelf => 'Importar desde Bookshelf';
+  String get settingsImportBookshelf => '';
 
   @override
-  String get settingsImportBookshelfHint =>
-      'Importar libros desde un archivo CSV';
+  String get settingsImportBookshelfHint => '';
 
   @override
-  String get settingsExportCsv => 'Exportar biblioteca';
+  String get settingsExportCsv => '';
 
   @override
-  String get settingsExportCsvHint =>
-      'Exportar todos los libros a un archivo CSV';
+  String get settingsExportCsvHint => '';
 
   @override
-  String get settingsFullBackup => 'Restaurar biblioteca';
+  String get settingsFullBackup => '';
 
   @override
-  String get settingsFullBackupHint =>
-      'Restaurar libros desde una copia de seguridad CSV';
+  String get settingsFullBackupHint => '';
 
   @override
-  String get settingsAllFilesAccess => 'Acceso a todos los archivos';
+  String get settingsAllFilesAccess => '';
 
   @override
-  String get settingsAllFilesAccessSub =>
-      'Necesario para mover la base de datos a carpetas externas (Android 11+)';
+  String get settingsAllFilesAccessSub => '';
 
   @override
-  String get settingsAllFilesAccessInfo =>
-      'Este permiso permite a Openshelf gestionar archivos fuera de su directorio privado. Es necesario para mover la base de datos a una carpeta personalizada. Nota: Es posible que la aplicación se cierre automáticamente al conceder este permiso.';
+  String get settingsAllFilesAccessInfo => '';
 
   @override
-  String get settingsAutoNoCoverTitle => 'Estantería sin portadas';
+  String get settingsAutoNoCoverTitle => '';
 
   @override
-  String get settingsAutoNoCoverSub =>
-      'Crea automáticamente una estantería si faltan portadas';
+  String get settingsAutoNoCoverSub => '';
 
   @override
-  String get noCoverShelfTitle => 'Libros sin portada';
+  String get noCoverShelfTitle => '';
 
   @override
-  String get settingsCompressImagesTitle =>
-      'Comprimir portadas automáticamente';
+  String get settingsCompressImagesTitle => '';
 
   @override
-  String get settingsCompressImagesSub =>
-      'Reduce el peso de las imágenes al guardarlas o importarlas';
+  String get settingsCompressImagesSub => '';
 
   @override
-  String get settingsBatchCompressTitle => 'Optimizar biblioteca ahora';
+  String get settingsBatchCompressTitle => '';
 
   @override
-  String get settingsBatchCompressSub =>
-      'Comprime todas las portadas existentes que no estén optimizadas';
+  String get settingsBatchCompressSub => '';
 
   @override
   String settingsBatchCompressSuccess(int count) {
-    return 'Se han optimizado $count portadas.';
+    return '';
   }
 
   @override
-  String get exportTitle => 'Exportar biblioteca';
+  String get exportTitle => '';
 
   @override
-  String get exportCoversPrompt =>
-      '¿Quieres incluir las imágenes de las portadas en la copia de seguridad? (Se creará un archivo ZIP junto al CSV)';
+  String get exportCoversPrompt => '';
 
   @override
-  String get importRestoreCoversTitle => 'Restaurar portadas';
+  String get importRestoreCoversTitle => '';
 
   @override
-  String get importRestoreCoversPrompt =>
-      '¿Tienes también un archivo ZIP con las portadas para restaurar?';
+  String get importRestoreCoversPrompt => '';
 
   @override
-  String get yes => 'Sí';
+  String get yes => '';
 
   @override
-  String get no => 'No';
+  String get no => '';
 
   @override
-  String get devDeleteAllBooks => 'BORRAR TODOS LOS LIBROS (DEV)';
+  String get devDeleteAllBooks => '';
 
   @override
-  String get settingsDevClearDbSub =>
-      'Herramienta de desarrollador: limpiar base de datos';
+  String get settingsDevClearDbSub => '';
 
   @override
-  String get settingsDevDbCleared => 'Base de datos limpiada';
+  String get settingsDevDbCleared => '';
 
   @override
-  String get settingsImportSelectBackup =>
-      'Seleccionar copia de seguridad de Openshelf';
+  String get settingsImportSelectBackup => '';
 
   @override
-  String get settingsImportSelectCovers =>
-      'Seleccionar ZIP de portadas de Openshelf';
+  String get settingsImportSelectCovers => '';
 
   @override
-  String get devDeleteConfirmTitle => '¿Vaciar Biblioteca?';
+  String get devDeleteConfirmTitle => '';
 
   @override
-  String get devDeleteConfirmContent =>
-      'Esto eliminará permanentemente TODOS los libros y categorías. Solo para pruebas. ¿Continuar?';
+  String get devDeleteConfirmContent => '';
 
   @override
   String importSuccess(int count) {
-    return 'Importación completada: $count libros añadidos.';
+    return '';
   }
 
   @override
   String importPartial(int added, int skipped) {
-    return 'Importación parcial: $added añadidos, $skipped omitidos.';
+    return '';
   }
 
   @override
-  String get settingsApiKeyTitle => 'Google Books API key';
+  String get settingsApiKeyTitle => '';
 
   @override
-  String get settingsApiKeyConfigured =>
-      'Clave configurada. Google Books está disponible.';
+  String get settingsApiKeyConfigured => '';
 
   @override
-  String get settingsApiKeyMissing =>
-      'Sin clave, Google Books usará Open Library como alternativa.';
+  String get settingsApiKeyMissing => '';
 
   @override
-  String get settingsApiKeyHint => 'AIza...';
+  String get settingsApiKeyHint => '';
 
   @override
-  String get settingsApiKeyShow => 'Mostrar';
+  String get settingsApiKeyShow => '';
 
   @override
-  String get settingsApiKeyHide => 'Ocultar';
+  String get settingsApiKeyHide => '';
 
   @override
-  String get settingsApiKeySave => 'Guardar clave';
+  String get settingsApiKeySave => '';
 
   @override
-  String get settingsApiKeySaved => 'Clave guardada';
+  String get settingsApiKeySaved => '';
 
   @override
-  String get settingsApiKeyClear => 'Borrar clave';
+  String get settingsApiKeyClear => '';
 
   @override
-  String get settingsApiKeyHowTo => 'Cómo obtenerla';
+  String get settingsApiKeyHowTo => '';
 
   @override
-  String get settingsApiKeyInstructionsTitle =>
-      'Cómo obtener una clave de Google Books';
+  String get settingsApiKeyInstructionsTitle => '';
 
   @override
-  String get settingsApiKeyStep1 =>
-      'Abre console.cloud.google.com e inicia sesión con tu cuenta de Google.';
+  String get settingsApiKeyStep1 => '';
 
   @override
-  String get settingsApiKeyStep2 =>
-      'Crea un proyecto nuevo (el nombre es indiferente).';
+  String get settingsApiKeyStep2 => '';
 
   @override
-  String get settingsApiKeyStep3 =>
-      'Ve a APIs y servicios → Biblioteca, busca \"Books API\" y actívala.';
+  String get settingsApiKeyStep3 => '';
 
   @override
-  String get settingsApiKeyStep4 =>
-      'Ve a APIs y servicios → Credenciales → Crear credenciales → Clave de API.';
+  String get settingsApiKeyStep4 => '';
 
   @override
-  String get settingsApiKeyStep5 =>
-      'Opcional pero recomendado: restringe la clave a la Books API únicamente.';
+  String get settingsApiKeyStep5 => '';
 
   @override
-  String get settingsApiKeyStep6 =>
-      'Copia la clave resultante (empieza por \"AIza…\") y pégala en el campo de arriba.';
+  String get settingsApiKeyStep6 => '';
 
   @override
-  String get settingsApiKeyNote =>
-      'La clave es gratuita y permite hasta 1.000 búsquedas diarias. No se comparte con nadie: se guarda solo en este dispositivo.';
+  String get settingsApiKeyNote => '';
 
   @override
-  String get bookSearchHint => 'Título, autor o ISBN...';
+  String get bookSearchHint => '';
 
   @override
-  String get bookSearchPrompt => 'Busca por título, autor o ISBN';
+  String get bookSearchPrompt => '';
 
   @override
   String bookSearchNoResults(String query) {
-    return 'Sin resultados para \"$query\"';
+    return '';
   }
 
   @override
   String bookSearchProvidersNotice(String providers) {
-    return 'Resultados de: $providers.';
+    return '';
   }
 
   @override
-  String get bookSearchRecommended => 'RECOMENDADO POR OPENSHELF';
+  String get bookSearchRecommended => '';
 
   @override
-  String get bookSearchRecommendedSource => 'Recomendado por Openshelf';
+  String get bookSearchRecommendedSource => '';
 
   @override
-  String get bookSearchServerOpenLibrary => 'Open Library';
+  String get bookSearchServerOpenLibrary => '';
 
   @override
-  String get bookSearchServerGoogleBooks => 'Google Books';
+  String get bookSearchServerGoogleBooks => '';
 
   @override
-  String get bookSearchServerInventaire => 'Inventaire.io';
+  String get bookSearchServerInventaire => '';
 
   @override
-  String get bookSearchServerAnnasArchive => 'Anna\'s Archive';
+  String get bookSearchServerAnnasArchive => '';
 
   @override
-  String get searchTabStatus => 'Estado';
+  String get searchTabStatus => '';
 
   @override
-  String get searchTabImprint => 'Sello';
+  String get searchTabImprint => '';
 
   @override
-  String get searchTabCategory => 'Categoría';
+  String get searchTabCategory => '';
 
   @override
-  String get searchTabCollection => 'Colección';
+  String get searchTabCollection => '';
 
   @override
   String searchFilterStatus(String value) {
-    return 'Estado: $value';
+    return '';
   }
 
   @override
   String searchFilterImprint(String value) {
-    return 'Sello: $value';
+    return '';
   }
 
   @override
   String searchFilterCategory(String value) {
-    return 'Cat.: $value';
+    return '';
   }
 
   @override
   String searchFilterCollection(String value) {
-    return 'Col.: $value';
+    return '';
   }
 
   @override
   String searchActiveFilters(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count filtros activos',
-      one: '1 filtro activo',
-    );
-    return '$_temp0';
+    return '';
   }
 
   @override
-  String get searchSaveAsShelf => 'Guardar como estantería';
+  String get searchSaveAsShelf => '';
 
   @override
-  String get shelfShowInLibrary => 'Mostrar en biblioteca';
+  String get shelfShowInLibrary => '';
 
   @override
-  String get searchClearAll => 'Limpiar todo';
+  String get searchClearAll => '';
 
   @override
-  String get addedToLibrary => 'Añadido a la biblioteca';
+  String get addedToLibrary => '';
 
   @override
-  String get errorDuplicateIsbn => 'Ya está en la biblioteca';
+  String get errorDuplicateIsbn => '';
 
   @override
-  String get bookDuplicateTitle => 'Libro duplicado';
+  String get bookDuplicateTitle => '';
 
   @override
   String bookDuplicateContent(String isbn) {
-    return 'Ya tienes un libro con el ISBN $isbn en tu biblioteca.';
+    return '';
   }
 
   @override
-  String get bookSearchErrorNoApiKey =>
-      'Google Books requiere una clave de API.\nConfigúrala en Ajustes → Búsqueda de libros.';
+  String get bookSearchErrorNoApiKey => '';
 
   @override
-  String get bookSearchErrorRateLimit =>
-      'Google Books ha limitado las peticiones.\nEspera un momento e inténtalo de nuevo.';
+  String get bookSearchErrorRateLimit => '';
 
   @override
-  String get bookSearchErrorNetwork =>
-      'No se pudo conectar con ningún servidor.\nComprueba tu conexión e inténtalo de nuevo.';
+  String get bookSearchErrorNetwork => '';
 
   @override
-  String get coverPickerTitle => 'Portadas';
+  String get coverPickerTitle => '';
 
   @override
   String coverPickerIsbnLabel(String isbn) {
-    return 'ISBN $isbn';
+    return '';
   }
 
   @override
-  String get coverPickerNoResults =>
-      'No se encontraron portadas para este libro.';
+  String get coverPickerNoResults => '';
 
   @override
-  String get coverPickerNetworkError =>
-      'No se pudo conectar. Comprueba tu conexión.';
+  String get coverPickerNetworkError => '';
 
   @override
   String coverPickerProgress(int loaded, int total) {
-    return '$loaded / $total';
+    return '';
   }
 
   @override
-  String get statsTitle => 'Estadísticas';
+  String get statsTitle => '';
 
   @override
-  String get statsPlaceholder => 'Tus estadísticas aparecerán aquí';
+  String get statsPlaceholder => '';
 
   @override
-  String get statsEmptySubtitle =>
-      'Añade widgets para ver tus hábitos de lectura, metas y récords personales.';
+  String get statsEmptySubtitle => '';
 
   @override
-  String get statsAddFirstWidget => 'Añadir primer widget';
+  String get statsAddFirstWidget => '';
 
   @override
-  String get statsAddWidgetTitle => 'Añadir widget';
+  String get statsAddWidgetTitle => '';
 
   @override
-  String get statsGoalTargetShelf => 'Estantería objetivo';
+  String get statsGoalTargetShelf => '';
 
   @override
   String searchFilterIsbnLabel(String isbn) {
-    return 'ISBN: $isbn';
+    return '';
   }
 
   @override
   String searchFilterLanguageLabel(String language) {
-    return 'Idioma: $language';
+    return '';
   }
 
   @override
   String searchFilterAuthorLabel(String author) {
-    return 'Autor: $author';
+    return '';
   }
 
   @override
   String searchFilterSubtitleLabel(String subtitle) {
-    return 'Subtítulo: $subtitle';
+    return '';
   }
 
   @override
   String searchFilterTranslatorLabel(String translator) {
-    return 'Traductor: $translator';
+    return '';
   }
 
   @override
   String searchFilterPublisherLabel(String publisher) {
-    return 'Editorial: $publisher';
+    return '';
   }
 
   @override
-  String get statsGoalTitle => 'META';
+  String get statsGoalTitle => '';
 
   @override
-  String get statsGoalFullTitle => 'META DE LECTURA';
+  String get statsGoalFullTitle => '';
 
   @override
-  String get statsGoalUnitBooks => 'libros';
+  String get statsGoalUnitBooks => '';
 
   @override
-  String get statsGoalUnitPages => 'págs';
+  String get statsGoalUnitPages => '';
 
   @override
   String statsGoalRemaining(int count) {
-    return 'Faltan $count';
+    return '';
   }
 
   @override
-  String get statsGoalCompleted => '¡Listo!';
+  String get statsGoalCompleted => '';
 
   @override
-  String get statsGoalNew => 'Nueva meta';
+  String get statsGoalNew => '';
 
   @override
-  String get statsGoalEdit => 'Editar meta';
+  String get statsGoalEdit => '';
 
   @override
-  String get statsGoalDelete => 'Eliminar';
+  String get statsGoalDelete => '';
 
   @override
-  String get statsGoalNameLabel => 'Nombre (ej: Reto 2026)';
+  String get statsGoalNameLabel => '';
 
   @override
-  String get statsGoalTypeLabel => 'Tipo';
+  String get statsGoalTypeLabel => '';
 
   @override
-  String get statsGoalTypeBooks => 'Libros leídos';
+  String get statsGoalTypeBooks => '';
 
   @override
-  String get statsGoalTypePages => 'Páginas leídas';
+  String get statsGoalTypePages => '';
 
   @override
-  String get statsGoalTargetLabel => 'Objetivo numérico';
+  String get statsGoalTargetLabel => '';
 
   @override
-  String get statsGoalFromLabel => 'Desde';
+  String get statsGoalFromLabel => '';
 
   @override
-  String get statsGoalToLabel => 'Hasta';
+  String get statsGoalToLabel => '';
 
   @override
-  String get statsPagesTitle => 'PÁGINAS';
+  String get statsPagesTitle => '';
 
   @override
-  String get statsPagesSub => 'páginas leídas';
+  String get statsPagesSub => '';
 
   @override
-  String get statsStreakTitle => 'RACHA';
+  String get statsStreakTitle => '';
 
   @override
-  String get statsStreakSub => 'días seguidos';
+  String get statsStreakSub => '';
 
   @override
-  String get statsStatusTitle => 'ESTADOS';
+  String get statsStatusTitle => '';
 
   @override
-  String get statsAddedTitle => 'LIBROS AÑADIDOS';
+  String get statsAddedTitle => '';
 
   @override
-  String get statsAddedNoData => 'Sin datos';
+  String get statsAddedNoData => '';
 
   @override
-  String get statsCategoriesTitle => 'CATEGORÍAS';
+  String get statsCategoriesTitle => '';
 
   @override
-  String get statsYearsTitle => 'AÑOS DE PUBLICACIÓN';
+  String get statsYearsTitle => '';
 
   @override
-  String get statsReadingTitle => 'LECTURA';
+  String get statsReadingTitle => '';
 
   @override
-  String get statsReadingNowTitle => 'LEYENDO AHORA';
+  String get statsReadingNowTitle => '';
 
   @override
-  String get statsReadingNone => 'Nada en lectura';
+  String get statsReadingNone => '';
 
   @override
-  String get statsReadByYearTitle => 'LIBROS LEÍDOS POR AÑO';
+  String get statsReadByYearTitle => '';
 
   @override
-  String get statsCollectionsTitle => 'COLECCIONES';
+  String get statsCollectionsTitle => '';
 
   @override
-  String get statsLastAddedTitle => 'ÚLTIMOS AÑADIDOS';
+  String get statsLastAddedTitle => '';
 
   @override
-  String get statsDailyReadingTitle => 'LECTURA DIARIA';
+  String get statsDailyReadingTitle => '';
 
   @override
-  String get statsAvgPagesTitle => 'PÁGINAS PROMEDIO';
+  String get statsAvgPagesTitle => '';
 
   @override
-  String get statsAvgPagesSub => 'páginas por libro';
+  String get statsAvgPagesSub => '';
 
   @override
-  String get statsOptPagesTitle => 'Páginas totales';
+  String get statsOptPagesTitle => '';
 
   @override
-  String get statsOptPagesSub => 'Total de páginas leídas';
+  String get statsOptPagesSub => '';
 
   @override
-  String get statsOptStreakTitle => 'Racha';
+  String get statsOptStreakTitle => '';
 
   @override
-  String get statsOptStreakSub => 'Días consecutivos leyendo';
+  String get statsOptStreakSub => '';
 
   @override
-  String get statsOptGoalTitle => 'Meta de lectura';
+  String get statsOptGoalTitle => '';
 
   @override
-  String get statsOptGoalSub => 'Libros, estanterías o colecciones';
+  String get statsOptGoalSub => '';
 
   @override
-  String get statsOptStatusTitle => 'Estados de lectura';
+  String get statsOptStatusTitle => '';
 
   @override
-  String get statsOptStatusSub => 'Libros por estado';
+  String get statsOptStatusSub => '';
 
   @override
-  String get statsOptCurrentTitle => 'Libro actual';
+  String get statsOptCurrentTitle => '';
 
   @override
-  String get statsOptCurrentSub => 'Progreso de lectura en curso';
+  String get statsOptCurrentSub => '';
 
   @override
-  String get statsOptAddedTimeTitle => 'Libros añadidos';
+  String get statsOptAddedTimeTitle => '';
 
   @override
-  String get statsOptAddedTimeSub => 'Gráfico temporal de adquisiciones';
+  String get statsOptAddedTimeSub => '';
 
   @override
-  String get statsOptCategoriesTitle => 'Categorías';
+  String get statsOptCategoriesTitle => '';
 
   @override
-  String get statsOptCategoriesSub => 'Distribución por géneros';
+  String get statsOptCategoriesSub => '';
 
   @override
-  String get statsOptYearsTitle => 'Año de publicación';
+  String get statsOptYearsTitle => '';
 
   @override
-  String get statsOptYearsSub => 'Histograma histórico';
+  String get statsOptYearsSub => '';
 
   @override
-  String get statsOptReadYearTitle => 'Leídos por año';
+  String get statsOptReadYearTitle => '';
 
   @override
-  String get statsOptReadYearSub => 'Gráfico de lectura anual';
+  String get statsOptReadYearSub => '';
 
   @override
-  String get statsOptCollectionsTitle => 'Colecciones';
+  String get statsOptCollectionsTitle => '';
 
   @override
-  String get statsOptCollectionsSub => 'Libros por colección';
+  String get statsOptCollectionsSub => '';
 
   @override
-  String get statsOptLastAddedTitle => 'Últimos añadidos';
+  String get statsOptLastAddedTitle => '';
 
   @override
-  String get statsOptLastAddedSub => 'Recién llegados';
+  String get statsOptLastAddedSub => '';
 
   @override
-  String get statsOptAvgPagesTitle => 'Extensión promedio';
+  String get statsOptAvgPagesTitle => '';
 
   @override
-  String get statsOptAvgPagesSub => 'Páginas promedio por libro';
+  String get statsOptAvgPagesSub => '';
 
   @override
-  String get statsOptReadListTitle => 'Lista de leídos';
+  String get statsOptReadListTitle => '';
 
   @override
-  String get statsOptReadListSub => 'Libros leídos en un periodo';
+  String get statsOptReadListSub => '';
 
   @override
-  String get statsOptAvgCompletionTitle => 'Tiempo de lectura';
+  String get statsOptAvgCompletionTitle => '';
 
   @override
-  String get statsOptAvgCompletionSub => 'Tiempo promedio en terminar un libro';
+  String get statsOptAvgCompletionSub => '';
 
   @override
-  String get statsOptDailyReadingTitle => 'Lectura diaria';
+  String get statsOptDailyReadingTitle => '';
 
   @override
-  String get statsOptDailyReadingSub => 'Páginas leídas por día';
+  String get statsOptDailyReadingSub => '';
 
   @override
   String statsAvgCompletionValue(int days) {
-    return '$days días';
+    return '';
   }
 
   @override
-  String get statsPeriodThisMonth => 'Leídos este mes';
+  String get statsPeriodThisMonth => '';
 
   @override
-  String get statsPeriodLast3Months => 'Últimos 3 meses';
+  String get statsPeriodLast3Months => '';
 
   @override
-  String get statsPeriodThisYear => 'Leídos este año';
+  String get statsPeriodThisYear => '';
 
   @override
-  String get statsPeriodLast3Years => 'Últimos 3 años';
+  String get statsPeriodLast3Years => '';
 
   @override
-  String get tabMore => 'más';
+  String get tabMore => '';
 
   @override
-  String get sortTitle => 'Ordenar';
+  String get sortTitle => '';
 
   @override
-  String get openSettings => 'Abrir ajustes';
+  String get openSettings => '';
 
   @override
-  String get permissionRequired => 'Permiso necesario';
+  String get permissionRequired => '';
 
   @override
-  String get paginationMarkersAndIndices => 'Secciones y marcadores';
+  String get paginationMarkersAndIndices => '';
 
   @override
-  String get paginationSaveProgress => 'Guardar Progreso';
+  String get paginationSaveProgress => '';
 
   @override
-  String get paginationAllPagesAssigned =>
-      'Todas las páginas ya han sido asignadas.';
+  String get paginationAllPagesAssigned => '';
 
   @override
-  String get paginationChooseColor => 'Elegir color';
+  String get paginationChooseColor => '';
 
   @override
   String paginationSegmentRequired(Object index) {
-    return 'Segmento $index: Todos los campos de página son obligatorios.';
+    return '';
   }
 
   @override
   String paginationSegmentStartGreater(Object index) {
-    return 'Segmento $index: El inicio no puede ser mayor que el fin.';
+    return '';
   }
 
   @override
   String paginationSegmentExceedsTotal(int index, int total) {
-    return 'Segmento $index: Los valores exceden el total de páginas ($total).';
+    return '';
   }
 
   @override
   String paginationSegmentOverlap(String index1, String index2) {
-    return 'El segmento $index1 se solapa con el segmento $index2';
+    return '';
   }
 
   @override
-  String get paginationAdvancedConfig => 'Configuración avanzada';
+  String get paginationAdvancedConfig => '';
 
   @override
-  String get paginationBlocksSegments => 'BLOQUES / SEGMENTOS';
+  String get paginationBlocksSegments => '';
 
   @override
-  String get paginationNoSegmentsDefined =>
-      'No hay segmentos definidos. Se usa el rango 1-N por defecto.';
+  String get paginationNoSegmentsDefined => '';
 
   @override
-  String get paginationAddBlock => 'Añadir bloque';
+  String get paginationAddBlock => '';
 
   @override
-  String get paginationAllPagesAssignedNote =>
-      'Nota: Ya has asignado todas las páginas disponibles.';
+  String get paginationAllPagesAssignedNote => '';
 
   @override
   String paginationPagesRemainingWarning(int count) {
-    return 'Aviso: Quedan $count páginas físicas sin asignar.';
+    return '';
   }
 
   @override
-  String get paginationPhysicalTotalNote =>
-      'Nota: El total de páginas se refiere a las páginas físicas del libro (hojas totales).';
+  String get paginationPhysicalTotalNote => '';
 
   @override
-  String get paginationCorrectErrors => 'CORRIJA LOS SIGUIENTES ERRORES:';
+  String get paginationCorrectErrors => '';
 
   @override
-  String get paginationMarkersLabels => 'MARCADORES / ETIQUETAS';
+  String get paginationMarkersLabels => '';
 
   @override
-  String get paginationMarkerDefaultName => 'Marcador';
+  String get paginationMarkerDefaultName => '';
 
   @override
-  String get paginationSegmentsDefaultName => 'Bloque';
+  String get paginationSegmentsDefaultName => '';
 
   @override
-  String get paginationAddMarker => 'Añadir marcador';
+  String get paginationAddMarker => '';
 
   @override
-  String get paginationLabelOptional => 'Etiqueta (opcional)';
+  String get paginationLabelOptional => '';
 
   @override
-  String get paginationType => 'Tipo:';
+  String get paginationType => '';
 
   @override
-  String get paginationArabic => 'Arábigo';
+  String get paginationArabic => '';
 
   @override
-  String get paginationRoman => 'Romano';
+  String get paginationRoman => '';
 
   @override
-  String get paginationOffset => 'Offset';
+  String get paginationOffset => '';
 
   @override
-  String get paginationMarkerLabel => 'Etiqueta del marcador';
+  String get paginationMarkerLabel => '';
 
   @override
-  String get paginationVisualPage => 'Página Visual';
+  String get paginationVisualPage => '';
 
   @override
-  String get paginationVisualPageHint => 'Ej: xiv o 501';
+  String get paginationVisualPageHint => '';
 
   @override
   String paginationPhysicalLabel(Object page) {
-    return 'Física: $page';
+    return '';
   }
 
   @override
-  String get paginationAdjustsAutomatically => 'Se ajusta automáticamente';
+  String get paginationAdjustsAutomatically => '';
 
   @override
-  String get paginationVisualMode => 'Modo visual';
+  String get paginationVisualMode => '';
 
   @override
-  String get paginationRestartFromZero => 'Empezar desde 0 en modo visual';
+  String get paginationRestartFromZero => '';
 
   @override
   String paginationEquivalentPhysical(int start, int end) {
-    return 'Equivale a físicas: $start - $end';
+    return '';
   }
 
   @override
   String paginationSectionLabel(int index) {
-    return 'Sección $index';
+    return '';
   }
 
   @override
   String paginationProgress(String current, String total) {
-    return '$current / $total';
+    return '';
   }
 
   @override
-  String get searchModeBasic => 'Básica';
+  String get searchModeBasic => '';
 
   @override
-  String get searchModeAdvanced => 'Avanzada';
+  String get searchModeAdvanced => '';
 
   @override
-  String get searchModeBoolean => 'Booleana';
+  String get searchModeBoolean => '';
 
   @override
-  String get searchAddCondition => 'Añadir condición';
+  String get searchAddCondition => '';
 
   @override
-  String get searchPreview => 'Vista previa';
+  String get searchPreview => '';
 
   @override
-  String get searchFieldTitle => 'Título';
+  String get searchFieldTitle => '';
 
   @override
-  String get searchFieldAuthor => 'Autor';
+  String get searchFieldAuthor => '';
 
   @override
-  String get searchFieldPublisher => 'Editorial';
+  String get searchFieldPublisher => '';
 
   @override
-  String get searchFieldIsbn => 'ISBN';
+  String get searchFieldIsbn => '';
 
   @override
-  String get searchFieldLanguage => 'Idioma';
+  String get searchFieldLanguage => '';
 
   @override
-  String get searchFieldOriginalTitle => 'Título original';
+  String get searchFieldOriginalTitle => '';
 
   @override
-  String get searchFieldOriginalLanguage => 'Idioma original';
+  String get searchFieldOriginalLanguage => '';
 
   @override
-  String get searchFieldYear => 'Año';
+  String get searchFieldYear => '';
 
   @override
-  String get searchFieldPages => 'Páginas';
+  String get searchFieldPages => '';
 
   @override
-  String get searchFieldStatus => 'Estado';
+  String get searchFieldStatus => '';
 
   @override
-  String get searchFieldCategory => 'Categoría';
+  String get searchFieldCategory => '';
 
   @override
-  String get searchFieldImprint => 'Sello';
+  String get searchFieldImprint => '';
 
   @override
-  String get searchFieldCollection => 'Colección';
+  String get searchFieldCollection => '';
 
   @override
-  String get searchFieldNoCover => 'Sin portada';
+  String get searchFieldNoCover => '';
 
   @override
-  String get searchFieldNotes => 'Notas';
+  String get searchFieldNotes => '';
 
   @override
-  String get searchFieldHasNotes => 'Tiene notas';
+  String get searchFieldHasNotes => '';
 
   @override
-  String get searchOpContains => 'contiene';
+  String get searchOpContains => '';
 
   @override
-  String get searchOpExactly => 'es exactamente';
+  String get searchOpExactly => '';
 
   @override
-  String get searchOpStartsWith => 'empieza por';
+  String get searchOpStartsWith => '';
 
   @override
-  String get searchOpIncludes => 'incluye';
+  String get searchOpIncludes => '';
 
   @override
-  String get searchOpNotIncludes => 'no incluye';
+  String get searchOpNotIncludes => '';
 
   @override
-  String get searchOpIncludesAll => 'incluye todos';
+  String get searchOpIncludesAll => '';
 
   @override
-  String get searchOpEquals => '=';
+  String get searchOpEquals => '';
 
   @override
-  String get searchOpNotEquals => '≠';
+  String get searchOpNotEquals => '';
 
   @override
-  String get searchOpGreaterThan => '>';
+  String get searchOpGreaterThan => '';
 
   @override
-  String get searchOpLessThan => '<';
+  String get searchOpLessThan => '';
 
   @override
-  String get searchOpBetween => 'entre';
+  String get searchOpBetween => '';
 
   @override
-  String get searchOpIs => 'es';
+  String get searchOpIs => '';
 
   @override
-  String get searchOpIsNot => 'no es';
+  String get searchOpIsNot => '';
 
   @override
-  String get paginationCurrentPageShort => 'Pág.';
+  String get paginationCurrentPageShort => '';
 
   @override
-  String get paginationStartPhysical => 'Inicio (Físico)';
+  String get paginationStartPhysical => '';
 
   @override
-  String get paginationEndPhysical => 'Fin (Físico)';
+  String get paginationEndPhysical => '';
 
   @override
-  String get paginationStartVisual => 'Inicio (Visual)';
+  String get paginationStartVisual => '';
 
   @override
-  String get paginationEndVisual => 'Fin (Visual)';
+  String get paginationEndVisual => '';
 
   @override
-  String get paginationAdvancedButton => 'Avanzada';
+  String get paginationAdvancedButton => '';
 
   @override
-  String get unknownAuthor => 'Desconocido';
+  String get unknownAuthor => '';
 
   @override
-  String get storagePermissionExplanation =>
-      'Para seleccionar una portada necesitas conceder acceso al almacenamiento. Puedes hacerlo desde los ajustes de la aplicación.';
+  String get storagePermissionExplanation => '';
 
   @override
-  String get cameraPermissionExplanation =>
-      'Para hacer una foto necesitas conceder acceso a la cámara. Puedes hacerlo desde los ajustes de la aplicación.';
+  String get cameraPermissionExplanation => '';
 
   @override
-  String get settingsAutoPruneTagsTitle => 'Limpiar categorías huérfanas';
+  String get settingsAutoPruneTagsTitle => '';
 
   @override
-  String get settingsAutoPruneTagsSub =>
-      'Elimina automáticamente las categorías que no se usan en ningún libro';
+  String get settingsAutoPruneTagsSub => '';
 
   @override
-  String get settingsExcludedPruneTagsTitle => 'Categorías excluidas';
+  String get settingsExcludedPruneTagsTitle => '';
 
   @override
   String settingsExcludedPruneTagsSub(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count categorías protegidas',
-      one: '1 categoría protegida',
-      zero: 'Sin categorías excluidas',
-    );
-    return '$_temp0';
+    return '';
   }
 
   @override
-  String get settingsPruneWarningTitle => 'Categorías huérfanas detectadas';
+  String get settingsPruneWarningTitle => '';
 
   @override
-  String get settingsPruneWarningContent =>
-      'Activar esta opción eliminará las siguientes categorías porque no se usan en ningún libro. ¿Quieres continuar?';
+  String get settingsPruneWarningContent => '';
 
   @override
-  String get settingsAutomationTitle => 'Automatización';
+  String get settingsAutomationTitle => '';
 
   @override
-  String get removeFromCollection => 'Eliminar de la colección';
+  String get removeFromCollection => '';
 
   @override
-  String get removeFromImprint => 'Eliminar del sello';
+  String get removeFromImprint => '';
 
   @override
-  String get removeFromCategory => 'Eliminar de la categoría';
+  String get removeFromCategory => '';
 
   @override
-  String get workEditionsEmpty =>
-      'No se pudieron cargar ediciones adicionales.';
+  String get workEditionsEmpty => '';
 
   @override
-  String get workEditionsUseGeneral => 'Usar metadatos generales';
+  String get workEditionsUseGeneral => '';
 
   @override
   String workEditionsCount(int count) {
-    return '$count ed.';
+    return '';
   }
 
   @override
-  String get settingsLanguageGerman => 'Alemán';
+  String get settingsLanguageGerman => '';
 
   @override
   String bulkSelectionCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count seleccionados',
-      one: '1 seleccionado',
-    );
-    return '$_temp0';
+    return '';
   }
 
   @override
-  String get bulkActionEdit => 'Editar masivamente';
+  String get bulkActionEdit => '';
 
   @override
-  String get bulkActionDuplicate => 'Duplicar';
+  String get bulkActionDuplicate => '';
 
   @override
-  String get bulkActionDelete => 'Eliminar';
+  String get bulkActionDelete => '';
 
   @override
-  String get bulkDeleteTitle => 'Eliminar libros';
+  String get bulkDeleteTitle => '';
 
   @override
   String bulkDeleteConfirm(int count) {
-    return '¿Eliminar los $count libros seleccionados? Esta acción no se puede deshacer.';
+    return '';
   }
 
   @override
   String bulkEditTitle(int count) {
-    return 'Editar $count libros';
+    return '';
   }
 
   @override
   String bulkEditSaveSuccess(int count) {
-    return 'Se han actualizado $count libros';
+    return '';
   }
 
   @override
   String bulkDuplicateSuccess(int count) {
-    return 'Se han duplicado $count libros';
+    return '';
   }
 
   @override
   String bulkDeleteSuccess(int count) {
-    return 'Se han eliminado $count libros';
+    return '';
   }
 
   @override
-  String get padlockLockedHint => 'Campo bloqueado (sin cambios)';
+  String get padlockLockedHint => '';
 
   @override
-  String get padlockUnlockedHint => 'Campo desbloqueado (se aplicará a todos)';
+  String get padlockUnlockedHint => '';
 
   @override
-  String get bulkNotesMode => 'Modo de notas';
+  String get bulkNotesMode => '';
 
   @override
-  String get bulkNotesModeOverwrite => 'Reemplazar nota existente';
+  String get bulkNotesModeOverwrite => '';
 
   @override
-  String get bulkNotesModeAppend => 'Añadir al final de la nota';
+  String get bulkNotesModeAppend => '';
 
   @override
-  String get bulkEditNoFieldsUnlocked =>
-      'Desbloquea al menos un campo para aplicar cambios';
+  String get bulkEditNoFieldsUnlocked => '';
 
   @override
-  String get authorMultiHelpTitle => 'Múltiples autores';
+  String get authorMultiHelpTitle => '';
 
   @override
-  String get authorMultiHelpContent =>
-      'Puedes indicar múltiples autores separándolos con punto y coma (;), barra (/) o coma (,). El autocompletado te sugerirá nombres individuales para cada autor.';
+  String get authorMultiHelpContent => '';
 
   @override
-  String get translatorMultiHelpTitle => 'Múltiples traductores';
+  String get translatorMultiHelpTitle => '';
 
   @override
-  String get translatorMultiHelpContent =>
-      'Puedes indicar múltiples traductores separándolos con punto y coma (;), barra (/) o coma (,). El autocompletado te sugerirá nombres individuales para cada traductor.';
+  String get translatorMultiHelpContent => '';
 
   @override
-  String get narratorMultiHelpTitle => 'Múltiples narradores';
+  String get narratorMultiHelpTitle => '';
 
   @override
-  String get narratorMultiHelpContent =>
-      'Puedes indicar múltiples narradores separándolos con punto y coma (;), barra (/) o coma (,). El autocompletado te sugerirá nombres individuales para cada narrador.';
+  String get narratorMultiHelpContent => '';
 
   @override
-  String get padlockResetTitle => '¿Bloquear campo?';
+  String get padlockResetTitle => '';
 
   @override
-  String get padlockResetContent =>
-      'Se perderán los cambios introducidos en este campo. ¿Deseas continuar?';
+  String get padlockResetContent => '';
 
   @override
-  String get storageDbMoveSuccess =>
-      'Base de datos movida correctamente. Reiniciando la aplicación...';
+  String get storageDbMoveSuccess => '';
 
   @override
-  String get storageDbErrorNotWritable =>
-      'No se puede escribir en la carpeta seleccionada. Prueba con otra ubicación.';
+  String get storageDbErrorNotWritable => '';
 
   @override
-  String get storageDbErrorNeedsAllFiles =>
-      'No se puede escribir en la carpeta seleccionada. En Android 11 o superior, activa «Acceso a todos los archivos» en los ajustes de almacenamiento para usar carpetas externas.';
+  String get storageDbErrorNeedsAllFiles => '';
 
   @override
-  String get storageDbErrorSameFolder =>
-      'La base de datos ya está en la carpeta seleccionada.';
+  String get storageDbErrorSameFolder => '';
 
   @override
-  String get storageDbErrorSourceMissing =>
-      'No se ha encontrado el archivo de la base de datos actual.';
+  String get storageDbErrorSourceMissing => '';
 
   @override
-  String get storageDbErrorCloseFailed =>
-      'No se pudo cerrar la base de datos de forma segura. No se ha movido nada; inténtalo de nuevo.';
+  String get storageDbErrorCloseFailed => '';
 
   @override
-  String get storageDbErrorCopyFailed =>
-      'Error al copiar la base de datos. Tus datos no han cambiado. Reiniciando la aplicación...';
+  String get storageDbErrorCopyFailed => '';
 
   @override
   String storageCoversMoved(int count) {
-    return 'Portadas movidas: $count';
+    return '';
   }
 
   @override
-  String get dbMissingTitle => 'Biblioteca no encontrada';
+  String get dbMissingTitle => '';
 
   @override
   String dbMissingBody(String path) {
-    return 'No se encontró la base de datos de la biblioteca en la carpeta personalizada:\n$path\n\nSi está en un almacenamiento extraíble, conéctalo y reintenta. También puedes volver a la ubicación predeterminada; allí se abrirá la biblioteca existente o se creará una vacía.';
+    return '';
   }
 
   @override
-  String get dbMissingUseDefault => 'Usar ubicación predeterminada';
+  String get dbMissingUseDefault => '';
 
   @override
-  String get bookFormFinishDateRequired =>
-      'La fecha de finalización es obligatoria cuando el libro está marcado como Leído';
+  String get bookFormFinishDateRequired => '';
 
   @override
-  String get ownershipEventDeleteConfirm =>
-      '¿Eliminar esta entrada del historial de propiedad?';
+  String get ownershipEventDeleteConfirm => '';
 
   @override
-  String get mediaTypeReading => 'Lectura';
+  String get mediaTypeReading => '';
 
   @override
-  String get mediaTypeAudio => 'Audio';
+  String get mediaTypeAudio => '';
 
   @override
-  String get mediaTypeBoth => 'Ambos';
+  String get mediaTypeBoth => '';
 
   @override
-  String get fieldNarrator => 'Narrador';
+  String get fieldNarrator => '';
 
   @override
-  String get fieldPlatform => 'Plataforma';
+  String get fieldPlatform => '';
 
   @override
-  String get fieldDuration => 'Duración total';
+  String get fieldDuration => '';
 
   @override
-  String get fieldAudioPosition => 'Posición actual';
+  String get fieldAudioPosition => '';
 
   @override
-  String get durationInvalid => 'Usa hh:mm o un número de horas';
+  String get durationInvalid => '';
 
   @override
-  String get audioPositionBeyondDuration =>
-      'La posición supera la duración total';
+  String get audioPositionBeyondDuration => '';
 
   @override
-  String get audioProgressTitle => 'Progreso de escucha';
+  String get audioProgressTitle => '';
 
   @override
-  String get audioDurationMissing =>
-      'Indica la duración total en la ficha del libro para registrar el progreso';
+  String get audioDurationMissing => '';
 
   @override
   String audioProgress(String current, String total, String percent) {
-    return '$current / $total · $percent%';
+    return '';
   }
 
   @override
-  String get fieldAudioPublisher => 'Editorial del audio';
+  String get fieldAudioPublisher => '';
 
   @override
-  String get fieldAudioIdentifier => 'ISBN / ASIN del audio';
+  String get fieldAudioIdentifier => '';
 
   @override
-  String get mixedStartTitle => '¿Dónde empiezas?';
+  String get mixedStartTitle => '';
 
   @override
-  String get mixedStartPage => 'Página de inicio';
+  String get mixedStartPage => '';
 
   @override
-  String get mixedStartPosition => 'Posición de inicio';
+  String get mixedStartPosition => '';
 
   @override
   String mixedLastAudio(String position) {
-    return 'Último audio: $position';
+    return '';
   }
 
   @override
   String mixedLastPage(String page) {
-    return 'Última página leída: $page';
+    return '';
   }
 
   @override
-  String get mixedOverlapWarning =>
-      'Empiezas antes de donde lo dejaste en este medio: ese tramo se contará una sola vez.';
+  String get mixedOverlapWarning => '';
 
   @override
-  String get mixedSkip => 'Seguir donde lo dejé';
+  String get mixedSkip => '';
 
   @override
-  String get mixedContinue => 'Continuar';
+  String get mixedContinue => '';
 
   @override
-  String get mixedInvalidPage => 'Introduce una página válida';
+  String get mixedInvalidPage => '';
 
   @override
-  String get mixedSuggested => 'Estimación según las secciones';
+  String get mixedSuggested => '';
 
   @override
-  String get audioAnchorStart => 'Inicio en audio';
+  String get audioAnchorStart => '';
 
   @override
-  String get audioAnchorEnd => 'Fin en audio';
+  String get audioAnchorEnd => '';
 
   @override
-  String get audioAnchorMarker => 'Posición en audio';
+  String get audioAnchorMarker => '';
 
   @override
-  String get audioSectionStart => 'Inicio';
+  String get audioSectionStart => '';
 
   @override
-  String get audioSectionEnd => 'Fin';
+  String get audioSectionEnd => '';
 
   @override
-  String get audioSectionsButton => 'Secciones';
+  String get audioSectionsButton => '';
 
   @override
-  String get fieldMediaType => 'Tipo de medio';
+  String get fieldMediaType => '';
 
   @override
-  String get statsListeningTitle => 'ESCUCHA';
+  String get statsListeningTitle => '';
 
   @override
-  String get statsListeningSub => 'tiempo escuchado';
+  String get statsListeningSub => '';
 
   @override
-  String get statsDailyListeningTitle => 'ESCUCHA DIARIA';
+  String get statsDailyListeningTitle => '';
 
   @override
-  String get statsOptListeningTitle => 'Tiempo escuchado';
+  String get statsOptListeningTitle => '';
 
   @override
-  String get statsOptListeningSub => 'Total de horas de audiolibro escuchadas';
+  String get statsOptListeningSub => '';
 
   @override
-  String get statsOptDailyListeningTitle => 'Escucha diaria';
+  String get statsOptDailyListeningTitle => '';
 
   @override
-  String get statsOptDailyListeningSub => 'Horas escuchadas por día';
+  String get statsOptDailyListeningSub => '';
 
   @override
-  String get statsGoalTypeListening => 'Horas escuchadas';
+  String get statsGoalTypeListening => '';
 
   @override
-  String get statsGoalTargetTimeLabel => 'Objetivo (hh:mm o horas)';
+  String get statsGoalTargetTimeLabel => '';
 
   @override
   String statsGoalRemainingTime(String time) {
-    return 'Faltan $time';
+    return '';
   }
 
   @override
-  String get statsHeatmapTitle => 'ACTIVIDAD';
+  String get statsHeatmapTitle => '';
 
   @override
-  String get statsOptHeatmapTitle => 'Mapa de actividad';
+  String get statsOptHeatmapTitle => '';
 
   @override
-  String get statsOptHeatmapSub => 'Calendario de días de lectura y escucha';
+  String get statsOptHeatmapSub => '';
 
   @override
-  String get statsHeatmapAll => 'Todo';
+  String get statsHeatmapAll => '';
 
   @override
-  String get statsHeatmapPages => 'Páginas';
+  String get statsHeatmapPages => '';
 
   @override
-  String get statsHeatmapListening => 'Escucha';
+  String get statsHeatmapListening => '';
 
   @override
   String statsHeatmapActiveDays(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count días activos',
-      one: '1 día activo',
-    );
-    return '$_temp0';
+    return '';
   }
 }
