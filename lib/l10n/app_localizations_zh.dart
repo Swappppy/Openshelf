@@ -9,554 +9,560 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => '';
+  String get appTitle => 'Openshelf';
 
   @override
   String errorPrefix(String message) {
-    return '';
+    return '错误: $message';
   }
 
   @override
   String errorGeneric(String error) {
-    return '';
+    return '错误: $error';
   }
 
   @override
   String criticalStartError(String error) {
-    return '';
+    return '启动应用时出错: $error';
   }
 
   @override
-  String get navLibrary => '';
+  String get navLibrary => '图书馆';
 
   @override
-  String get navShelves => '';
+  String get navShelves => '书架';
 
   @override
-  String get navStats => '';
+  String get navStats => '统计';
 
   @override
-  String get libraryTitle => '';
+  String get libraryTitle => '图书馆';
 
   @override
-  String get libraryEmpty => '';
+  String get libraryEmpty => '你的书架是空的';
 
   @override
-  String get libraryEmptyHint => '';
+  String get libraryEmptyHint => '你的第一本书会是什么？';
 
   @override
-  String get libraryAddFirstBook => '';
+  String get libraryAddFirstBook => '添加第一本书';
 
   @override
-  String get libraryNoResults => '';
+  String get libraryNoResults => '没有结果';
 
   @override
-  String get libraryNoResultsHint => '';
+  String get libraryNoResultsHint => '试试其他筛选条件';
 
   @override
-  String get addBook => '';
+  String get addBook => '添加图书';
 
   @override
-  String get displaySettings => '';
+  String get displaySettings => '在图书馆显示';
 
   @override
-  String get displaySettingsDragHint => '';
+  String get displaySettingsDragHint => '拖动以重新排序';
 
   @override
-  String get settingsButton => '';
+  String get settingsButton => '设置';
 
   @override
-  String get fieldAuthor => '';
+  String get fieldAuthor => '作者';
 
   @override
-  String get fieldPublisher => '';
+  String get fieldPublisher => '出版社';
 
   @override
-  String get fieldYear => '';
+  String get fieldYear => '出版年份';
 
   @override
-  String get fieldRating => '';
+  String get fieldRating => '评分';
 
   @override
-  String get fieldTags => '';
+  String get fieldTags => '标签';
 
   @override
-  String get fieldReadingProgress => '';
+  String get fieldReadingProgress => '阅读进度';
 
   @override
-  String get fieldStatusChip => '';
+  String get fieldStatusChip => '状态标识';
 
   @override
-  String get searchHint => '';
+  String get searchHint => '按标题搜索...';
 
   @override
-  String get filterAuthor => '';
+  String get filterAuthor => '作者';
 
   @override
-  String get filterIsbn => '';
+  String get filterIsbn => 'ISBN';
 
   @override
-  String get filterPublisher => '';
+  String get filterPublisher => '出版社';
 
   @override
-  String get filterCollection => '';
+  String get filterCollection => '收藏';
 
   @override
-  String get filterImprintLabel => '';
+  String get filterImprintLabel => '出版商标‌';
 
   @override
   String imprintBookCount(int count) {
-    return '';
+    return '图书数量 $count';
   }
 
   @override
-  String get filterTagsLabel => '';
+  String get filterTagsLabel => '类别';
 
   @override
-  String get done => '';
+  String get done => '确定';
 
   @override
-  String get loading => '';
+  String get loading => '加载中...';
 
   @override
-  String get loadingImport => '';
+  String get loadingImport => '正在导入图书，请稍候...';
 
   @override
-  String get loadingExport => '';
+  String get loadingExport => '正在导出图书，请稍候...';
 
   @override
-  String get exportProgressData => '';
+  String get exportProgressData => '正在导出数据...';
 
   @override
-  String get exportProgressMedia => '';
+  String get exportProgressMedia => '准备媒体文件...';
 
   @override
-  String get exportProgressCompress => '';
+  String get exportProgressCompress => '正在压缩备份...';
 
   @override
-  String get exportProgressFinalize => '';
+  String get exportProgressFinalize => '正在打开分享菜单...';
 
   @override
   String exportSaveSuccess(String path) {
-    return '';
+    return '备份已保存到 $path';
   }
 
   @override
-  String get cancel => '';
+  String get cancel => '取消';
 
   @override
-  String get save => '';
+  String get save => '保存';
 
   @override
-  String get delete => '';
+  String get delete => '删除';
 
   @override
-  String get create => '';
+  String get create => '创建';
 
   @override
-  String get edit => '';
+  String get edit => '编辑';
 
   @override
-  String get duplicate => '';
+  String get duplicate => '复制';
 
   @override
-  String get photo => '';
+  String get photo => '图片';
 
   @override
-  String get url => '';
+  String get url => 'URL';
 
   @override
-  String get download => '';
+  String get download => '下载';
 
   @override
-  String get retry => '';
+  String get retry => '重试';
 
   @override
-  String get share => '';
+  String get share => '分享';
 
   @override
-  String get saveToDevice => '';
+  String get saveToDevice => '保存到设备';
 
   @override
-  String get addBookModalTitle => '';
+  String get addBookModalTitle => '增加图书';
 
   @override
-  String get addBookModalSubtitle => '';
+  String get addBookModalSubtitle => '‌请选择添加图书的方式';
 
   @override
-  String get addManually => '';
+  String get addManually => '手动添加';
 
   @override
-  String get addManuallySubtitle => '';
+  String get addManuallySubtitle => '请自行填写数据';
 
   @override
-  String get searchBook => '';
+  String get searchBook => '搜索图书';
 
   @override
-  String get searchBookSubtitle => '';
+  String get searchBookSubtitle => '按书名、作者或 ISBN';
 
   @override
-  String get scanBarcode => '';
+  String get scanBarcode => '扫描条形码';
 
   @override
-  String get scanBarcodeSubtitle => '';
+  String get scanBarcodeSubtitle => '把相机对准ISBN';
 
   @override
-  String get scanIsbnText => '';
+  String get scanIsbnText => '扫描ISBN号码';
 
   @override
-  String get scanIsbnTextSubtitle => '';
+  String get scanIsbnTextSubtitle => '对准打印的数字';
 
   @override
-  String get scanIsbnSelect => '';
+  String get scanIsbnSelect => '点击 ISBN 以选择它';
 
   @override
-  String get scanOcrHoldMessage => '';
+  String get scanOcrHoldMessage => '保持画面几秒钟...';
 
   @override
-  String get scanBarcodePermission => '';
+  String get scanBarcodePermission => '扫描条形码需要相机权限';
 
   @override
-  String get scanBatch => '';
+  String get scanBatch => '批量扫描';
 
   @override
-  String get scanBatchSubtitle => '';
+  String get scanBatchSubtitle => '连续扫描多本书';
 
   @override
-  String get searchHistoryTitle => '';
+  String get searchHistoryTitle => '搜索与扫描历史';
 
   @override
-  String get searchHistorySubtitle => '';
+  String get searchHistorySubtitle => '查看搜索历史和失败/离线的扫描';
 
   @override
-  String get searchHistoryEmpty => '';
+  String get searchHistoryEmpty => '没有搜索或扫描历史';
 
   @override
-  String get searchHistoryClear => '';
+  String get searchHistoryClear => '清除历史';
 
   @override
-  String get searchHistoryTypeBarcode => '';
+  String get searchHistoryTypeBarcode => '扫描条形码';
 
   @override
-  String get searchHistoryTypeBatch => '';
+  String get searchHistoryTypeBatch => '批量扫描';
 
   @override
-  String get searchHistoryTypeText => '';
+  String get searchHistoryTypeText => '文本搜索';
 
   @override
-  String get searchHistoryStatusSuccess => '';
+  String get searchHistoryStatusSuccess => '成功';
 
   @override
-  String get searchHistoryStatusFailed => '';
+  String get searchHistoryStatusFailed => '失败';
 
   @override
-  String get searchHistoryStatusPending => '';
+  String get searchHistoryStatusPending => '待处理‌';
 
   @override
-  String get searchHistorySaved => '';
+  String get searchHistorySaved => '历史已保存';
 
   @override
-  String get scanModeBarcode => '';
+  String get scanModeBarcode => '条形码';
 
   @override
-  String get scanModeIsbn => '';
+  String get scanModeIsbn => 'ISBN号码';
 
   @override
-  String get bookFormNewTitle => '';
+  String get bookFormNewTitle => '新书';
 
   @override
-  String get bookFormEditTitle => '';
+  String get bookFormEditTitle => '编辑图书';
 
   @override
-  String get tabMain => '';
+  String get tabMain => '主页';
 
   @override
-  String get tabDetails => '';
+  String get tabDetails => '详情';
 
   @override
-  String get fieldTitle => '';
+  String get fieldTitle => '书名';
 
   @override
-  String get fieldSubtitle => '';
+  String get fieldSubtitle => '副书名';
 
   @override
-  String get fieldDescription => '';
+  String get fieldDescription => '描述';
 
   @override
-  String get fieldIsbn => '';
+  String get fieldIsbn => 'ISBN';
 
   @override
-  String get fieldLanguage => '';
+  String get fieldLanguage => '语言';
 
   @override
-  String get fieldIsTranslation => '';
+  String get fieldIsTranslation => '是翻译吗？';
 
   @override
-  String get fieldOriginalTitle => '';
+  String get fieldOriginalTitle => '原著书名';
 
   @override
-  String get fieldOriginalLanguage => '';
+  String get fieldOriginalLanguage => '原著语言';
 
   @override
-  String get fieldTranslator => '';
+  String get fieldTranslator => '译者';
 
   @override
-  String get fieldReads => '';
+  String get fieldReads => '阅读';
 
   @override
-  String get fieldCopies => '';
+  String get fieldCopies => '副本';
 
   @override
-  String get fieldTotalPages => '';
+  String get fieldTotalPages => '总页数';
 
   @override
-  String get fieldTotalBooks => '';
+  String get fieldTotalBooks => '图书总数';
 
   @override
-  String get fieldCurrentPage => '';
+  String get fieldCurrentPage => '当前页';
 
   @override
-  String get fieldNotes => '';
+  String get fieldNotes => '笔记';
 
   @override
-  String get fieldCollection => '';
+  String get fieldCollection => '收藏 / 系列';
 
   @override
-  String get fieldCollectionNumber => '';
+  String get fieldCollectionNumber => '收藏数量';
 
   @override
-  String get sectionBasicInfo => '';
+  String get sectionBasicInfo => '基本信息';
 
   @override
-  String get sectionCategories => '';
+  String get sectionCategories => '类别';
 
   @override
-  String get sectionReadingStatus => '';
+  String get sectionReadingStatus => '阅读状态';
 
   @override
-  String get sectionFormat => '';
+  String get sectionFormat => '格式';
 
   @override
-  String get sectionRating => '';
+  String get sectionRating => '评分';
 
   @override
-  String get sectionImprint => '';
+  String get sectionImprint => '出版商标';
 
   @override
-  String get coverPickPhoto => '';
+  String get coverPickPhoto => '拍照';
 
   @override
-  String get coverPickUrl => '';
+  String get coverPickUrl => 'URL';
 
   @override
-  String get coverSearch => '';
+  String get coverSearch => '搜索';
 
   @override
-  String get coverUrlDialogTitle => '';
+  String get coverUrlDialogTitle => '封面图片网址';
 
   @override
-  String get coverUrlHint => '';
+  String get coverUrlHint => 'https://ejemplo.com/portada.jpg';
 
   @override
-  String get coverDownloadError => '';
+  String get coverDownloadError => '无法下载图片';
 
   @override
-  String get imageProcessError => '';
+  String get imageProcessError => '无法处理图片';
 
   @override
-  String get imageProcessing => '';
+  String get imageProcessing => '正在处理图片...';
 
   @override
-  String get imagePreparing => '';
+  String get imagePreparing => '正在准备图片...';
 
   @override
-  String get imageOptimizing => '';
+  String get imageOptimizing => '正在优化图片...';
 
   @override
-  String get cropCoverTitle => '';
+  String get cropCoverTitle => '裁剪封面';
 
   @override
   String get cropImprintTitle => '';
 
   @override
-  String get tagSearchOrCreate => '';
+  String get tagSearchOrCreate => '搜索或创建类别';
 
   @override
-  String get tagCreateHint => '';
+  String get tagCreateHint => '输入并按确定键以添加或创建';
 
   @override
-  String get tagNoCategories => '';
+  String get tagNoCategories => '还没有创建类别';
 
   @override
-  String get imprintSearch => '';
+  String get imprintSearch => '搜索出版社';
 
   @override
-  String get requiredField => '';
+  String get requiredField => '必填项';
 
   @override
-  String get statusWantToRead => '';
+  String get statusWantToRead => '想读';
 
   @override
-  String get statusReading => '';
+  String get statusReading => '在读';
 
   @override
-  String get statusRead => '';
+  String get statusRead => '已读';
 
   @override
-  String get statusAbandoned => '';
+  String get statusAbandoned => '放弃';
 
   @override
-  String get statusPaused => '';
+  String get statusPaused => '暂停';
 
   @override
-  String get ownershipStatusBought => '';
+  String get ownershipStatusBought => '已购买';
 
   @override
-  String get ownershipStatusGifted => '';
+  String get ownershipStatusGifted => '赠送';
 
   @override
-  String get ownershipStatusBorrowed => '';
+  String get ownershipStatusBorrowed => '借阅';
 
   @override
-  String get ownershipStatusReturned => '';
+  String get ownershipStatusReturned => '已归还';
 
   @override
-  String get ownershipStatusSold => '';
+  String get ownershipStatusSold => '已售';
 
   @override
-  String get ownershipStatusOther => '';
+  String get ownershipStatusOther => '其它';
 
   @override
-  String get formatPaperback => '';
+  String get formatPaperback => '平装本';
 
   @override
-  String get formatHardcover => '';
+  String get formatHardcover => '精装本';
 
   @override
-  String get formatLeatherbound => '';
+  String get formatLeatherbound => '皮面精装';
 
   @override
-  String get formatRustic => '';
+  String get formatRustic => '软面平装';
 
   @override
-  String get formatDigital => '';
+  String get formatDigital => '数码';
 
   @override
-  String get formatOther => '';
+  String get formatOther => '其它';
 
   @override
-  String get bookDetailNotFound => '';
+  String get bookDetailNotFound => '图书没找到';
 
   @override
-  String get bookDetailPagePickerTitle => '';
+  String get bookDetailPagePickerTitle => '当前页';
 
   @override
-  String get bookDetailNotesTitle => '';
+  String get bookDetailNotesTitle => '个人笔记';
 
   @override
-  String get bookDetailNotesHint => '';
+  String get bookDetailNotesHint => '在这里书写你的笔记...';
 
   @override
-  String get bookDetailNotesEmpty => '';
+  String get bookDetailNotesEmpty => '点击添加笔记...';
 
   @override
-  String get bookDetailDeleteTitle => '';
+  String get bookDetailDeleteTitle => '删除图书';
 
   @override
   String bookDetailDeleteConfirm(String title) {
-    return '';
+    return '删除 \"$title\"？ 此操作不能撤销。';
   }
 
   @override
-  String get bookDetailDuplicateTitle => '';
+  String get bookDetailDuplicateTitle => '复制图书';
 
   @override
   String bookDetailDuplicateConfirm(String title) {
-    return '';
+    return '你想创建一个 \"$title\"的完全副本吗？';
   }
 
   @override
-  String get bookDetailNewReadingWholeBook => '';
+  String get bookDetailNewReadingWholeBook => '整本书';
 
   @override
-  String get bookDetailNewReadingWholeBookDescription => '';
+  String get bookDetailNewReadingWholeBookDescription => '从今天开始将记录一次完整的重读。';
 
   @override
-  String get bookDetailNewReadingSections => '';
+  String get bookDetailNewReadingSections => '章节';
 
   @override
   String bookDetailNewReadingSectionsCount(int count) {
-    return '';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sections',
+      one: '1 section',
+    );
+    return '$_temp0';
   }
 
   @override
   String bookDetailNewReadingReadCount(Object count) {
-    return '';
+    return '阅读 ${count}x';
   }
 
   @override
-  String get bookDetailNewReadingSelectSections => '';
+  String get bookDetailNewReadingSelectSections => '选择要重读的章节';
 
   @override
-  String get bookDetailStartNewReadingPrompt => '';
+  String get bookDetailStartNewReadingPrompt => '你想开始一次新的阅读吗？';
 
   @override
-  String get bookDetailStartNewReadingTitle => '';
+  String get bookDetailStartNewReadingTitle => '新阅读';
 
   @override
-  String get bookDetailStartNewReadingButton => '';
+  String get bookDetailStartNewReadingButton => '开始新阅读';
 
   @override
-  String get selectAll => '';
+  String get selectAll => '选择所有';
 
   @override
-  String get bookDetailDeleteReadPrompt => '';
+  String get bookDetailDeleteReadPrompt => '要删除最后一次正在进行的阅读吗？本次会话的日期将会丢失。';
 
   @override
-  String get bookDetailReadHistoryTitle => '';
+  String get bookDetailReadHistoryTitle => '阅读历史';
 
   @override
-  String get bookDetailReadOngoing => '';
+  String get bookDetailReadOngoing => '进行中';
 
   @override
   String bookDetailReadNumber(int number) {
-    return '';
+    return '阅读 $number';
   }
 
   @override
   String bookDetailReadEditDialogTitle(Object number) {
-    return '';
+    return '编辑阅读 $number';
   }
 
   @override
-  String get bookDetailReadDeleteConfirm => '';
+  String get bookDetailReadDeleteConfirm => '要删除这条历史记录吗？';
 
   @override
-  String get bookDetailReadNumberLabel => '';
+  String get bookDetailReadNumberLabel => '阅读数量';
 
   @override
-  String get bookDetailFieldPages => '';
+  String get bookDetailFieldPages => '页';
 
   @override
-  String get bookDetailFieldCategories => '';
+  String get bookDetailFieldCategories => '类别';
 
   @override
-  String get bookDetailFieldFormat => '';
+  String get bookDetailFieldFormat => '格式';
 
   @override
-  String get bookDetailFieldRating => '';
+  String get bookDetailFieldRating => '评分';
 
   @override
   String get bookDetailFieldImprintSection => '';
 
   @override
-  String get bookDetailFieldPersonalNotes => '';
+  String get bookDetailFieldPersonalNotes => '个人笔记';
 
   @override
-  String get bookDetailFieldAdded => '';
+  String get bookDetailFieldAdded => '添加';
 
   @override
-  String get bookDetailFieldStarted => '';
+  String get bookDetailFieldStarted => '开始阅读';
 
   @override
   String get bookDetailFieldFinished => '';
