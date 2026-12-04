@@ -672,7 +672,7 @@
     "@bookDetailFieldRating": {
         "description": "Etiqueta de sección de valoración en detalle"
     },
-    "bookDetailFieldImprintSection": "",
+    "bookDetailFieldImprintSection": "出版品牌",
     "@bookDetailFieldImprintSection": {
         "description": "Etiqueta de sección de sello editorial en detalle"
     },
@@ -688,27 +688,27 @@
     "@bookDetailFieldStarted": {
         "description": "Etiqueta del campo de inicio de lectura"
     },
-    "bookDetailFieldFinished": "",
+    "bookDetailFieldFinished": "结束阅读",
     "@bookDetailFieldFinished": {
         "description": "Etiqueta del campo de fin de lectura"
     },
-    "fieldOwnershipStatus": "",
+    "fieldOwnershipStatus": "归属状态",
     "@fieldOwnershipStatus": {
         "description": "Etiqueta del campo de estado de propiedad"
     },
-    "ownershipHistoryTitle": "",
+    "ownershipHistoryTitle": "归属历史",
     "@ownershipHistoryTitle": {
         "description": "Título de la sección de historial de propiedad"
     },
-    "ownershipLogEmpty": "",
+    "ownershipLogEmpty": "没有归属事件记录。",
     "@ownershipLogEmpty": {
         "description": "Mensaje de registro de propiedad vacío"
     },
-    "ownershipEventPerson": "",
+    "ownershipEventPerson": "个人 / 谁",
     "@ownershipEventPerson": {
         "description": "Persona en evento de propiedad"
     },
-    "ownershipEventDate": "",
+    "ownershipEventDate": "日期",
     "@ownershipEventDate": {
         "description": "Fecha del evento de propiedad"
     },
@@ -716,7 +716,7 @@
     "@ownershipEventNotes": {
         "description": "Notas para el evento de propiedad"
     },
-    "pageProgress": "",
+    "pageProgress": "{current} / {total} 页 · {percent}%",
     "@pageProgress": {
         "description": "Progreso de lectura en formato páginas",
         "placeholders": {
@@ -731,7 +731,7 @@
             }
         }
     },
-    "pageProgressShort": "",
+    "pageProgressShort": "{current} / {total}",
     "@pageProgressShort": {
         "description": "Progreso de lectura corto",
         "placeholders": {
@@ -743,7 +743,7 @@
             }
         }
     },
-    "pageSuffix": "",
+    "pageSuffix": "{count} 页。",
     "@pageSuffix": {
         "description": "Número de páginas con sufijo",
         "placeholders": {
@@ -752,7 +752,7 @@
             }
         }
     },
-    "pagesLabel": "",
+    "pagesLabel": "页",
     "@pagesLabel": {
         "description": "Etiqueta genérica de páginas"
     },
@@ -768,11 +768,11 @@
     "@shelvesSectionMine": {
         "description": "Encabezado de sección de estanterías personalizadas"
     },
-    "shelvesSectionManagement": "",
+    "shelvesSectionManagement": "管理",
     "@shelvesSectionManagement": {
         "description": "Encabezado de sección de gestión"
     },
-    "shelfAllBooks": "",
+    "shelfAllBooks": "所有图书",
     "@shelfAllBooks": {
         "description": "Estantería de todos los libros"
     },
@@ -780,11 +780,11 @@
     "@shelfReading": {
         "description": "Estantería de libros en lectura"
     },
-    "shelfRead": "",
+    "shelfRead": "已读",
     "@shelfRead": {
         "description": "Estantería de libros leídos"
     },
-    "booksReadProgress": "",
+    "booksReadProgress": "{readCount} / {totalCount} 已读图书",
     "@booksReadProgress": {
         "description": "Etiqueta de progreso de libros leídos",
         "placeholders": {
@@ -796,196 +796,196 @@
             }
         }
     },
-    "shelfWantToRead": "",
+    "shelfWantToRead": "待读",
     "@shelfWantToRead": {
         "description": "Estantería de libros por leer"
     },
-    "shelfAbandoned": "",
+    "shelfAbandoned": "放弃",
     "@shelfAbandoned": {
         "description": "Estantería de libros abandonados"
     },
-    "shelfPaused": "",
+    "shelfPaused": "暂停",
     "@shelfPaused": {
         "description": "Estantería de libros pausados"
     },
-    "shelfNewTooltip": "",
+    "shelfNewTooltip": "新书架",
     "@shelfNewTooltip": {
         "description": "Tooltip del botón de nueva estantería"
     },
-    "shelfEmpty": "",
+    "shelfEmpty": "你没有定制书架",
     "@shelfEmpty": {
         "description": "Estado vacío de estanterías personalizadas"
     },
-    "shelfEmptySubtitle": "",
+    "shelfEmptySubtitle": "按你喜欢的方式整理图书",
     "@shelfEmptySubtitle": {
         "description": "Subtítulo del estado vacío de estanterías"
     },
-    "shelvesAddFirstShelf": "",
+    "shelvesAddFirstShelf": "创建书架",
     "@shelvesAddFirstShelf": {
         "description": "Texto del botón de acción en el estado vacío de las estanterías"
     },
-    "shelfBooksEmpty": "",
+    "shelfBooksEmpty": "这个书架没有图书",
     "@shelfBooksEmpty": {
         "description": "Estado vacío de libros en una estantería"
     },
-    "shelfBooksEmptyHint": "",
+    "shelfBooksEmptyHint": "符合筛选条件的书会显示在这里。",
     "@shelfBooksEmptyHint": {
         "description": "Sugerencia para estantería vacía"
     },
-    "shelfStatusBooksEmpty": "",
+    "shelfStatusBooksEmpty": "这儿没有图书",
     "@shelfStatusBooksEmpty": {
         "description": "Estado vacío de libros por estado"
     },
-    "shelfFormNew": "",
+    "shelfFormNew": "新书架",
     "@shelfFormNew": {
         "description": "Título del formulario de nueva estantería"
     },
-    "shelfFormEdit": "",
+    "shelfFormEdit": "编辑书架",
     "@shelfFormEdit": {
         "description": "Título del formulario de editar estantería"
     },
-    "shelfFormNameLabel": "",
+    "shelfFormNameLabel": "书架名称",
     "@shelfFormNameLabel": {
         "description": "Label del campo nombre de estantería"
     },
-    "collectionNameLabel": "",
+    "collectionNameLabel": "收藏名称",
     "@collectionNameLabel": {
         "description": "Label del campo nombre de colección"
     },
-    "shelfFormSectionStatus": "",
+    "shelfFormSectionStatus": "在读状态",
     "@shelfFormSectionStatus": {
         "description": "Sección de estado en formulario de estantería"
     },
-    "shelfFormSectionTitle": "",
+    "shelfFormSectionTitle": "Title",
     "@shelfFormSectionTitle": {
         "description": "Sección de título en formulario de estantería"
     },
-    "shelfFormSectionAuthor": "",
+    "shelfFormSectionAuthor": "作者",
     "@shelfFormSectionAuthor": {
         "description": "Sección de autor en formulario de estantería"
     },
-    "shelfFormSectionPublisher": "",
+    "shelfFormSectionPublisher": "出版社",
     "@shelfFormSectionPublisher": {
         "description": "Sección de editorial en formulario de estantería"
     },
-    "shelfFormSectionIsbn": "",
+    "shelfFormSectionIsbn": "ISBN",
     "@shelfFormSectionIsbn": {
         "description": "Sección de ISBN en formulario de estantería"
     },
-    "shelfFormSectionCollection": "",
+    "shelfFormSectionCollection": "收藏",
     "@shelfFormSectionCollection": {
         "description": "Sección de colección en formulario de estantería"
     },
-    "shelfFormSectionCategories": "",
+    "shelfFormSectionCategories": "类别",
     "@shelfFormSectionCategories": {
         "description": "Sección de categorías en formulario de estantería"
     },
-    "shelfFormSectionImprint": "",
+    "shelfFormSectionImprint": "出版品牌",
     "@shelfFormSectionImprint": {
         "description": "Sección de sello en formulario de estantería"
     },
-    "shelfFormHintTitle": "",
+    "shelfFormHintTitle": "按书名搜索",
     "@shelfFormHintTitle": {
         "description": "Placeholder del filtro de título en estantería"
     },
-    "shelfFormHintAuthor": "",
+    "shelfFormHintAuthor": "作者姓名",
     "@shelfFormHintAuthor": {
         "description": "Placeholder del filtro de autor en estantería"
     },
-    "shelfFormHintPublisher": "",
+    "shelfFormHintPublisher": "出版社名称",
     "@shelfFormHintPublisher": {
         "description": "Placeholder del filtro de editorial en estantería"
     },
-    "shelfFormHintIsbn": "",
+    "shelfFormHintIsbn": "ISBN",
     "@shelfFormHintIsbn": {
         "description": "Placeholder del filtro de ISBN en estantería"
     },
-    "shelfFormHintCollection": "",
+    "shelfFormHintCollection": "收藏名称",
     "@shelfFormHintCollection": {
         "description": "Placeholder del filtro de colección en estantería"
     },
-    "shelfFormStatusAny": "",
+    "shelfFormStatusAny": "Any",
     "@shelfFormStatusAny": {
         "description": "Opción de estado: cualquiera en formulario de estantería"
     },
-    "shelfOptionEdit": "",
+    "shelfOptionEdit": "编辑书架",
     "@shelfOptionEdit": {
         "description": "Opción de menú: editar estantería"
     },
-    "shelfOptionDelete": "",
+    "shelfOptionDelete": "删除",
     "@shelfOptionDelete": {
         "description": "Opción de menú: eliminar estantería"
     },
-    "shelfStatusLabelReading": "",
+    "shelfStatusLabelReading": "在读",
     "@shelfStatusLabelReading": {
         "description": "Etiqueta de estado: leyendo en subtítulo de estantería"
     },
-    "shelfStatusLabelRead": "",
+    "shelfStatusLabelRead": "已读",
     "@shelfStatusLabelRead": {
         "description": "Etiqueta de estado: leídos en subtítulo de estantería"
     },
-    "shelfStatusLabelWantToRead": "",
+    "shelfStatusLabelWantToRead": "待读",
     "@shelfStatusLabelWantToRead": {
         "description": "Etiqueta de estado: por leer en subtítulo de estantería"
     },
-    "shelfStatusLabelAbandoned": "",
+    "shelfStatusLabelAbandoned": "放弃",
     "@shelfStatusLabelAbandoned": {
         "description": "Etiqueta de estado: abandonados en subtítulo de estantería"
     },
-    "shelfStatusLabelPaused": "",
+    "shelfStatusLabelPaused": "暂停",
     "@shelfStatusLabelPaused": {
         "description": "Etiqueta de estado: pausados en subtítulo de estantería"
     },
-    "managementCategories": "",
+    "managementCategories": "类别",
     "@managementCategories": {
         "description": "Sección de gestión: categorías"
     },
-    "managementCategoryCount": "",
+    "managementCategoryCount": "图书数量",
     "@managementCategoryCount": {
         "description": "Número de libros en una categoría"
     },
-    "managementImprints": "",
+    "managementImprints": "出版品牌",
     "@managementImprints": {
         "description": "Sección de gestión: sellos editoriales"
     },
-    "managementCollections": "",
+    "managementCollections": "收藏",
     "@managementCollections": {
         "description": "Sección de gestión: colecciones"
     },
-    "managementCategoryCloudCurve": "",
-    "tagNone": "",
+    "managementCategoryCloudCurve": "Algorithmic curve (Books)",
+    "tagNone": "还没有分类",
     "@tagNone": {
         "description": "Estado vacío de categorías"
     },
-    "tagNoneSubtitle": "",
+    "tagNoneSubtitle": "分类可以帮助你找到书籍，并生成图书馆导图",
     "@tagNoneSubtitle": {
         "description": "Subtítulo del estado vacío de categorías"
     },
-    "categoriesAddFirst": "",
+    "categoriesAddFirst": "新类别",
     "@categoriesAddFirst": {
         "description": "Texto del botón de acción en el estado vacío de las categorías"
     },
-    "tagNew": "",
+    "tagNew": "新类别",
     "@tagNew": {
         "description": "Botón de nueva categoría"
     },
-    "tagNewDialogTitle": "",
+    "tagNewDialogTitle": "新类别",
     "@tagNewDialogTitle": {
         "description": "Título del diálogo de nueva categoría"
     },
-    "tagNameLabel": "",
+    "tagNameLabel": "名称",
     "@tagNameLabel": {
         "description": "Label del campo nombre de categoría"
     },
-    "tagColorLabel": "",
+    "tagColorLabel": "颜色",
     "@tagColorLabel": {
         "description": "Label de selección de color de categoría"
     },
-    "tagDeleteTitle": "",
+    "tagDeleteTitle": "删除类别",
     "@tagDeleteTitle": {
         "description": "Título del diálogo de eliminar categoría"
     },
-    "tagDeleteConfirm": "",
+    "tagDeleteConfirm": "删除 \"{name}\"?",
     "@tagDeleteConfirm": {
         "description": "Confirmación de eliminar categoría",
         "placeholders": {
@@ -994,55 +994,55 @@
             }
         }
     },
-    "imprintNone": "",
+    "imprintNone": "还没有出版品牌",
     "@imprintNone": {
         "description": "Estado vacío de sellos editoriales"
     },
-    "imprintNoneSubtitle": "",
+    "imprintNoneSubtitle": "按出版社或其旗下品牌整理你的书",
     "@imprintNoneSubtitle": {
         "description": "Subtítulo del estado vacío de sellos"
     },
-    "imprintsAddFirst": "",
+    "imprintsAddFirst": "添加出版品牌",
     "@imprintsAddFirst": {
         "description": "Texto del botón de acción en el estado vacío de los sellos"
     },
-    "imprintNew": "",
+    "imprintNew": "新出版品牌",
     "@imprintNew": {
         "description": "Botón de nuevo sello"
     },
-    "imprintNewDialogTitle": "",
+    "imprintNewDialogTitle": "新出版品牌",
     "@imprintNewDialogTitle": {
         "description": "Título del diálogo de nuevo sello"
     },
-    "imprintEditDialogTitle": "",
+    "imprintEditDialogTitle": "编辑出版品牌",
     "@imprintEditDialogTitle": {
         "description": "Título del diálogo de editar sello"
     },
-    "imprintNameLabel": "",
+    "imprintNameLabel": "出版品牌名称",
     "@imprintNameLabel": {
         "description": "Label del campo nombre de sello"
     },
-    "imprintAddImageHint": "",
+    "imprintAddImageHint": "点击添加图片",
     "@imprintAddImageHint": {
         "description": "Pista para añadir imagen a sello"
     },
-    "imprintChangeImageHint": "",
+    "imprintChangeImageHint": "点击修改图片",
     "@imprintChangeImageHint": {
         "description": "Pista para cambiar imagen de sello"
     },
-    "imprintUrlDialogTitle": "",
+    "imprintUrlDialogTitle": "图片网址",
     "@imprintUrlDialogTitle": {
         "description": "Título del diálogo de URL de imagen de sello"
     },
-    "imprintUrlHint": "",
+    "imprintUrlHint": "https://ejemplo.com/sello.jpg",
     "@imprintUrlHint": {
         "description": "Placeholder de URL de imagen de sello"
     },
-    "imprintDeleteTitle": "",
+    "imprintDeleteTitle": "删除出版品牌",
     "@imprintDeleteTitle": {
         "description": "Título del diálogo de eliminar sello"
     },
-    "imprintDeleteConfirm": "",
+    "imprintDeleteConfirm": "删除 \"{name}\"?",
     "@imprintDeleteConfirm": {
         "description": "Confirmación de eliminar sello",
         "placeholders": {
@@ -1051,27 +1051,27 @@
             }
         }
     },
-    "imprintNoImprints": "",
+    "imprintNoImprints": "没有创建出版品牌",
     "@imprintNoImprints": {
         "description": "Estado vacío de sellos en el formulario de estantería"
     },
-    "collectionNone": "",
+    "collectionNone": "还没有出版品牌",
     "@collectionNone": {
         "description": "Estado vacío de colecciones"
     },
-    "collectionNoneSubtitle": "",
+    "collectionNoneSubtitle": "创建收藏并整理你的书籍",
     "@collectionNoneSubtitle": {
         "description": "Subtítulo del estado vacío de colecciones"
     },
-    "collectionsAddFirst": "",
+    "collectionsAddFirst": "新收藏",
     "@collectionsAddFirst": {
         "description": "Texto del botón de acción en el estado vacío de las colecciones"
     },
-    "collectionDeleteTitle": "",
+    "collectionDeleteTitle": "删除收藏",
     "@collectionDeleteTitle": {
         "description": "Título del diálogo de eliminar colección"
     },
-    "collectionDeleteConfirm": "",
+    "collectionDeleteConfirm": "删除 \"{name}\"?",
     "@collectionDeleteConfirm": {
         "description": "Confirmación de eliminar colección",
         "placeholders": {
@@ -1080,144 +1080,144 @@
             }
         }
     },
-    "onboardingWelcomeTitle": "",
-    "onboardingWelcomeSub": "",
-    "onboardingOrganizeTitle": "",
-    "onboardingOrganizeSub": "",
-    "onboardingProgressTitle": "",
-    "onboardingProgressSub": "",
-    "onboardingAddTitle": "",
-    "onboardingAddSub": "",
-    "onboardingNext": "",
-    "onboardingStart": "",
-    "settingsApplyIcon": "",
-    "settingsDynamicIcon": "",
-    "settingsDynamicIconSub": "",
-    "settingsLibraryColumns": "",
-    "settingsLibraryColumnsSub": "",
-    "settingsTitle": "",
+    "onboardingWelcomeTitle": "欢迎使用 Openshelf",
+    "onboardingWelcomeSub": "你的个人图书馆，全新想象",
+    "onboardingOrganizeTitle": "整理你的世界",
+    "onboardingOrganizeSub": "创建智能书架和主题收藏",
+    "onboardingProgressTitle": "跟踪你的进度",
+    "onboardingProgressSub": "阅读目标和详细统计",
+    "onboardingAddTitle": "立即添加",
+    "onboardingAddSub": "扫描条形码或在云端搜索",
+    "onboardingNext": "下一个",
+    "onboardingStart": "现在开始",
+    "settingsApplyIcon": "应用图标更改",
+    "settingsDynamicIcon": "动态应用图标",
+    "settingsDynamicIconSub": "更改主屏图标以匹配所选颜色（应用将重新启动）",
+    "settingsLibraryColumns": "Library columns",
+    "settingsLibraryColumnsSub": "在网格视图中调整每行的图书数量",
+    "settingsTitle": "设置",
     "@settingsTitle": {
         "description": "Título de la pantalla de ajustes"
     },
-    "settingsSectionAppearance": "",
+    "settingsSectionAppearance": "外观",
     "@settingsSectionAppearance": {
         "description": "Sección de apariencia en ajustes"
     },
-    "settingsLanguage": "",
+    "settingsLanguage": "语言",
     "@settingsLanguage": {
         "description": "Etiqueta del selector de idioma"
     },
-    "settingsLanguageSystem": "",
+    "settingsLanguageSystem": "系统（自动）",
     "@settingsLanguageSystem": {
         "description": "Opción de idioma: sistema"
     },
-    "settingsLanguageSpanish": "",
+    "settingsLanguageSpanish": "西班牙语",
     "@settingsLanguageSpanish": {
         "description": "Opción de idioma: español"
     },
-    "settingsLanguageEnglish": "",
+    "settingsLanguageEnglish": "英语",
     "@settingsLanguageEnglish": {
         "description": "Opción de idioma: inglés"
     },
-    "settingsLanguageFrench": "",
+    "settingsLanguageFrench": "法语",
     "@settingsLanguageFrench": {
         "description": "Opción de idioma: francés"
     },
-    "settingsLanguageItalian": "",
+    "settingsLanguageItalian": "意大利语",
     "@settingsLanguageItalian": {
         "description": "Opción de idioma: italiano"
     },
-    "settingsLanguageCatalan": "",
+    "settingsLanguageCatalan": "加泰罗尼亚语",
     "@settingsLanguageCatalan": {
         "description": "Opción de idioma: catalán"
     },
-    "settingsLanguagePortuguese": "",
+    "settingsLanguagePortuguese": "葡萄牙语（葡萄牙）",
     "@settingsLanguagePortuguese": {
         "description": "Opción de idioma: portugués"
     },
-    "settingsLanguagePortugueseBR": "",
+    "settingsLanguagePortugueseBR": "葡萄牙语（巴西）",
     "@settingsLanguagePortugueseBR": {
         "description": "Opción de idioma: portugués brasileño"
     },
-    "settingsLanguageRussian": "",
+    "settingsLanguageRussian": "俄语",
     "@settingsLanguageRussian": {
         "description": "Opción de idioma: ruso"
     },
-    "settingsThemeMode": "",
+    "settingsThemeMode": "主题模式",
     "@settingsThemeMode": {
         "description": "Etiqueta de selector de modo de tema"
     },
-    "settingsThemeLight": "",
+    "settingsThemeLight": "明亮",
     "@settingsThemeLight": {
         "description": "Opción de tema claro"
     },
-    "settingsThemeSystem": "",
+    "settingsThemeSystem": "系统",
     "@settingsThemeSystem": {
         "description": "Opción de tema según sistema"
     },
-    "settingsThemeDark": "",
+    "settingsThemeDark": "深色",
     "@settingsThemeDark": {
         "description": "Opción de tema oscuro"
     },
-    "settingsAccentColor": "",
+    "settingsAccentColor": "强调色",
     "@settingsAccentColor": {
         "description": "Etiqueta del selector de color de acento"
     },
-    "settingsAccentColorHint": "",
+    "settingsAccentColorHint": "点击一个颜色来应用",
     "@settingsAccentColorHint": {
         "description": "Pista del selector de color de acento"
     },
-    "settingsSectionStorage": "",
+    "settingsSectionStorage": "存储",
     "@settingsSectionStorage": {
         "description": "Sección de almacenamiento en ajustes"
     },
-    "settingsCoversFolder": "",
+    "settingsCoversFolder": "封面文件夹",
     "@settingsCoversFolder": {
         "description": "Etiqueta de la carpeta de portadas"
     },
-    "settingsDatabase": "",
+    "settingsDatabase": "数据库",
     "@settingsDatabase": {
         "description": "Etiqueta de la base de datos"
     },
-    "settingsDefaultDir": "",
+    "settingsDefaultDir": "默认文件夹",
     "@settingsDefaultDir": {
         "description": "Texto cuando se usa el directorio por defecto"
     },
-    "settingsDbMoveTitle": "",
+    "settingsDbMoveTitle": "移动数据库",
     "@settingsDbMoveTitle": {
         "description": "Título del diálogo de mover base de datos"
     },
-    "settingsDbMoveContent": "",
+    "settingsDbMoveContent": "移动数据库需要重启应用。数据将被复制到新目录。要继续吗？",
     "@settingsDbMoveContent": {
         "description": "Contenido del diálogo de mover base de datos"
     },
-    "settingsDbMoveConfirm": "",
+    "settingsDbMoveConfirm": "移动并重启",
     "@settingsDbMoveConfirm": {
         "description": "Confirmación de mover base de datos"
     },
-    "settingsSectionSearch": "",
+    "settingsSectionSearch": "图书搜索",
     "@settingsSectionSearch": {
         "description": "Sección de búsqueda en ajustes"
     },
-    "settingsSearchServer": "",
+    "settingsSearchServer": "服务器",
     "@settingsSearchServer": {
         "description": "Etiqueta del selector de servidor de búsqueda"
     },
-    "settingsSearchServerHint": "",
+    "settingsSearchServerHint": "通过ISBN或书名搜索图书",
     "@settingsSearchServerHint": {
         "description": "Pista del selector de servidor de búsqueda"
     },
-    "settingsSectionData": "",
+    "settingsSectionData": "数据管理",
     "@settingsSectionData": {
         "description": "Encabezado de sección de datos"
     },
-    "dataManagementOpenShelf": "",
-    "dataManagementBookshelf": "",
-    "dataManagementGoodreads": "",
-    "dataManagementLibraryThing": "",
-    "dataManagementImport": "",
-    "dataManagementExport": "",
-    "dataManagementImportHint": "",
+    "dataManagementOpenShelf": "OpenShelf",
+    "dataManagementBookshelf": "Bookshelf",
+    "dataManagementGoodreads": "Goodreads",
+    "dataManagementLibraryThing": "LibraryThing",
+    "dataManagementImport": "导入图书",
+    "dataManagementExport": "导出图书",
+    "dataManagementImportHint": "从 {source} CSV导入",
     "@dataManagementImportHint": {
         "placeholders": {
             "source": {
@@ -1225,8 +1225,8 @@
             }
         }
     },
-    "dataManagementImportHintJson": "",
-    "dataManagementExportHint": "",
+    "dataManagementImportHintJson": "从 {source} JSON导出",
+    "dataManagementExportHint": "导出到 {source} CSV",
     "@dataManagementExportHint": {
         "placeholders": {
             "source": {
@@ -1234,46 +1234,46 @@
             }
         }
     },
-    "dataManagementExportHintJson": "",
-    "dataManagementRestoreBackup": "",
-    "dataManagementRestoreBackupHint": "",
-    "dataManagementCreateBackup": "",
-    "dataManagementCreateBackupHint": "",
-    "settingsImportBookshelf": "",
+    "dataManagementExportHintJson": "导出到 {source} JSON",
+    "dataManagementRestoreBackup": "恢复备份",
+    "dataManagementRestoreBackupHint": "从 OpenShelf 的 CSV/ZIP 恢复",
+    "dataManagementCreateBackup": "创建备份",
+    "dataManagementCreateBackupHint": "带封面的完整导出",
+    "settingsImportBookshelf": "从 Bookshelf 导入",
     "@settingsImportBookshelf": {
         "description": "Opción de importar desde Bookshelf"
     },
-    "settingsImportBookshelfHint": "",
+    "settingsImportBookshelfHint": "从 CSV 导入书籍",
     "@settingsImportBookshelfHint": {
         "description": "Pista de importación"
     },
-    "settingsExportCsv": "",
+    "settingsExportCsv": "Export library",
     "@settingsExportCsv": {
         "description": "Título de exportación"
     },
-    "settingsExportCsvHint": "",
+    "settingsExportCsvHint": "导出所有图书到 CSV 文件",
     "@settingsExportCsvHint": {
         "description": "Pista de exportación"
     },
-    "settingsFullBackup": "",
+    "settingsFullBackup": "Restore library",
     "@settingsFullBackup": {
         "description": "Título de restauración"
     },
-    "settingsFullBackupHint": "",
+    "settingsFullBackupHint": "从一个 CSV 文件恢复图书",
     "@settingsFullBackupHint": {
         "description": "Pista de restauración"
     },
-    "settingsAllFilesAccess": "",
-    "settingsAllFilesAccessSub": "",
-    "settingsAllFilesAccessInfo": "",
-    "settingsAutoNoCoverTitle": "",
-    "settingsAutoNoCoverSub": "",
-    "noCoverShelfTitle": "",
-    "settingsCompressImagesTitle": "",
-    "settingsCompressImagesSub": "",
-    "settingsBatchCompressTitle": "",
-    "settingsBatchCompressSub": "",
-    "settingsBatchCompressSuccess": "",
+    "settingsAllFilesAccess": "所有文件访问",
+    "settingsAllFilesAccessSub": "将数据库移动到外部文件夹所需（Android 11）",
+    "settingsAllFilesAccessInfo": "此权限允许 Openshelf 管理其私人目录外的文件。它对于将数据库移动到自定义文件夹是必要的。注意：授予此权限后，应用可能会自动关闭。",
+    "settingsAutoNoCoverTitle": "无封面的书架",
+    "settingsAutoNoCoverSub": "自动创建一个无封面的书架",
+    "noCoverShelfTitle": "没有封面的图书",
+    "settingsCompressImagesTitle": "自动压缩封面",
+    "settingsCompressImagesSub": "在保存或导入图片时减小它们的大小",
+    "settingsBatchCompressTitle": "现在优化库",
+    "settingsBatchCompressSub": "压缩所有未优化的封面",
+    "settingsBatchCompressSuccess": "已优化 {count} 个封面。",
     "@settingsBatchCompressSuccess": {
         "placeholders": {
             "count": {
@@ -1281,47 +1281,47 @@
             }
         }
     },
-    "exportTitle": "",
+    "exportTitle": "Export Library",
     "@exportTitle": {
         "description": "Título del diálogo de exportación"
     },
-    "exportCoversPrompt": "",
+    "exportCoversPrompt": "你想在备份中包含封面图片吗？（CSV附带创建一个ZIP文件）",
     "@exportCoversPrompt": {
         "description": "Pregunta sobre portadas en exportación"
     },
-    "importRestoreCoversTitle": "",
+    "importRestoreCoversTitle": "恢复封面",
     "@importRestoreCoversTitle": {
         "description": "Título de restauración de portadas"
     },
-    "importRestoreCoversPrompt": "",
+    "importRestoreCoversPrompt": "你也有一个包含封面的 ZIP 文件可以用来恢复吗？",
     "@importRestoreCoversPrompt": {
         "description": "Pregunta sobre portadas en importación"
     },
-    "yes": "",
+    "yes": "是",
     "@yes": {
         "description": "Botón Sí"
     },
-    "no": "",
+    "no": "否",
     "@no": {
         "description": "Botón No"
     },
-    "devDeleteAllBooks": "",
+    "devDeleteAllBooks": "删除所有书籍（开发者选项）",
     "@devDeleteAllBooks": {
         "description": "Opción de desarrollador para limpiar base de datos"
     },
-    "settingsDevClearDbSub": "",
-    "settingsDevDbCleared": "",
-    "settingsImportSelectBackup": "",
-    "settingsImportSelectCovers": "",
-    "devDeleteConfirmTitle": "",
+    "settingsDevClearDbSub": "开发者工具：清理数据库",
+    "settingsDevDbCleared": "数据库已清理",
+    "settingsImportSelectBackup": "选择 Openshelf 备份",
+    "settingsImportSelectCovers": "选择 Openshelf 封面 ZIP",
+    "devDeleteConfirmTitle": "要清空图书馆吗？",
     "@devDeleteConfirmTitle": {
         "description": "Título de confirmación de borrado dev"
     },
-    "devDeleteConfirmContent": "",
+    "devDeleteConfirmContent": "这将永久删除所有书籍和分类。仅供测试。要继续吗？",
     "@devDeleteConfirmContent": {
         "description": "Contenido de confirmación de borrado dev"
     },
-    "importSuccess": "",
+    "importSuccess": "导入完成: {count} 图书已添加。",
     "@importSuccess": {
         "placeholders": {
             "count": {
@@ -1329,7 +1329,7 @@
             }
         }
     },
-    "importPartial": "",
+    "importPartial": "部分导入: {added} 已添加， {skipped} 已跳过。",
     "@importPartial": {
         "placeholders": {
             "added": {
@@ -1340,87 +1340,87 @@
             }
         }
     },
-    "settingsApiKeyTitle": "",
+    "settingsApiKeyTitle": "Google Books API key",
     "@settingsApiKeyTitle": {
         "description": "Título de la tarjeta de API key de Google Books"
     },
-    "settingsApiKeyConfigured": "",
+    "settingsApiKeyConfigured": "密钥已设置。Google Books可用。",
     "@settingsApiKeyConfigured": {
         "description": "Mensaje cuando la API key está configurada"
     },
-    "settingsApiKeyMissing": "",
+    "settingsApiKeyMissing": "没有密钥的话，Google Books会使用 Open Library作为替代。",
     "@settingsApiKeyMissing": {
         "description": "Mensaje cuando no hay API key configurada"
     },
-    "settingsApiKeyHint": "",
+    "settingsApiKeyHint": "AIza...",
     "@settingsApiKeyHint": {
         "description": "Placeholder del campo de API key"
     },
-    "settingsApiKeyShow": "",
+    "settingsApiKeyShow": "显示",
     "@settingsApiKeyShow": {
         "description": "Tooltip del botón de mostrar API key"
     },
-    "settingsApiKeyHide": "",
+    "settingsApiKeyHide": "隐藏",
     "@settingsApiKeyHide": {
         "description": "Tooltip del botón de ocultar API key"
     },
-    "settingsApiKeySave": "",
+    "settingsApiKeySave": "保存key",
     "@settingsApiKeySave": {
         "description": "Botón de guardar API key"
     },
-    "settingsApiKeySaved": "",
+    "settingsApiKeySaved": "Key已保存",
     "@settingsApiKeySaved": {
         "description": "Snackbar de confirmación al guardar API key"
     },
-    "settingsApiKeyClear": "",
+    "settingsApiKeyClear": "清除key",
     "@settingsApiKeyClear": {
         "description": "Tooltip del botón de borrar API key"
     },
-    "settingsApiKeyHowTo": "",
+    "settingsApiKeyHowTo": "如何获取",
     "@settingsApiKeyHowTo": {
         "description": "Botón de instrucciones de API key"
     },
-    "settingsApiKeyInstructionsTitle": "",
+    "settingsApiKeyInstructionsTitle": "如何获取 Google Books API key",
     "@settingsApiKeyInstructionsTitle": {
         "description": "Título del sheet de instrucciones de API key"
     },
-    "settingsApiKeyStep1": "",
+    "settingsApiKeyStep1": "打开 console.cloud.google.com 并使用你的 Google 账户登录。",
     "@settingsApiKeyStep1": {
         "description": "Paso 1 de instrucciones de API key"
     },
-    "settingsApiKeyStep2": "",
+    "settingsApiKeyStep2": "创建一个新项目（名字无所谓）。",
     "@settingsApiKeyStep2": {
         "description": "Paso 2 de instrucciones de API key"
     },
-    "settingsApiKeyStep3": "",
+    "settingsApiKeyStep3": "去 APIs 和服务 → 库，搜索 \"Books API\" 并启用它。",
     "@settingsApiKeyStep3": {
         "description": "Paso 3 de instrucciones de API key"
     },
-    "settingsApiKeyStep4": "",
+    "settingsApiKeyStep4": "去 APIs 和服务 → 凭据 → 创建凭据 → API key。",
     "@settingsApiKeyStep4": {
         "description": "Paso 4 de instrucciones de API key"
     },
-    "settingsApiKeyStep5": "",
+    "settingsApiKeyStep5": "可选但推荐：将key仅限于 Books API 使用。",
     "@settingsApiKeyStep5": {
         "description": "Paso 5 de instrucciones de API key"
     },
-    "settingsApiKeyStep6": "",
+    "settingsApiKeyStep6": "复制生成的key（以“AIza…”开头）并粘贴到上方的字段中。",
     "@settingsApiKeyStep6": {
         "description": "Paso 6 de instrucciones de API key"
     },
-    "settingsApiKeyNote": "",
+    "settingsApiKeyNote": "这个密钥是免费的，每天最多可以进行1000次搜索。它不会和任何人分享：只保存在这台设备上。",
     "@settingsApiKeyNote": {
         "description": "Nota informativa sobre la API key"
     },
-    "bookSearchHint": "",
+    "bookSearchHint": "书名、作者或ISBN…",
     "@bookSearchHint": {
         "description": "Placeholder del campo de búsqueda de libros"
     },
-    "bookSearchPrompt": "",
+    "bookSearchPrompt": "按书名、作者或ISBN搜索",
     "@bookSearchPrompt": {
         "description": "Mensaje inicial de la pantalla de búsqueda"
     },
-    "bookSearchNoResults": "",
+    "bookSearchNoResults": "没有 \"{query}\" 的结果",
     "@bookSearchNoResults": {
         "description": "Mensaje de sin resultados en búsqueda",
         "placeholders": {
@@ -1429,7 +1429,7 @@
             }
         }
     },
-    "bookSearchProvidersNotice": "",
+    "bookSearchProvidersNotice": "结果来自: {providers}。",
     "@bookSearchProvidersNotice": {
         "description": "Aviso de proveedores que contribuyeron a la búsqueda",
         "placeholders": {
@@ -1438,32 +1438,32 @@
             }
         }
     },
-    "bookSearchRecommended": "",
+    "bookSearchRecommended": "OpenShelf推荐",
     "@bookSearchRecommended": {
         "description": "Etiqueta para el resultado recomendado"
     },
-    "bookSearchRecommendedSource": "",
-    "bookSearchServerOpenLibrary": "",
-    "bookSearchServerGoogleBooks": "",
-    "bookSearchServerInventaire": "",
-    "bookSearchServerAnnasArchive": "",
-    "searchTabStatus": "",
+    "bookSearchRecommendedSource": "OpenShelf推荐",
+    "bookSearchServerOpenLibrary": "打开库",
+    "bookSearchServerGoogleBooks": "Google Books",
+    "bookSearchServerInventaire": "Inventaire.io",
+    "bookSearchServerAnnasArchive": "Anna's Archive",
+    "searchTabStatus": "状态",
     "@searchTabStatus": {
         "description": "Panel de búsqueda: pestaña Estado"
     },
-    "searchTabImprint": "",
+    "searchTabImprint": "出版品牌",
     "@searchTabImprint": {
         "description": "Panel de búsqueda: pestaña Sello"
     },
-    "searchTabCategory": "",
+    "searchTabCategory": "类别",
     "@searchTabCategory": {
         "description": "Panel de búsqueda: pestaña Categoría"
     },
-    "searchTabCollection": "",
+    "searchTabCollection": "收藏",
     "@searchTabCollection": {
         "description": "Panel de búsqueda: pestaña Colección"
     },
-    "searchFilterStatus": "",
+    "searchFilterStatus": "状态: {value}",
     "@searchFilterStatus": {
         "placeholders": {
             "value": {
@@ -1471,7 +1471,7 @@
             }
         }
     },
-    "searchFilterImprint": "",
+    "searchFilterImprint": "出版品牌: {value}",
     "@searchFilterImprint": {
         "placeholders": {
             "value": {
@@ -1479,7 +1479,7 @@
             }
         }
     },
-    "searchFilterCategory": "",
+    "searchFilterCategory": "类别: {value}",
     "@searchFilterCategory": {
         "placeholders": {
             "value": {
@@ -1487,7 +1487,7 @@
             }
         }
     },
-    "searchFilterCollection": "",
+    "searchFilterCollection": "收藏: {value}",
     "@searchFilterCollection": {
         "placeholders": {
             "value": {
@@ -1495,7 +1495,7 @@
             }
         }
     },
-    "searchActiveFilters": "",
+    "searchActiveFilters": "{count, plural, =1{1 filtro activo} other{{count} filtros activos}}",
     "@searchActiveFilters": {
         "placeholders": {
             "count": {
@@ -1503,25 +1503,25 @@
             }
         }
     },
-    "searchSaveAsShelf": "",
-    "shelfShowInLibrary": "",
-    "searchClearAll": "",
+    "searchSaveAsShelf": "保存为书架",
+    "shelfShowInLibrary": "在图书馆显示",
+    "searchClearAll": "清除所有",
     "@searchClearAll": {
         "description": "Botón para limpiar todos los filtros de búsqueda"
     },
-    "addedToLibrary": "",
+    "addedToLibrary": "添加到图书馆",
     "@addedToLibrary": {
         "description": "Mensaje de éxito al añadir libro"
     },
-    "errorDuplicateIsbn": "",
+    "errorDuplicateIsbn": "图书馆中已存在",
     "@errorDuplicateIsbn": {
         "description": "Error cuando el ISBN ya existe"
     },
-    "bookDuplicateTitle": "",
+    "bookDuplicateTitle": "重复的图书",
     "@bookDuplicateTitle": {
         "description": "Título del aviso de libro duplicado"
     },
-    "bookDuplicateContent": "",
+    "bookDuplicateContent": "你的图书馆已经有一本ISBN为 {isbn}的书了。",
     "@bookDuplicateContent": {
         "description": "Contenido del aviso de libro duplicado",
         "placeholders": {
@@ -1530,23 +1530,23 @@
             }
         }
     },
-    "bookSearchErrorNoApiKey": "",
+    "bookSearchErrorNoApiKey": "Google Books需要一个 API key。\n在设置 → 图书搜索中进行配置。",
     "@bookSearchErrorNoApiKey": {
         "description": "Error: falta API key de Google Books"
     },
-    "bookSearchErrorRateLimit": "",
+    "bookSearchErrorRateLimit": "Google Books已限制请求。\n请稍等并再次尝试。",
     "@bookSearchErrorRateLimit": {
         "description": "Error: rate limit de Google Books"
     },
-    "bookSearchErrorNetwork": "",
+    "bookSearchErrorNetwork": "无法连接到任何服务器。\n请检查你的网络连接并重试。",
     "@bookSearchErrorNetwork": {
         "description": "Error de red en búsqueda"
     },
-    "coverPickerTitle": "",
+    "coverPickerTitle": "封面",
     "@coverPickerTitle": {
         "description": "Título del sheet de búsqueda de portadas"
     },
-    "coverPickerIsbnLabel": "",
+    "coverPickerIsbnLabel": "ISBN {isbn}",
     "@coverPickerIsbnLabel": {
         "description": "Subtítulo del sheet con ISBN",
         "placeholders": {
@@ -1555,15 +1555,15 @@
             }
         }
     },
-    "coverPickerNoResults": "",
+    "coverPickerNoResults": "没有找到这本书的封面。",
     "@coverPickerNoResults": {
         "description": "Sin portadas encontradas"
     },
-    "coverPickerNetworkError": "",
+    "coverPickerNetworkError": "无法连接。请检查你的网络。",
     "@coverPickerNetworkError": {
         "description": "Error de red en búsqueda de portadas"
     },
-    "coverPickerProgress": "",
+    "coverPickerProgress": "{loaded} / {total}",
     "@coverPickerProgress": {
         "description": "Progreso de carga de portadas",
         "placeholders": {
@@ -1575,22 +1575,22 @@
             }
         }
     },
-    "statsTitle": "",
+    "statsTitle": "统计",
     "@statsTitle": {
         "description": "Título de la pantalla de estadísticas"
     },
-    "statsPlaceholder": "",
+    "statsPlaceholder": "你的统计数据会显示在这里",
     "@statsPlaceholder": {
         "description": "Placeholder de estadísticas"
     },
-    "statsEmptySubtitle": "",
+    "statsEmptySubtitle": "添加小组件来查看你的阅读习惯、目标和个人记录。",
     "@statsEmptySubtitle": {
         "description": "Subtítulo del estado vacío de estadísticas"
     },
-    "statsAddFirstWidget": "",
-    "statsAddWidgetTitle": "",
-    "statsGoalTargetShelf": "",
-    "searchFilterIsbnLabel": "",
+    "statsAddFirstWidget": "添加第一个小部件",
+    "statsAddWidgetTitle": "添加小部件",
+    "statsGoalTargetShelf": "目标书架",
+    "searchFilterIsbnLabel": "ISBN: {isbn}",
     "@searchFilterIsbnLabel": {
         "placeholders": {
             "isbn": {
@@ -1598,7 +1598,7 @@
             }
         }
     },
-    "searchFilterLanguageLabel": "",
+    "searchFilterLanguageLabel": "语言: {language}",
     "@searchFilterLanguageLabel": {
         "placeholders": {
             "language": {
@@ -1606,7 +1606,7 @@
             }
         }
     },
-    "searchFilterAuthorLabel": "",
+    "searchFilterAuthorLabel": "作者: {author}",
     "@searchFilterAuthorLabel": {
         "placeholders": {
             "author": {
@@ -1614,7 +1614,7 @@
             }
         }
     },
-    "searchFilterSubtitleLabel": "",
+    "searchFilterSubtitleLabel": "副书名 {subtitle}",
     "@searchFilterSubtitleLabel": {
         "placeholders": {
             "subtitle": {
@@ -1622,7 +1622,7 @@
             }
         }
     },
-    "searchFilterTranslatorLabel": "",
+    "searchFilterTranslatorLabel": "译者: {translator}",
     "@searchFilterTranslatorLabel": {
         "placeholders": {
             "translator": {
@@ -1630,7 +1630,7 @@
             }
         }
     },
-    "searchFilterPublisherLabel": "",
+    "searchFilterPublisherLabel": "出版社: {publisher}",
     "@searchFilterPublisherLabel": {
         "placeholders": {
             "publisher": {
@@ -1638,11 +1638,11 @@
             }
         }
     },
-    "statsGoalTitle": "",
-    "statsGoalFullTitle": "",
-    "statsGoalUnitBooks": "",
-    "statsGoalUnitPages": "",
-    "statsGoalRemaining": "",
+    "statsGoalTitle": "目标",
+    "statsGoalFullTitle": "阅读目标",
+    "statsGoalUnitBooks": "图书",
+    "statsGoalUnitPages": "页",
+    "statsGoalRemaining": "剩余{count}",
     "@statsGoalRemaining": {
         "placeholders": {
             "count": {
@@ -1650,61 +1650,61 @@
             }
         }
     },
-    "statsGoalCompleted": "",
-    "statsGoalNew": "",
-    "statsGoalEdit": "",
-    "statsGoalDelete": "",
-    "statsGoalNameLabel": "",
-    "statsGoalTypeLabel": "",
-    "statsGoalTypeBooks": "",
-    "statsGoalTypePages": "",
-    "statsGoalTargetLabel": "",
-    "statsGoalFromLabel": "",
-    "statsGoalToLabel": "",
-    "statsPagesTitle": "",
-    "statsPagesSub": "",
-    "statsStreakTitle": "",
-    "statsStreakSub": "",
-    "statsStatusTitle": "",
-    "statsAddedTitle": "",
-    "statsAddedNoData": "",
-    "statsCategoriesTitle": "",
-    "statsYearsTitle": "",
-    "statsReadingTitle": "",
-    "statsReadingNowTitle": "",
-    "statsReadingNone": "",
-    "statsReadByYearTitle": "",
-    "statsCollectionsTitle": "",
-    "statsLastAddedTitle": "",
-    "statsDailyReadingTitle": "",
-    "statsAvgPagesTitle": "",
-    "statsAvgPagesSub": "",
-    "statsOptPagesTitle": "",
-    "statsOptPagesSub": "",
-    "statsOptStreakTitle": "",
-    "statsOptStreakSub": "",
-    "statsOptGoalTitle": "",
-    "statsOptGoalSub": "",
-    "statsOptStatusTitle": "",
-    "statsOptStatusSub": "",
-    "statsOptCurrentTitle": "",
-    "statsOptCurrentSub": "",
-    "statsOptAddedTimeTitle": "",
-    "statsOptAddedTimeSub": "",
-    "statsOptCategoriesTitle": "",
-    "statsOptCategoriesSub": "",
-    "statsOptYearsTitle": "",
-    "statsOptYearsSub": "",
-    "statsOptReadYearTitle": "",
-    "statsOptReadYearSub": "",
-    "statsOptCollectionsTitle": "",
-    "statsOptCollectionsSub": "",
-    "statsOptLastAddedTitle": "",
-    "statsOptLastAddedSub": "",
-    "statsOptAvgPagesTitle": "",
-    "statsOptAvgPagesSub": "",
-    "statsOptReadListTitle": "",
-    "statsOptReadListSub": "",
+    "statsGoalCompleted": "完成！",
+    "statsGoalNew": "新目标",
+    "statsGoalEdit": "标记目标",
+    "statsGoalDelete": "删除",
+    "statsGoalNameLabel": "名称 (例如：挑战 2026)",
+    "statsGoalTypeLabel": "Type",
+    "statsGoalTypeBooks": "已读图书",
+    "statsGoalTypePages": "已读页",
+    "statsGoalTargetLabel": "Numerical target",
+    "statsGoalFromLabel": "由",
+    "statsGoalToLabel": "到",
+    "statsPagesTitle": "页",
+    "statsPagesSub": "已读页",
+    "statsStreakTitle": "STREAK",
+    "statsStreakSub": "连续几天",
+    "statsStatusTitle": "状态",
+    "statsAddedTitle": "已添加图书",
+    "statsAddedNoData": "无数据",
+    "statsCategoriesTitle": "类别",
+    "statsYearsTitle": "出版年",
+    "statsReadingTitle": "在读",
+    "statsReadingNowTitle": "现在在读",
+    "statsReadingNone": "没有在读",
+    "statsReadByYearTitle": "年度阅读的图书",
+    "statsCollectionsTitle": "收藏",
+    "statsLastAddedTitle": "上次添加",
+    "statsDailyReadingTitle": "每日阅读",
+    "statsAvgPagesTitle": "平均页数",
+    "statsAvgPagesSub": "每本书的页数",
+    "statsOptPagesTitle": "总页数",
+    "statsOptPagesSub": "已读总页数",
+    "statsOptStreakTitle": "Streak",
+    "statsOptStreakSub": "连续几天在读书",
+    "statsOptGoalTitle": "阅读目标",
+    "statsOptGoalSub": "图书、书架或收藏",
+    "statsOptStatusTitle": "在读状态",
+    "statsOptStatusSub": "按状态分类的图书",
+    "statsOptCurrentTitle": "当前图书",
+    "statsOptCurrentSub": "当前阅读进度",
+    "statsOptAddedTimeTitle": "已添加图书",
+    "statsOptAddedTimeSub": "Acquisitions timeline",
+    "statsOptCategoriesTitle": "类别",
+    "statsOptCategoriesSub": "按类型分布",
+    "statsOptYearsTitle": "出版年",
+    "statsOptYearsSub": "历史直方图",
+    "statsOptReadYearTitle": "按年份阅读",
+    "statsOptReadYearSub": "年度阅读图表",
+    "statsOptCollectionsTitle": "收藏",
+    "statsOptCollectionsSub": "每个收藏的书籍",
+    "statsOptLastAddedTitle": "上次添加",
+    "statsOptLastAddedSub": "Recent arrivals",
+    "statsOptAvgPagesTitle": "平均长度",
+    "statsOptAvgPagesSub": "每本书的平均页数",
+    "statsOptReadListTitle": "阅读清单",
+    "statsOptReadListSub": "一段时间内读的书",
     "statsOptAvgCompletionTitle": "",
     "statsOptAvgCompletionSub": "",
     "statsOptDailyReadingTitle": "",
