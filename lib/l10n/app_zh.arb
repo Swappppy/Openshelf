@@ -712,7 +712,7 @@
     "@ownershipEventDate": {
         "description": "Fecha del evento de propiedad"
     },
-    "ownershipEventNotes": "",
+    "ownershipEventNotes": "笔记",
     "@ownershipEventNotes": {
         "description": "Notas para el evento de propiedad"
     },
@@ -756,7 +756,7 @@
     "@pagesLabel": {
         "description": "Etiqueta genérica de páginas"
     },
-    "shelvesTitle": "",
+    "shelvesTitle": "书架",
     "@shelvesTitle": {
         "description": "Título de la pantalla de estanterías"
     },
@@ -764,7 +764,7 @@
     "@shelvesSectionByStatus": {
         "description": "Encabezado de sección por estado"
     },
-    "shelvesSectionMine": "",
+    "shelvesSectionMine": "书架",
     "@shelvesSectionMine": {
         "description": "Encabezado de sección de estanterías personalizadas"
     },
@@ -776,7 +776,7 @@
     "@shelfAllBooks": {
         "description": "Estantería de todos los libros"
     },
-    "shelfReading": "",
+    "shelfReading": "在读",
     "@shelfReading": {
         "description": "Estantería de libros en lectura"
     },
