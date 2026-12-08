@@ -487,7 +487,7 @@
     "@cropCoverTitle": {
         "description": "Título de la pantalla de recorte de portada"
     },
-    "cropImprintTitle": "",
+    "cropImprintTitle": "Crop imprint",
     "@cropImprintTitle": {
         "description": "Título de la pantalla de recorte de sello"
     },
@@ -760,7 +760,7 @@
     "@shelvesTitle": {
         "description": "Título de la pantalla de estanterías"
     },
-    "shelvesSectionByStatus": "",
+    "shelvesSectionByStatus": "由状态",
     "@shelvesSectionByStatus": {
         "description": "Encabezado de sección por estado"
     },
@@ -1705,11 +1705,11 @@
     "statsOptAvgPagesSub": "每本书的平均页数",
     "statsOptReadListTitle": "阅读清单",
     "statsOptReadListSub": "一段时间内读的书",
-    "statsOptAvgCompletionTitle": "",
-    "statsOptAvgCompletionSub": "",
-    "statsOptDailyReadingTitle": "",
-    "statsOptDailyReadingSub": "",
-    "statsAvgCompletionValue": "",
+    "statsOptAvgCompletionTitle": "完成时间",
+    "statsOptAvgCompletionSub": "平均读完一本书的时间",
+    "statsOptDailyReadingTitle": "每日阅读",
+    "statsOptDailyReadingSub": "每天阅读的页数",
+    "statsAvgCompletionValue": "{days} 天",
     "@statsAvgCompletionValue": {
         "placeholders": {
             "days": {
@@ -1717,27 +1717,27 @@
             }
         }
     },
-    "statsPeriodThisMonth": "",
-    "statsPeriodLast3Months": "",
-    "statsPeriodThisYear": "",
-    "statsPeriodLast3Years": "",
-    "tabMore": "",
-    "sortTitle": "",
-    "openSettings": "",
+    "statsPeriodThisMonth": "本月阅读",
+    "statsPeriodLast3Months": "最近3个月",
+    "statsPeriodThisYear": "今年阅读",
+    "statsPeriodLast3Years": "过去3年",
+    "tabMore": "更多",
+    "sortTitle": "排序",
+    "openSettings": "打开设置",
     "@openSettings": {
         "description": "Botón para abrir los ajustes del sistema"
     },
-    "permissionRequired": "",
+    "permissionRequired": "需要权限",
     "@permissionRequired": {
         "description": "Título del diálogo de permiso denegado permanentemente"
     },
-    "paginationMarkersAndIndices": "",
-    "paginationSaveProgress": "",
-    "paginationAllPagesAssigned": "",
-    "paginationChooseColor": "",
-    "paginationSegmentRequired": "",
-    "paginationSegmentStartGreater": "",
-    "paginationSegmentExceedsTotal": "",
+    "paginationMarkersAndIndices": "章节与标记",
+    "paginationSaveProgress": "保存进度",
+    "paginationAllPagesAssigned": "所有页面都已经被分配了。",
+    "paginationChooseColor": "选择颜色",
+    "paginationSegmentRequired": "字段 {index}: 所有页面字段都是必填的。",
+    "paginationSegmentStartGreater": "字段 {index}: 开始不能大于结束。",
+    "paginationSegmentExceedsTotal": "字段 {index}: 数值超过总页数 ({total}).",
     "@paginationSegmentExceedsTotal": {
         "placeholders": {
             "index": {
@@ -1748,7 +1748,7 @@
             }
         }
     },
-    "paginationSegmentOverlap": "",
+    "paginationSegmentOverlap": "字段 {index1} 与 {index2} 重叠",
     "@paginationSegmentOverlap": {
         "placeholders": {
             "index1": {
@@ -1759,12 +1759,12 @@
             }
         }
     },
-    "paginationAdvancedConfig": "",
-    "paginationBlocksSegments": "",
-    "paginationNoSegmentsDefined": "",
-    "paginationAddBlock": "",
-    "paginationAllPagesAssignedNote": "",
-    "paginationPagesRemainingWarning": "",
+    "paginationAdvancedConfig": "高级配置",
+    "paginationBlocksSegments": "块 / 段",
+    "paginationNoSegmentsDefined": "没有定义字段。默认使用 1-N。",
+    "paginationAddBlock": "添加块",
+    "paginationAllPagesAssignedNote": "注意：你已经分配了所有可用的页面。",
+    "paginationPagesRemainingWarning": "警告: 还有{count} 也未分配。",
     "@paginationPagesRemainingWarning": {
         "placeholders": {
             "count": {
@@ -1772,25 +1772,25 @@
             }
         }
     },
-    "paginationPhysicalTotalNote": "",
-    "paginationCorrectErrors": "",
-    "paginationMarkersLabels": "",
-    "paginationMarkerDefaultName": "",
-    "paginationSegmentsDefaultName": "",
-    "paginationAddMarker": "",
-    "paginationLabelOptional": "",
-    "paginationType": "",
-    "paginationArabic": "",
-    "paginationRoman": "",
-    "paginationOffset": "",
-    "paginationMarkerLabel": "",
-    "paginationVisualPage": "",
-    "paginationVisualPageHint": "",
-    "paginationPhysicalLabel": "",
-    "paginationAdjustsAutomatically": "",
-    "paginationVisualMode": "",
-    "paginationRestartFromZero": "",
-    "paginationEquivalentPhysical": "",
+    "paginationPhysicalTotalNote": "注意：总页数指的是书的实际页数（总纸张数）。",
+    "paginationCorrectErrors": "请纠正以下错误：",
+    "paginationMarkersLabels": "标记 / 标签",
+    "paginationMarkerDefaultName": "标记",
+    "paginationSegmentsDefaultName": "块",
+    "paginationAddMarker": "添加标记",
+    "paginationLabelOptional": "标签（可选）",
+    "paginationType": "类型：",
+    "paginationArabic": "阿拉伯语",
+    "paginationRoman": "Roman",
+    "paginationOffset": "Offset",
+    "paginationMarkerLabel": "标记标签",
+    "paginationVisualPage": "可视页面",
+    "paginationVisualPageHint": "例如，xiv 或 501",
+    "paginationPhysicalLabel": "Physical: {page}",
+    "paginationAdjustsAutomatically": "自动调整",
+    "paginationVisualMode": "可视模式",
+    "paginationRestartFromZero": "在可视模式下从0重新开始编号",
+    "paginationEquivalentPhysical": "Equivalent to physical: {start} - {end}",
     "@paginationEquivalentPhysical": {
         "placeholders": {
             "start": {
@@ -1801,7 +1801,7 @@
             }
         }
     },
-    "paginationSectionLabel": "",
+    "paginationSectionLabel": "部分 {index}",
     "@paginationSectionLabel": {
         "placeholders": {
             "index": {
@@ -1809,7 +1809,7 @@
             }
         }
     },
-    "paginationProgress": "",
+    "paginationProgress": "{current} / {total}",
     "@paginationProgress": {
         "placeholders": {
             "current": {
@@ -1820,27 +1820,27 @@
             }
         }
     },
-    "searchModeBasic": "",
-    "searchModeAdvanced": "",
-    "searchModeBoolean": "",
-    "searchAddCondition": "",
-    "searchPreview": "",
-    "searchFieldTitle": "",
-    "searchFieldAuthor": "",
-    "searchFieldPublisher": "",
-    "searchFieldIsbn": "",
-    "searchFieldLanguage": "",
-    "searchFieldOriginalTitle": "",
-    "searchFieldOriginalLanguage": "",
-    "searchFieldYear": "",
-    "searchFieldPages": "",
-    "searchFieldStatus": "",
-    "searchFieldCategory": "",
-    "searchFieldImprint": "",
-    "searchFieldCollection": "",
-    "searchFieldNoCover": "",
-    "searchFieldNotes": "",
-    "searchFieldHasNotes": "",
+    "searchModeBasic": "基础",
+    "searchModeAdvanced": "高级",
+    "searchModeBoolean": "布尔",
+    "searchAddCondition": "Add condition",
+    "searchPreview": "预览",
+    "searchFieldTitle": "书名",
+    "searchFieldAuthor": "作者",
+    "searchFieldPublisher": "出版社",
+    "searchFieldIsbn": "ISBN",
+    "searchFieldLanguage": "语言",
+    "searchFieldOriginalTitle": "原始名称",
+    "searchFieldOriginalLanguage": "原始语言",
+    "searchFieldYear": "年",
+    "searchFieldPages": "页",
+    "searchFieldStatus": "状态",
+    "searchFieldCategory": "类别",
+    "searchFieldImprint": "出版品牌",
+    "searchFieldCollection": "收藏",
+    "searchFieldNoCover": "无封面",
+    "searchFieldNotes": "笔记",
+    "searchFieldHasNotes": "有笔记",
     "searchOpContains": "",
     "searchOpExactly": "",
     "searchOpStartsWith": "",
