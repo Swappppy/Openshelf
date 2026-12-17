@@ -23,6 +23,7 @@ import 'widgets/avg_completion_tile.dart';
 import 'widgets/daily_reading_tile.dart';
 import 'widgets/listening_tile.dart';
 import 'widgets/heatmap_tile.dart';
+import 'widgets/books_read_tile.dart';
 
 class StatsView extends ConsumerStatefulWidget {
   const StatsView({super.key});
@@ -310,6 +311,7 @@ class _StatTile extends ConsumerWidget {
       case StatWidgetType.lastAdded:
         return [StatWidgetSize.s2x1, StatWidgetSize.s1x2, StatWidgetSize.s1x1];
       case StatWidgetType.listening:
+      case StatWidgetType.booksRead:
         return [StatWidgetSize.s1x1];
       case StatWidgetType.heatmap:
         return [StatWidgetSize.s2x1, StatWidgetSize.s2x2, StatWidgetSize.s1x1];
@@ -323,7 +325,7 @@ class _StatTile extends ConsumerWidget {
 
   Widget _buildContent(BuildContext context, StatWidgetType type, StatWidgetSize size, StatWidgetConfig config) {
     switch (type) {
-      case StatWidgetType.pages: return const PagesTile();
+      case StatWidgetType.pages: return PagesTile(config: config);
       case StatWidgetType.streak: return const StreakTile();
       case StatWidgetType.status: return const StatusDistributionTile();
       case StatWidgetType.currentBook: return CurrentBookTile(size: size);
@@ -334,12 +336,13 @@ class _StatTile extends ConsumerWidget {
       case StatWidgetType.readByYear: return ReadByYearTile(size: size);
       case StatWidgetType.collections: return CollectionsDistributionTile(size: size);
       case StatWidgetType.lastAdded: return LastAddedTile(size: size);
-      case StatWidgetType.avgPages: return const AvgPagesTile();
+      case StatWidgetType.avgPages: return AvgPagesTile(config: config);
       case StatWidgetType.readList: return ReadListTile(config: config, size: size);
       case StatWidgetType.avgCompletionTime: return const AvgCompletionTimeTile();
       case StatWidgetType.dailyReading: return DailyReadingTile(size: size);
       case StatWidgetType.listening: return const ListeningTile();
       case StatWidgetType.heatmap: return HeatmapTile(config: config, size: size);
+      case StatWidgetType.booksRead: return BooksReadTile(config: config);
       case StatWidgetType.dailyListening: return DailyReadingTile(size: size, medium: ReadingMedium.audio);
     }
   }
@@ -372,6 +375,7 @@ class _AddWidgetSheet extends ConsumerWidget {
               _buildOption(context, ref, StatWidgetType.readByYear, context.l10n.statsOptReadYearTitle, context.l10n.statsOptReadYearSub, Icons.bar_chart, StatWidgetSize.s2x2),
               _buildOption(context, ref, StatWidgetType.collections, context.l10n.statsOptCollectionsTitle, context.l10n.statsOptCollectionsSub, Icons.collections_bookmark, StatWidgetSize.s2x2),
               _buildOption(context, ref, StatWidgetType.lastAdded, context.l10n.statsOptLastAddedTitle, context.l10n.statsOptLastAddedSub, Icons.history, StatWidgetSize.s2x1),
+              _buildOption(context, ref, StatWidgetType.booksRead, context.l10n.statsOptBooksReadTitle, context.l10n.statsOptBooksReadSub, Icons.task_alt, StatWidgetSize.s1x1),
               _buildOption(context, ref, StatWidgetType.avgPages, context.l10n.statsOptAvgPagesTitle, context.l10n.statsOptAvgPagesSub, Icons.analytics, StatWidgetSize.s1x1),
               _buildOption(context, ref, StatWidgetType.readList, context.l10n.statsOptReadListTitle, context.l10n.statsOptReadListSub, Icons.checklist_rtl, StatWidgetSize.s2x2),
               _buildOption(context, ref, StatWidgetType.avgCompletionTime, context.l10n.statsOptAvgCompletionTitle, context.l10n.statsOptAvgCompletionSub, Icons.timer_outlined, StatWidgetSize.s1x1),

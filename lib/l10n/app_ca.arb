@@ -1097,5 +1097,20 @@
   "statsHeatmapPages": "Pàgines",
   "statsHeatmapListening": "Escolta",
   "statsHeatmapActiveDays": "{count, plural, =1{1 dia actiu} other{{count} dies actius}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "Des de sempre",
+  "statsRangeThisMonth": "Aquest mes",
+  "statsRangeLast3Months": "Últims 3 mesos",
+  "statsRangeThisYear": "Aquest any",
+  "statsRangeLast3Years": "Últims 3 anys",
+  "statsAvgPagesSubRead": "pàgines per llibre llegit",
+  "statsBooksReadTitle": "LLIBRES LLEGITS",
+  "statsBooksReadSub": "lectures acabades",
+  "statsOptBooksReadTitle": "Llibres llegits",
+  "statsOptBooksReadSub": "Lectures acabades en un període",
+  "statsHeatmapScale": "Llindar d'intensitat",
+  "statsHeatmapScalePages": "Pàgines al dia per al màxim",
+  "statsHeatmapScaleListening": "Escolta al dia per al màxim",
+  "statsHeatmapScaleAutoHint": "Automàtic",
+  "statsHeatmapScaleHelp": "Buit: el dia més actiu marca el màxim. L'escala és logarítmica, de manera que els dies normals continuen veient-se encara que n'hi hagi un d'excepcional."
 }

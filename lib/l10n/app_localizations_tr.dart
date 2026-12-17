@@ -2173,4 +2173,49 @@ class AppLocalizationsTr extends AppLocalizations {
   String statsHeatmapActiveDays(int count) {
     return '';
   }
+
+  @override
+  String get statsRangeAllTime => '';
+
+  @override
+  String get statsRangeThisMonth => '';
+
+  @override
+  String get statsRangeLast3Months => '';
+
+  @override
+  String get statsRangeThisYear => '';
+
+  @override
+  String get statsRangeLast3Years => '';
+
+  @override
+  String get statsAvgPagesSubRead => '';
+
+  @override
+  String get statsBooksReadTitle => '';
+
+  @override
+  String get statsBooksReadSub => '';
+
+  @override
+  String get statsOptBooksReadTitle => '';
+
+  @override
+  String get statsOptBooksReadSub => '';
+
+  @override
+  String get statsHeatmapScale => '';
+
+  @override
+  String get statsHeatmapScalePages => '';
+
+  @override
+  String get statsHeatmapScaleListening => '';
+
+  @override
+  String get statsHeatmapScaleAutoHint => '';
+
+  @override
+  String get statsHeatmapScaleHelp => '';
 }

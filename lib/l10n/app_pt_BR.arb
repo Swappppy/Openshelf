@@ -1097,5 +1097,20 @@
   "statsHeatmapPages": "Páginas",
   "statsHeatmapListening": "Audição",
   "statsHeatmapActiveDays": "{count, plural, =1{1 dia ativo} other{{count} dias ativos}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "Desde sempre",
+  "statsRangeThisMonth": "Este mês",
+  "statsRangeLast3Months": "Últimos 3 meses",
+  "statsRangeThisYear": "Este ano",
+  "statsRangeLast3Years": "Últimos 3 anos",
+  "statsAvgPagesSubRead": "páginas por livro lido",
+  "statsBooksReadTitle": "LIVROS LIDOS",
+  "statsBooksReadSub": "leituras concluídas",
+  "statsOptBooksReadTitle": "Livros lidos",
+  "statsOptBooksReadSub": "Leituras concluídas em um período",
+  "statsHeatmapScale": "Limite de intensidade",
+  "statsHeatmapScalePages": "Páginas por dia para o máximo",
+  "statsHeatmapScaleListening": "Audição por dia para o máximo",
+  "statsHeatmapScaleAutoHint": "Automático",
+  "statsHeatmapScaleHelp": "Vazio: o dia mais ativo define o máximo. A escala é logarítmica, então os dias comuns continuam visíveis mesmo depois de um dia excepcional."
 }

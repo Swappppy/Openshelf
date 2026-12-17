@@ -2259,4 +2259,52 @@ class AppLocalizationsFr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'Depuis toujours';
+
+  @override
+  String get statsRangeThisMonth => 'Ce mois-ci';
+
+  @override
+  String get statsRangeLast3Months => '3 derniers mois';
+
+  @override
+  String get statsRangeThisYear => 'Cette année';
+
+  @override
+  String get statsRangeLast3Years => '3 dernières années';
+
+  @override
+  String get statsAvgPagesSubRead => 'pages par livre lu';
+
+  @override
+  String get statsBooksReadTitle => 'LIVRES LUS';
+
+  @override
+  String get statsBooksReadSub => 'lectures terminées';
+
+  @override
+  String get statsOptBooksReadTitle => 'Livres lus';
+
+  @override
+  String get statsOptBooksReadSub => 'Lectures terminées sur une période';
+
+  @override
+  String get statsHeatmapScale => 'Seuil d\'intensité';
+
+  @override
+  String get statsHeatmapScalePages =>
+      'Pages par jour pour l\'intensité maximale';
+
+  @override
+  String get statsHeatmapScaleListening =>
+      'Écoute par jour pour l\'intensité maximale';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automatique';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Vide : le jour le plus actif fixe le maximum. L\'échelle est logarithmique, donc les jours ordinaires restent visibles même après un jour exceptionnel.';
 }

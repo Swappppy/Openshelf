@@ -2249,4 +2249,50 @@ class AppLocalizationsRu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'За всё время';
+
+  @override
+  String get statsRangeThisMonth => 'Этот месяц';
+
+  @override
+  String get statsRangeLast3Months => 'Последние 3 месяца';
+
+  @override
+  String get statsRangeThisYear => 'Этот год';
+
+  @override
+  String get statsRangeLast3Years => 'Последние 3 года';
+
+  @override
+  String get statsAvgPagesSubRead => 'страниц на прочитанную книгу';
+
+  @override
+  String get statsBooksReadTitle => 'ПРОЧИТАНО КНИГ';
+
+  @override
+  String get statsBooksReadSub => 'завершённых прочтений';
+
+  @override
+  String get statsOptBooksReadTitle => 'Прочитанные книги';
+
+  @override
+  String get statsOptBooksReadSub => 'Прочтения, завершённые за период';
+
+  @override
+  String get statsHeatmapScale => 'Порог интенсивности';
+
+  @override
+  String get statsHeatmapScalePages => 'Страниц в день для максимума';
+
+  @override
+  String get statsHeatmapScaleListening => 'Прослушивания в день для максимума';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Автоматически';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Пусто: максимум задаёт самый активный день. Шкала логарифмическая, поэтому обычные дни остаются заметными даже после исключительного.';
 }

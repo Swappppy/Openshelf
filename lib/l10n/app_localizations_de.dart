@@ -2258,4 +2258,50 @@ class AppLocalizationsDe extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'Gesamt';
+
+  @override
+  String get statsRangeThisMonth => 'Dieser Monat';
+
+  @override
+  String get statsRangeLast3Months => 'Letzte 3 Monate';
+
+  @override
+  String get statsRangeThisYear => 'Dieses Jahr';
+
+  @override
+  String get statsRangeLast3Years => 'Letzte 3 Jahre';
+
+  @override
+  String get statsAvgPagesSubRead => 'Seiten pro gelesenem Buch';
+
+  @override
+  String get statsBooksReadTitle => 'GELESENE BÜCHER';
+
+  @override
+  String get statsBooksReadSub => 'beendete Lektüren';
+
+  @override
+  String get statsOptBooksReadTitle => 'Gelesene Bücher';
+
+  @override
+  String get statsOptBooksReadSub => 'In einem Zeitraum beendete Lektüren';
+
+  @override
+  String get statsHeatmapScale => 'Intensitätsschwelle';
+
+  @override
+  String get statsHeatmapScalePages => 'Seiten pro Tag für volle Farbe';
+
+  @override
+  String get statsHeatmapScaleListening => 'Hören pro Tag für volle Farbe';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automatisch';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Leer: Der aktivste Tag bestimmt das Maximum. Die Skala ist logarithmisch, sodass normale Tage auch neben einem außergewöhnlichen sichtbar bleiben.';
 }

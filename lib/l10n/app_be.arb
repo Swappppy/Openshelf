@@ -2032,5 +2032,20 @@
   "statsHeatmapPages": "",
   "statsHeatmapListening": "",
   "statsHeatmapActiveDays": "",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "",
+  "statsRangeThisMonth": "",
+  "statsRangeLast3Months": "",
+  "statsRangeThisYear": "",
+  "statsRangeLast3Years": "",
+  "statsAvgPagesSubRead": "",
+  "statsBooksReadTitle": "",
+  "statsBooksReadSub": "",
+  "statsOptBooksReadTitle": "",
+  "statsOptBooksReadSub": "",
+  "statsHeatmapScale": "",
+  "statsHeatmapScalePages": "",
+  "statsHeatmapScaleListening": "",
+  "statsHeatmapScaleAutoHint": "",
+  "statsHeatmapScaleHelp": ""
 }

@@ -2254,6 +2254,52 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'Desde sempre';
+
+  @override
+  String get statsRangeThisMonth => 'Este mês';
+
+  @override
+  String get statsRangeLast3Months => 'Últimos 3 meses';
+
+  @override
+  String get statsRangeThisYear => 'Este ano';
+
+  @override
+  String get statsRangeLast3Years => 'Últimos 3 anos';
+
+  @override
+  String get statsAvgPagesSubRead => 'páginas por livro lido';
+
+  @override
+  String get statsBooksReadTitle => 'LIVROS LIDOS';
+
+  @override
+  String get statsBooksReadSub => 'leituras terminadas';
+
+  @override
+  String get statsOptBooksReadTitle => 'Livros lidos';
+
+  @override
+  String get statsOptBooksReadSub => 'Leituras terminadas num período';
+
+  @override
+  String get statsHeatmapScale => 'Limiar de intensidade';
+
+  @override
+  String get statsHeatmapScalePages => 'Páginas por dia para o máximo';
+
+  @override
+  String get statsHeatmapScaleListening => 'Audição por dia para o máximo';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automático';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Vazio: o dia mais ativo define o máximo. A escala é logarítmica, por isso os dias normais continuam visíveis mesmo depois de um dia excecional.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -4503,4 +4549,50 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'Desde sempre';
+
+  @override
+  String get statsRangeThisMonth => 'Este mês';
+
+  @override
+  String get statsRangeLast3Months => 'Últimos 3 meses';
+
+  @override
+  String get statsRangeThisYear => 'Este ano';
+
+  @override
+  String get statsRangeLast3Years => 'Últimos 3 anos';
+
+  @override
+  String get statsAvgPagesSubRead => 'páginas por livro lido';
+
+  @override
+  String get statsBooksReadTitle => 'LIVROS LIDOS';
+
+  @override
+  String get statsBooksReadSub => 'leituras concluídas';
+
+  @override
+  String get statsOptBooksReadTitle => 'Livros lidos';
+
+  @override
+  String get statsOptBooksReadSub => 'Leituras concluídas em um período';
+
+  @override
+  String get statsHeatmapScale => 'Limite de intensidade';
+
+  @override
+  String get statsHeatmapScalePages => 'Páginas por dia para o máximo';
+
+  @override
+  String get statsHeatmapScaleListening => 'Audição por dia para o máximo';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automático';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Vazio: o dia mais ativo define o máximo. A escala é logarítmica, então os dias comuns continuam visíveis mesmo depois de um dia excepcional.';
 }

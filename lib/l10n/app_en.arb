@@ -1094,5 +1094,20 @@
   "statsHeatmapPages": "Pages",
   "statsHeatmapListening": "Listening",
   "statsHeatmapActiveDays": "{count, plural, =1{1 active day} other{{count} active days}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "All time",
+  "statsRangeThisMonth": "This month",
+  "statsRangeLast3Months": "Last 3 months",
+  "statsRangeThisYear": "This year",
+  "statsRangeLast3Years": "Last 3 years",
+  "statsAvgPagesSubRead": "pages per book read",
+  "statsBooksReadTitle": "BOOKS READ",
+  "statsBooksReadSub": "reads finished",
+  "statsOptBooksReadTitle": "Books read",
+  "statsOptBooksReadSub": "Reads finished in a period",
+  "statsHeatmapScale": "Intensity threshold",
+  "statsHeatmapScalePages": "Pages per day for full colour",
+  "statsHeatmapScaleListening": "Listening per day for full colour",
+  "statsHeatmapScaleAutoHint": "Automatic",
+  "statsHeatmapScaleHelp": "Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one."
 }

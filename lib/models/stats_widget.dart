@@ -17,6 +17,7 @@ enum StatWidgetType {
   listening,
   dailyListening,
   heatmap,
+  booksRead,
 }
 
 /// Grid-based sizes: WxH where 2 is full width and 1 is half width.

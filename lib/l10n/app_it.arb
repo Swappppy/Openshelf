@@ -1097,5 +1097,20 @@
   "statsHeatmapPages": "Pagine",
   "statsHeatmapListening": "Ascolto",
   "statsHeatmapActiveDays": "{count, plural, =1{1 giorno attivo} other{{count} giorni attivi}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "Da sempre",
+  "statsRangeThisMonth": "Questo mese",
+  "statsRangeLast3Months": "Ultimi 3 mesi",
+  "statsRangeThisYear": "Quest'anno",
+  "statsRangeLast3Years": "Ultimi 3 anni",
+  "statsAvgPagesSubRead": "pagine per libro letto",
+  "statsBooksReadTitle": "LIBRI LETTI",
+  "statsBooksReadSub": "letture completate",
+  "statsOptBooksReadTitle": "Libri letti",
+  "statsOptBooksReadSub": "Letture completate in un periodo",
+  "statsHeatmapScale": "Soglia di intensità",
+  "statsHeatmapScalePages": "Pagine al giorno per il massimo",
+  "statsHeatmapScaleListening": "Ascolto al giorno per il massimo",
+  "statsHeatmapScaleAutoHint": "Automatico",
+  "statsHeatmapScaleHelp": "Vuoto: il giorno più attivo fissa il massimo. La scala è logaritmica, quindi i giorni normali restano visibili anche dopo uno eccezionale."
 }

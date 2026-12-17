@@ -2253,4 +2253,50 @@ class AppLocalizationsCa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'Des de sempre';
+
+  @override
+  String get statsRangeThisMonth => 'Aquest mes';
+
+  @override
+  String get statsRangeLast3Months => 'Últims 3 mesos';
+
+  @override
+  String get statsRangeThisYear => 'Aquest any';
+
+  @override
+  String get statsRangeLast3Years => 'Últims 3 anys';
+
+  @override
+  String get statsAvgPagesSubRead => 'pàgines per llibre llegit';
+
+  @override
+  String get statsBooksReadTitle => 'LLIBRES LLEGITS';
+
+  @override
+  String get statsBooksReadSub => 'lectures acabades';
+
+  @override
+  String get statsOptBooksReadTitle => 'Llibres llegits';
+
+  @override
+  String get statsOptBooksReadSub => 'Lectures acabades en un període';
+
+  @override
+  String get statsHeatmapScale => 'Llindar d\'intensitat';
+
+  @override
+  String get statsHeatmapScalePages => 'Pàgines al dia per al màxim';
+
+  @override
+  String get statsHeatmapScaleListening => 'Escolta al dia per al màxim';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automàtic';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Buit: el dia més actiu marca el màxim. L\'escala és logarítmica, de manera que els dies normals continuen veient-se encara que n\'hi hagi un d\'excepcional.';
 }

@@ -2235,4 +2235,50 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsRangeAllTime => 'All time';
+
+  @override
+  String get statsRangeThisMonth => 'This month';
+
+  @override
+  String get statsRangeLast3Months => 'Last 3 months';
+
+  @override
+  String get statsRangeThisYear => 'This year';
+
+  @override
+  String get statsRangeLast3Years => 'Last 3 years';
+
+  @override
+  String get statsAvgPagesSubRead => 'pages per book read';
+
+  @override
+  String get statsBooksReadTitle => 'BOOKS READ';
+
+  @override
+  String get statsBooksReadSub => 'reads finished';
+
+  @override
+  String get statsOptBooksReadTitle => 'Books read';
+
+  @override
+  String get statsOptBooksReadSub => 'Reads finished in a period';
+
+  @override
+  String get statsHeatmapScale => 'Intensity threshold';
+
+  @override
+  String get statsHeatmapScalePages => 'Pages per day for full colour';
+
+  @override
+  String get statsHeatmapScaleListening => 'Listening per day for full colour';
+
+  @override
+  String get statsHeatmapScaleAutoHint => 'Automatic';
+
+  @override
+  String get statsHeatmapScaleHelp =>
+      'Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one.';
 }

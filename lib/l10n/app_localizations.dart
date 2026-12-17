@@ -4124,6 +4124,96 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'{count, plural, =1{1 día activo} other{{count} días activos}}'**
   String statsHeatmapActiveDays(int count);
+
+  /// No description provided for @statsRangeAllTime.
+  ///
+  /// In es, this message translates to:
+  /// **'Desde siempre'**
+  String get statsRangeAllTime;
+
+  /// No description provided for @statsRangeThisMonth.
+  ///
+  /// In es, this message translates to:
+  /// **'Este mes'**
+  String get statsRangeThisMonth;
+
+  /// No description provided for @statsRangeLast3Months.
+  ///
+  /// In es, this message translates to:
+  /// **'Últimos 3 meses'**
+  String get statsRangeLast3Months;
+
+  /// No description provided for @statsRangeThisYear.
+  ///
+  /// In es, this message translates to:
+  /// **'Este año'**
+  String get statsRangeThisYear;
+
+  /// No description provided for @statsRangeLast3Years.
+  ///
+  /// In es, this message translates to:
+  /// **'Últimos 3 años'**
+  String get statsRangeLast3Years;
+
+  /// No description provided for @statsAvgPagesSubRead.
+  ///
+  /// In es, this message translates to:
+  /// **'páginas por libro leído'**
+  String get statsAvgPagesSubRead;
+
+  /// No description provided for @statsBooksReadTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'LIBROS LEÍDOS'**
+  String get statsBooksReadTitle;
+
+  /// No description provided for @statsBooksReadSub.
+  ///
+  /// In es, this message translates to:
+  /// **'lecturas terminadas'**
+  String get statsBooksReadSub;
+
+  /// No description provided for @statsOptBooksReadTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Libros leídos'**
+  String get statsOptBooksReadTitle;
+
+  /// No description provided for @statsOptBooksReadSub.
+  ///
+  /// In es, this message translates to:
+  /// **'Lecturas terminadas en un periodo'**
+  String get statsOptBooksReadSub;
+
+  /// No description provided for @statsHeatmapScale.
+  ///
+  /// In es, this message translates to:
+  /// **'Umbral de intensidad'**
+  String get statsHeatmapScale;
+
+  /// No description provided for @statsHeatmapScalePages.
+  ///
+  /// In es, this message translates to:
+  /// **'Páginas al día para el máximo'**
+  String get statsHeatmapScalePages;
+
+  /// No description provided for @statsHeatmapScaleListening.
+  ///
+  /// In es, this message translates to:
+  /// **'Escucha al día para el máximo'**
+  String get statsHeatmapScaleListening;
+
+  /// No description provided for @statsHeatmapScaleAutoHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Automático'**
+  String get statsHeatmapScaleAutoHint;
+
+  /// No description provided for @statsHeatmapScaleHelp.
+  ///
+  /// In es, this message translates to:
+  /// **'Vacío: el día más activo marca el máximo. La escala es logarítmica, así que los días normales siguen viéndose aunque haya uno excepcional.'**
+  String get statsHeatmapScaleHelp;
 }
 
 class _AppLocalizationsDelegate

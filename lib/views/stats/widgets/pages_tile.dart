@@ -1,53 +1,40 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../controllers/reading_log_controller.dart';
-import 'widget_header.dart';
-import 'stats_scale_helper.dart';
+import '../../../services/database.dart';
 import '../../../l10n/l10n_extension.dart';
+import 'stats_period.dart';
 
+/// Pages read, over all time (every read's progress, as before) or over a
+/// period (the reading log, which dates each stretch of pages).
 class PagesTile extends ConsumerWidget {
-  const PagesTile({super.key});
+  final StatWidgetConfig config;
+  const PagesTile({super.key, required this.config});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final theme = Theme.of(context);
-    final pagesAsync = ref.watch(totalPagesReadProvider);
-    
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final scale = StatsScaleHelper.getScale(constraints);
-        
-        return Padding(
-          padding: EdgeInsets.all(12 * scale.clamp(1.0, 1.5)),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              WidgetHeader(title: context.l10n.statsPagesTitle, icon: Icons.menu_book),
-              const Spacer(),
-              Text(
-                pagesAsync.maybeWhen(data: (v) => _formatNumber(v), orElse: () => '0'), 
-                style: theme.textTheme.headlineMedium?.copyWith(
-                  fontWeight: FontWeight.bold,
-                  fontSize: 28 * scale,
-                )
-              ),
-              Text(
-                context.l10n.statsPagesSub,
-                style: theme.textTheme.labelSmall?.copyWith(
-                  color: theme.colorScheme.outline, 
-                  fontSize: 10 * scale,
-                )
-              ),
-              const Spacer(),
-            ],
-          ),
-        );
-      }
+    final live = liveStatConfig(ref, config);
+    final period = StatsPeriod.fromConfig(live.config);
+
+    final int? pages;
+    if (period == StatsPeriod.allTime) {
+      pages = ref.watch(totalPagesReadProvider).value;
+    } else {
+      pages = ref.watch(allReadingLogsProvider).value
+          ?.where((l) => l.medium == ReadingMedium.text && period.contains(l.date))
+          .fold<int>(0, (sum, l) => sum + l.pagesRead);
+    }
+
+    return PeriodNumberTile(
+      title: context.l10n.statsPagesTitle,
+      icon: Icons.menu_book,
+      value: pages == null ? '…' : formatStatNumber(pages),
+      caption: context.l10n.statsPagesSub,
+      config: live,
+      period: period,
     );
   }
-
-  String _formatNumber(int n) {
-    if (n >= 1000) return '${(n / 1000).toStringAsFixed(1)}k';
-    return n.toString();
-  }
 }
+
+/// 1234 → 1.2k, as the pages widget always showed large totals.
+String formatStatNumber(int n) => n >= 1000 ? '${(n / 1000).toStringAsFixed(1)}k' : '$n';

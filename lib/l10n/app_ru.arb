@@ -1097,5 +1097,20 @@
     "statsHeatmapPages": "Страницы",
     "statsHeatmapListening": "Прослушивание",
     "statsHeatmapActiveDays": "{count, plural, =1{1 активный день} one{{count} активный день} few{{count} активных дня} many{{count} активных дней} other{{count} активного дня}}",
-    "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+    "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+    "statsRangeAllTime": "За всё время",
+    "statsRangeThisMonth": "Этот месяц",
+    "statsRangeLast3Months": "Последние 3 месяца",
+    "statsRangeThisYear": "Этот год",
+    "statsRangeLast3Years": "Последние 3 года",
+    "statsAvgPagesSubRead": "страниц на прочитанную книгу",
+    "statsBooksReadTitle": "ПРОЧИТАНО КНИГ",
+    "statsBooksReadSub": "завершённых прочтений",
+    "statsOptBooksReadTitle": "Прочитанные книги",
+    "statsOptBooksReadSub": "Прочтения, завершённые за период",
+    "statsHeatmapScale": "Порог интенсивности",
+    "statsHeatmapScalePages": "Страниц в день для максимума",
+    "statsHeatmapScaleListening": "Прослушивания в день для максимума",
+    "statsHeatmapScaleAutoHint": "Автоматически",
+    "statsHeatmapScaleHelp": "Пусто: максимум задаёт самый активный день. Шкала логарифмическая, поэтому обычные дни остаются заметными даже после исключительного."
 }

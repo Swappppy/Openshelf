@@ -2086,5 +2086,20 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "statsRangeAllTime": "",
+    "statsRangeThisMonth": "",
+    "statsRangeLast3Months": "",
+    "statsRangeThisYear": "",
+    "statsRangeLast3Years": "",
+    "statsAvgPagesSubRead": "",
+    "statsBooksReadTitle": "",
+    "statsBooksReadSub": "",
+    "statsOptBooksReadTitle": "",
+    "statsOptBooksReadSub": "",
+    "statsHeatmapScale": "",
+    "statsHeatmapScalePages": "",
+    "statsHeatmapScaleListening": "",
+    "statsHeatmapScaleAutoHint": "",
+    "statsHeatmapScaleHelp": ""
 }

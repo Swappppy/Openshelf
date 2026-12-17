@@ -712,5 +712,20 @@
   "statsHeatmapPages": "Seiten",
   "statsHeatmapListening": "Hören",
   "statsHeatmapActiveDays": "{count, plural, =1{1 aktiver Tag} other{{count} aktive Tage}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "Gesamt",
+  "statsRangeThisMonth": "Dieser Monat",
+  "statsRangeLast3Months": "Letzte 3 Monate",
+  "statsRangeThisYear": "Dieses Jahr",
+  "statsRangeLast3Years": "Letzte 3 Jahre",
+  "statsAvgPagesSubRead": "Seiten pro gelesenem Buch",
+  "statsBooksReadTitle": "GELESENE BÜCHER",
+  "statsBooksReadSub": "beendete Lektüren",
+  "statsOptBooksReadTitle": "Gelesene Bücher",
+  "statsOptBooksReadSub": "In einem Zeitraum beendete Lektüren",
+  "statsHeatmapScale": "Intensitätsschwelle",
+  "statsHeatmapScalePages": "Seiten pro Tag für volle Farbe",
+  "statsHeatmapScaleListening": "Hören pro Tag für volle Farbe",
+  "statsHeatmapScaleAutoHint": "Automatisch",
+  "statsHeatmapScaleHelp": "Leer: Der aktivste Tag bestimmt das Maximum. Die Skala ist logarithmisch, sodass normale Tage auch neben einem außergewöhnlichen sichtbar bleiben."
 }

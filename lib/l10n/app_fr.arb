@@ -1097,5 +1097,20 @@
   "statsHeatmapPages": "Pages",
   "statsHeatmapListening": "Écoute",
   "statsHeatmapActiveDays": "{count, plural, =1{1 jour actif} other{{count} jours actifs}}",
-  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}}
+  "@statsHeatmapActiveDays": {"placeholders": {"count": {"type": "int"}}},
+  "statsRangeAllTime": "Depuis toujours",
+  "statsRangeThisMonth": "Ce mois-ci",
+  "statsRangeLast3Months": "3 derniers mois",
+  "statsRangeThisYear": "Cette année",
+  "statsRangeLast3Years": "3 dernières années",
+  "statsAvgPagesSubRead": "pages par livre lu",
+  "statsBooksReadTitle": "LIVRES LUS",
+  "statsBooksReadSub": "lectures terminées",
+  "statsOptBooksReadTitle": "Livres lus",
+  "statsOptBooksReadSub": "Lectures terminées sur une période",
+  "statsHeatmapScale": "Seuil d'intensité",
+  "statsHeatmapScalePages": "Pages par jour pour l'intensité maximale",
+  "statsHeatmapScaleListening": "Écoute par jour pour l'intensité maximale",
+  "statsHeatmapScaleAutoHint": "Automatique",
+  "statsHeatmapScaleHelp": "Vide : le jour le plus actif fixe le maximum. L'échelle est logarithmique, donc les jours ordinaires restent visibles même après un jour exceptionnel."
 }

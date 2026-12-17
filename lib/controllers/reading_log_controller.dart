@@ -147,6 +147,16 @@ final dailyReadingProvider = StreamProvider<Map<DateTime, int>>((ref) {
   });
 });
 
+/// Every read of every book (period stats).
+final allReadHistoryProvider = StreamProvider<List<ReadHistoryData>>((ref) {
+  return ref.watch(databaseProvider).readHistoryDao.watchAllHistory();
+});
+
+/// Every reading log entry (period stats).
+final allReadingLogsProvider = StreamProvider<List<ReadingLogData>>((ref) {
+  return ref.watch(databaseProvider).logDao.watchLogs();
+});
+
 /// Seconds listened across every read (audio counterpart of [totalPagesReadProvider]).
 final totalListeningSecondsProvider = StreamProvider<int>((ref) {
   final db = ref.watch(databaseProvider);
