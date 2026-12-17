@@ -2307,4 +2307,7 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Vide : le jour le plus actif fixe le maximum. L\'échelle est logarithmique, donc les jours ordinaires restent visibles même après un jour exceptionnel.';
+
+  @override
+  String get settingsLanguageChinese => 'Chinois simplifié';
 }

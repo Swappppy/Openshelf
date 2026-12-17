@@ -2281,4 +2281,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one.';
+
+  @override
+  String get settingsLanguageChinese => 'Simplified Chinese';
 }

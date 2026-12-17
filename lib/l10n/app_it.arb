@@ -1112,5 +1112,6 @@
   "statsHeatmapScalePages": "Pagine al giorno per il massimo",
   "statsHeatmapScaleListening": "Ascolto al giorno per il massimo",
   "statsHeatmapScaleAutoHint": "Automatico",
-  "statsHeatmapScaleHelp": "Vuoto: il giorno più attivo fissa il massimo. La scala è logaritmica, quindi i giorni normali restano visibili anche dopo uno eccezionale."
+  "statsHeatmapScaleHelp": "Vuoto: il giorno più attivo fissa il massimo. La scala è logaritmica, quindi i giorni normali restano visibili anche dopo uno eccezionale.",
+  "settingsLanguageChinese": "Cinese semplificato"
 }

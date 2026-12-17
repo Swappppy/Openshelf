@@ -1,4 +1,8 @@
-arb-dir: lib/l10n
+# gen-l10n reads l10n_merged/, built from lib/l10n/ (Weblate's files) by
+# tool/l10n_fallback.dart: untranslated strings fall back to English.
+# After changing or pulling translations, run:
+#   dart run tool/l10n_fallback.dart && flutter gen-l10n
+arb-dir: l10n_merged
 template-arb-file: app_es.arb
 output-localization-file: app_localizations.dart
 output-dir: lib/l10n

@@ -1112,5 +1112,6 @@
   "statsHeatmapScalePages": "Pages par jour pour l'intensité maximale",
   "statsHeatmapScaleListening": "Écoute par jour pour l'intensité maximale",
   "statsHeatmapScaleAutoHint": "Automatique",
-  "statsHeatmapScaleHelp": "Vide : le jour le plus actif fixe le maximum. L'échelle est logarithmique, donc les jours ordinaires restent visibles même après un jour exceptionnel."
+  "statsHeatmapScaleHelp": "Vide : le jour le plus actif fixe le maximum. L'échelle est logarithmique, donc les jours ordinaires restent visibles même après un jour exceptionnel.",
+  "settingsLanguageChinese": "Chinois simplifié"
 }

@@ -2300,6 +2300,9 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Vazio: o dia mais ativo define o máximo. A escala é logarítmica, por isso os dias normais continuam visíveis mesmo depois de um dia excecional.';
+
+  @override
+  String get settingsLanguageChinese => 'Chinês simplificado';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -4595,4 +4598,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get statsHeatmapScaleHelp =>
       'Vazio: o dia mais ativo define o máximo. A escala é logarítmica, então os dias comuns continuam visíveis mesmo depois de um dia excepcional.';
+
+  @override
+  String get settingsLanguageChinese => 'Chinês simplificado';
 }

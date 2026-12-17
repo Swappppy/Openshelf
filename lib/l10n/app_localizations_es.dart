@@ -2295,4 +2295,7 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Vacío: el día más activo marca el máximo. La escala es logarítmica, así que los días normales siguen viéndose aunque haya uno excepcional.';
+
+  @override
+  String get settingsLanguageChinese => 'Chino simplificado';
 }

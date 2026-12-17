@@ -1109,5 +1109,6 @@
   "statsHeatmapScalePages": "Pages per day for full colour",
   "statsHeatmapScaleListening": "Listening per day for full colour",
   "statsHeatmapScaleAutoHint": "Automatic",
-  "statsHeatmapScaleHelp": "Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one."
+  "statsHeatmapScaleHelp": "Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one.",
+  "settingsLanguageChinese": "Simplified Chinese"
 }

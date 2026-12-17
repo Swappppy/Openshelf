@@ -28,6 +28,9 @@ jobs:
       - name: Install dependencies
         run: flutter pub get --enforce-lockfile
 
+      - name: Build localizations (English fallback)
+        run: dart run tool/l10n_fallback.dart && flutter gen-l10n
+
       - name: Analyze project source
         run: flutter analyze
 

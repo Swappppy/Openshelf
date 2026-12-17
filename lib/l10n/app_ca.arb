@@ -1112,5 +1112,6 @@
   "statsHeatmapScalePages": "Pàgines al dia per al màxim",
   "statsHeatmapScaleListening": "Escolta al dia per al màxim",
   "statsHeatmapScaleAutoHint": "Automàtic",
-  "statsHeatmapScaleHelp": "Buit: el dia més actiu marca el màxim. L'escala és logarítmica, de manera que els dies normals continuen veient-se encara que n'hi hagi un d'excepcional."
+  "statsHeatmapScaleHelp": "Buit: el dia més actiu marca el màxim. L'escala és logarítmica, de manera que els dies normals continuen veient-se encara que n'hi hagi un d'excepcional.",
+  "settingsLanguageChinese": "Xinès simplificat"
 }

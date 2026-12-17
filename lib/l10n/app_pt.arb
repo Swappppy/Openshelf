@@ -1112,5 +1112,6 @@
   "statsHeatmapScalePages": "Páginas por dia para o máximo",
   "statsHeatmapScaleListening": "Audição por dia para o máximo",
   "statsHeatmapScaleAutoHint": "Automático",
-  "statsHeatmapScaleHelp": "Vazio: o dia mais ativo define o máximo. A escala é logarítmica, por isso os dias normais continuam visíveis mesmo depois de um dia excecional."
+  "statsHeatmapScaleHelp": "Vazio: o dia mais ativo define o máximo. A escala é logarítmica, por isso os dias normais continuam visíveis mesmo depois de um dia excecional.",
+  "settingsLanguageChinese": "Chinês simplificado"
 }

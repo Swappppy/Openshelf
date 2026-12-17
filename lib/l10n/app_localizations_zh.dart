@@ -1768,440 +1768,483 @@ class AppLocalizationsZh extends AppLocalizations {
   String get searchFieldHasNotes => '有笔记';
 
   @override
-  String get searchOpContains => '';
+  String get searchOpContains => 'contains';
 
   @override
-  String get searchOpExactly => '';
+  String get searchOpExactly => 'is exactly';
 
   @override
-  String get searchOpStartsWith => '';
+  String get searchOpStartsWith => 'starts with';
 
   @override
-  String get searchOpIncludes => '';
+  String get searchOpIncludes => 'includes';
 
   @override
-  String get searchOpNotIncludes => '';
+  String get searchOpNotIncludes => 'doesn\'t include';
 
   @override
-  String get searchOpIncludesAll => '';
+  String get searchOpIncludesAll => 'includes all';
 
   @override
-  String get searchOpEquals => '';
+  String get searchOpEquals => '=';
 
   @override
-  String get searchOpNotEquals => '';
+  String get searchOpNotEquals => '≠';
 
   @override
-  String get searchOpGreaterThan => '';
+  String get searchOpGreaterThan => '>';
 
   @override
-  String get searchOpLessThan => '';
+  String get searchOpLessThan => '<';
 
   @override
-  String get searchOpBetween => '';
+  String get searchOpBetween => 'between';
 
   @override
-  String get searchOpIs => '';
+  String get searchOpIs => 'is';
 
   @override
-  String get searchOpIsNot => '';
+  String get searchOpIsNot => 'is not';
 
   @override
-  String get paginationCurrentPageShort => '';
+  String get paginationCurrentPageShort => 'Pg.';
 
   @override
-  String get paginationStartPhysical => '';
+  String get paginationStartPhysical => 'Start (Physical)';
 
   @override
-  String get paginationEndPhysical => '';
+  String get paginationEndPhysical => 'End (Physical)';
 
   @override
-  String get paginationStartVisual => '';
+  String get paginationStartVisual => 'Start (Visual)';
 
   @override
-  String get paginationEndVisual => '';
+  String get paginationEndVisual => 'End (Visual)';
 
   @override
-  String get paginationAdvancedButton => '';
+  String get paginationAdvancedButton => 'Advanced';
 
   @override
-  String get unknownAuthor => '';
+  String get unknownAuthor => 'Unknown';
 
   @override
-  String get storagePermissionExplanation => '';
+  String get storagePermissionExplanation =>
+      'To select a cover you need to grant storage access. You can do this from the application settings.';
 
   @override
-  String get cameraPermissionExplanation => '';
+  String get cameraPermissionExplanation =>
+      'To take a photo you need to grant camera access. You can do this from the application settings.';
 
   @override
-  String get settingsAutoPruneTagsTitle => '';
+  String get settingsAutoPruneTagsTitle => 'Clean orphan categories';
 
   @override
-  String get settingsAutoPruneTagsSub => '';
+  String get settingsAutoPruneTagsSub =>
+      'Automatically delete categories that are not used by any book';
 
   @override
-  String get settingsExcludedPruneTagsTitle => '';
+  String get settingsExcludedPruneTagsTitle => 'Excluded categories';
 
   @override
   String settingsExcludedPruneTagsSub(int count) {
-    return '';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count categories protected',
+      one: '1 category protected',
+      zero: 'No categories excluded',
+    );
+    return '$_temp0';
   }
 
   @override
-  String get settingsPruneWarningTitle => '';
+  String get settingsPruneWarningTitle => 'Orphan categories detected';
 
   @override
-  String get settingsPruneWarningContent => '';
+  String get settingsPruneWarningContent =>
+      'Activating this option will delete the following categories because they are not used by any book. Do you want to continue?';
 
   @override
-  String get settingsAutomationTitle => '';
+  String get settingsAutomationTitle => 'Automation';
 
   @override
-  String get removeFromCollection => '';
+  String get removeFromCollection => 'Remove from collection';
 
   @override
-  String get removeFromImprint => '';
+  String get removeFromImprint => 'Remove from imprint';
 
   @override
-  String get removeFromCategory => '';
+  String get removeFromCategory => 'Remove from category';
 
   @override
-  String get workEditionsEmpty => '';
+  String get workEditionsEmpty => 'Could not load additional editions.';
 
   @override
-  String get workEditionsUseGeneral => '';
+  String get workEditionsUseGeneral => 'Use general metadata';
 
   @override
   String workEditionsCount(int count) {
-    return '';
+    return '$count ed.';
   }
 
   @override
-  String get settingsLanguageGerman => '';
+  String get settingsLanguageGerman => 'German';
 
   @override
   String bulkSelectionCount(int count) {
-    return '';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count selected',
+      one: '1 selected',
+    );
+    return '$_temp0';
   }
 
   @override
-  String get bulkActionEdit => '';
+  String get bulkActionEdit => 'Bulk edit';
 
   @override
-  String get bulkActionDuplicate => '';
+  String get bulkActionDuplicate => 'Duplicate';
 
   @override
-  String get bulkActionDelete => '';
+  String get bulkActionDelete => 'Delete';
 
   @override
-  String get bulkDeleteTitle => '';
+  String get bulkDeleteTitle => 'Delete books';
 
   @override
   String bulkDeleteConfirm(int count) {
-    return '';
+    return 'Delete $count selected books? This action cannot be undone.';
   }
 
   @override
   String bulkEditTitle(int count) {
-    return '';
+    return 'Edit $count books';
   }
 
   @override
   String bulkEditSaveSuccess(int count) {
-    return '';
+    return 'Updated $count books';
   }
 
   @override
   String bulkDuplicateSuccess(int count) {
-    return '';
+    return 'Duplicated $count books';
   }
 
   @override
   String bulkDeleteSuccess(int count) {
-    return '';
+    return 'Deleted $count books';
   }
 
   @override
-  String get padlockLockedHint => '';
+  String get padlockLockedHint => 'Field locked (no changes)';
 
   @override
-  String get padlockUnlockedHint => '';
+  String get padlockUnlockedHint => 'Field unlocked (will apply to all)';
 
   @override
-  String get bulkNotesMode => '';
+  String get bulkNotesMode => 'Notes mode';
 
   @override
-  String get bulkNotesModeOverwrite => '';
+  String get bulkNotesModeOverwrite => 'Overwrite existing note';
 
   @override
-  String get bulkNotesModeAppend => '';
+  String get bulkNotesModeAppend => 'Append to existing note';
 
   @override
-  String get bulkEditNoFieldsUnlocked => '';
+  String get bulkEditNoFieldsUnlocked =>
+      'Unlock at least one field to apply changes';
 
   @override
-  String get authorMultiHelpTitle => '';
+  String get authorMultiHelpTitle => 'Multiple authors';
 
   @override
-  String get authorMultiHelpContent => '';
+  String get authorMultiHelpContent =>
+      'You can specify multiple authors separated by a semicolon (;), slash (/), or comma (,). Autocomplete will suggest individual names for each author.';
 
   @override
-  String get translatorMultiHelpTitle => '';
+  String get translatorMultiHelpTitle => 'Multiple translators';
 
   @override
-  String get translatorMultiHelpContent => '';
+  String get translatorMultiHelpContent =>
+      'You can specify multiple translators separated by a semicolon (;), slash (/), or comma (,). Autocomplete will suggest individual names for each translator.';
 
   @override
-  String get narratorMultiHelpTitle => '';
+  String get narratorMultiHelpTitle => 'Multiple narrators';
 
   @override
-  String get narratorMultiHelpContent => '';
+  String get narratorMultiHelpContent =>
+      'You can specify multiple narrators separated by a semicolon (;), slash (/), or comma (,). Autocomplete will suggest individual names for each narrator.';
 
   @override
-  String get padlockResetTitle => '';
+  String get padlockResetTitle => 'Lock field?';
 
   @override
-  String get padlockResetContent => '';
+  String get padlockResetContent =>
+      'Changes made to this field will be lost. Do you want to continue?';
 
   @override
-  String get storageDbMoveSuccess => '';
+  String get storageDbMoveSuccess =>
+      'Database moved successfully. Restarting app...';
 
   @override
-  String get storageDbErrorNotWritable => '';
+  String get storageDbErrorNotWritable =>
+      'The selected folder is not writable. Try a different location.';
 
   @override
-  String get storageDbErrorNeedsAllFiles => '';
+  String get storageDbErrorNeedsAllFiles =>
+      'The selected folder is not writable. On Android 11+, enable \"All files access\" in Storage settings to use external folders.';
 
   @override
-  String get storageDbErrorSameFolder => '';
+  String get storageDbErrorSameFolder =>
+      'The database is already in the selected folder.';
 
   @override
-  String get storageDbErrorSourceMissing => '';
+  String get storageDbErrorSourceMissing =>
+      'The current database file could not be found.';
 
   @override
-  String get storageDbErrorCloseFailed => '';
+  String get storageDbErrorCloseFailed =>
+      'The database could not be closed safely. Nothing was moved; please try again.';
 
   @override
-  String get storageDbErrorCopyFailed => '';
+  String get storageDbErrorCopyFailed =>
+      'Copying the database failed. Your data was not changed. Restarting app...';
 
   @override
   String storageCoversMoved(int count) {
-    return '';
+    return 'Covers moved: $count';
   }
 
   @override
-  String get dbMissingTitle => '';
+  String get dbMissingTitle => 'Library not found';
 
   @override
   String dbMissingBody(String path) {
-    return '';
+    return 'The library database was not found in the custom folder:\n$path\n\nIf it is on removable storage, reconnect it and retry. You can also switch back to the default location, which opens the library stored there or starts an empty one.';
   }
 
   @override
-  String get dbMissingUseDefault => '';
+  String get dbMissingUseDefault => 'Use default location';
 
   @override
-  String get bookFormFinishDateRequired => '';
+  String get bookFormFinishDateRequired =>
+      'Finish date is required when marked as Read';
 
   @override
-  String get ownershipEventDeleteConfirm => '';
+  String get ownershipEventDeleteConfirm => 'Delete this ownership entry?';
 
   @override
-  String get mediaTypeReading => '';
+  String get mediaTypeReading => 'Reading';
 
   @override
-  String get mediaTypeAudio => '';
+  String get mediaTypeAudio => 'Audio';
 
   @override
-  String get mediaTypeBoth => '';
+  String get mediaTypeBoth => 'Both';
 
   @override
-  String get fieldNarrator => '';
+  String get fieldNarrator => 'Narrator';
 
   @override
-  String get fieldPlatform => '';
+  String get fieldPlatform => 'Platform';
 
   @override
-  String get fieldDuration => '';
+  String get fieldDuration => 'Total duration';
 
   @override
-  String get fieldAudioPosition => '';
+  String get fieldAudioPosition => 'Current position';
 
   @override
-  String get durationInvalid => '';
+  String get durationInvalid => 'Use hh:mm or a number of hours';
 
   @override
-  String get audioPositionBeyondDuration => '';
+  String get audioPositionBeyondDuration =>
+      'Position is beyond the total duration';
 
   @override
-  String get audioProgressTitle => '';
+  String get audioProgressTitle => 'Listening progress';
 
   @override
-  String get audioDurationMissing => '';
+  String get audioDurationMissing =>
+      'Set the total duration in the book form to track progress';
 
   @override
   String audioProgress(String current, String total, String percent) {
-    return '';
+    return '$current / $total · $percent%';
   }
 
   @override
-  String get fieldAudioPublisher => '';
+  String get fieldAudioPublisher => 'Audio publisher';
 
   @override
-  String get fieldAudioIdentifier => '';
+  String get fieldAudioIdentifier => 'Audio ISBN / ASIN';
 
   @override
-  String get mixedStartTitle => '';
+  String get mixedStartTitle => 'Where do you start?';
 
   @override
-  String get mixedStartPage => '';
+  String get mixedStartPage => 'Starting page';
 
   @override
-  String get mixedStartPosition => '';
+  String get mixedStartPosition => 'Starting position';
 
   @override
   String mixedLastAudio(String position) {
-    return '';
+    return 'Last listened: $position';
   }
 
   @override
   String mixedLastPage(String page) {
-    return '';
+    return 'Last page read: $page';
   }
 
   @override
-  String get mixedOverlapWarning => '';
+  String get mixedOverlapWarning =>
+      'You\'re starting before where you left off in this medium: that stretch will count only once.';
 
   @override
-  String get mixedSkip => '';
+  String get mixedSkip => 'Continue where I left off';
 
   @override
-  String get mixedContinue => '';
+  String get mixedContinue => 'Continue';
 
   @override
-  String get mixedInvalidPage => '';
+  String get mixedInvalidPage => 'Enter a valid page';
 
   @override
-  String get mixedSuggested => '';
+  String get mixedSuggested => 'Estimated from the sections';
 
   @override
-  String get audioAnchorStart => '';
+  String get audioAnchorStart => 'Audio start';
 
   @override
-  String get audioAnchorEnd => '';
+  String get audioAnchorEnd => 'Audio end';
 
   @override
-  String get audioAnchorMarker => '';
+  String get audioAnchorMarker => 'Audio position';
 
   @override
-  String get audioSectionStart => '';
+  String get audioSectionStart => 'Start';
 
   @override
-  String get audioSectionEnd => '';
+  String get audioSectionEnd => 'End';
 
   @override
-  String get audioSectionsButton => '';
+  String get audioSectionsButton => 'Sections';
 
   @override
-  String get fieldMediaType => '';
+  String get fieldMediaType => 'Medium';
 
   @override
-  String get statsListeningTitle => '';
+  String get statsListeningTitle => 'LISTENING';
 
   @override
-  String get statsListeningSub => '';
+  String get statsListeningSub => 'time listened';
 
   @override
-  String get statsDailyListeningTitle => '';
+  String get statsDailyListeningTitle => 'DAILY LISTENING';
 
   @override
-  String get statsOptListeningTitle => '';
+  String get statsOptListeningTitle => 'Time listened';
 
   @override
-  String get statsOptListeningSub => '';
+  String get statsOptListeningSub => 'Total audiobook hours listened';
 
   @override
-  String get statsOptDailyListeningTitle => '';
+  String get statsOptDailyListeningTitle => 'Daily listening';
 
   @override
-  String get statsOptDailyListeningSub => '';
+  String get statsOptDailyListeningSub => 'Hours listened per day';
 
   @override
-  String get statsGoalTypeListening => '';
+  String get statsGoalTypeListening => 'Hours listened';
 
   @override
-  String get statsGoalTargetTimeLabel => '';
+  String get statsGoalTargetTimeLabel => 'Target (hh:mm or hours)';
 
   @override
   String statsGoalRemainingTime(String time) {
-    return '';
+    return '$time remaining';
   }
 
   @override
-  String get statsHeatmapTitle => '';
+  String get statsHeatmapTitle => 'ACTIVITY';
 
   @override
-  String get statsOptHeatmapTitle => '';
+  String get statsOptHeatmapTitle => 'Activity heatmap';
 
   @override
-  String get statsOptHeatmapSub => '';
+  String get statsOptHeatmapSub => 'Calendar of reading and listening days';
 
   @override
-  String get statsHeatmapAll => '';
+  String get statsHeatmapAll => 'All';
 
   @override
-  String get statsHeatmapPages => '';
+  String get statsHeatmapPages => 'Pages';
 
   @override
-  String get statsHeatmapListening => '';
+  String get statsHeatmapListening => 'Listening';
 
   @override
   String statsHeatmapActiveDays(int count) {
-    return '';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count active days',
+      one: '1 active day',
+    );
+    return '$_temp0';
   }
 
   @override
-  String get statsRangeAllTime => '';
+  String get statsRangeAllTime => 'All time';
 
   @override
-  String get statsRangeThisMonth => '';
+  String get statsRangeThisMonth => 'This month';
 
   @override
-  String get statsRangeLast3Months => '';
+  String get statsRangeLast3Months => 'Last 3 months';
 
   @override
-  String get statsRangeThisYear => '';
+  String get statsRangeThisYear => 'This year';
 
   @override
-  String get statsRangeLast3Years => '';
+  String get statsRangeLast3Years => 'Last 3 years';
 
   @override
-  String get statsAvgPagesSubRead => '';
+  String get statsAvgPagesSubRead => 'pages per book read';
 
   @override
-  String get statsBooksReadTitle => '';
+  String get statsBooksReadTitle => 'BOOKS READ';
 
   @override
-  String get statsBooksReadSub => '';
+  String get statsBooksReadSub => 'reads finished';
 
   @override
-  String get statsOptBooksReadTitle => '';
+  String get statsOptBooksReadTitle => 'Books read';
 
   @override
-  String get statsOptBooksReadSub => '';
+  String get statsOptBooksReadSub => 'Reads finished in a period';
 
   @override
-  String get statsHeatmapScale => '';
+  String get statsHeatmapScale => 'Intensity threshold';
 
   @override
-  String get statsHeatmapScalePages => '';
+  String get statsHeatmapScalePages => 'Pages per day for full colour';
 
   @override
-  String get statsHeatmapScaleListening => '';
+  String get statsHeatmapScaleListening => 'Listening per day for full colour';
 
   @override
-  String get statsHeatmapScaleAutoHint => '';
+  String get statsHeatmapScaleAutoHint => 'Automatic';
 
   @override
-  String get statsHeatmapScaleHelp => '';
+  String get statsHeatmapScaleHelp =>
+      'Empty: the busiest day sets the maximum. The scale is logarithmic, so ordinary days stay visible even after an exceptional one.';
+
+  @override
+  String get settingsLanguageChinese => '简体中文';
 }

@@ -2304,4 +2304,7 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Leer: Der aktivste Tag bestimmt das Maximum. Die Skala ist logarithmisch, sodass normale Tage auch neben einem außergewöhnlichen sichtbar bleiben.';
+
+  @override
+  String get settingsLanguageChinese => 'Vereinfachtes Chinesisch';
 }

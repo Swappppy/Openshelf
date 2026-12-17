@@ -90,6 +90,10 @@ class AppearanceSection extends ConsumerWidget {
                       value: 'ru',
                       child: Text(context.l10n.settingsLanguageRussian),
                     ),
+                    DropdownMenuItem(
+                      value: 'zh',
+                      child: Text(context.l10n.settingsLanguageChinese),
+                    ),
                   ],
                   onChanged: (code) {
                     if (code == null) {

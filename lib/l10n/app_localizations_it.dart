@@ -2293,4 +2293,7 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Vuoto: il giorno più attivo fissa il massimo. La scala è logaritmica, quindi i giorni normali restano visibili anche dopo uno eccezionale.';
+
+  @override
+  String get settingsLanguageChinese => 'Cinese semplificato';
 }

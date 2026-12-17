@@ -2299,4 +2299,7 @@ class AppLocalizationsCa extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Buit: el dia més actiu marca el màxim. L\'escala és logarítmica, de manera que els dies normals continuen veient-se encara que n\'hi hagi un d\'excepcional.';
+
+  @override
+  String get settingsLanguageChinese => 'Xinès simplificat';
 }

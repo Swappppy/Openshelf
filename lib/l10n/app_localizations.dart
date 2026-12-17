@@ -4214,6 +4214,12 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Vacío: el día más activo marca el máximo. La escala es logarítmica, así que los días normales siguen viéndose aunque haya uno excepcional.'**
   String get statsHeatmapScaleHelp;
+
+  /// No description provided for @settingsLanguageChinese.
+  ///
+  /// In es, this message translates to:
+  /// **'Chino simplificado'**
+  String get settingsLanguageChinese;
 }
 
 class _AppLocalizationsDelegate

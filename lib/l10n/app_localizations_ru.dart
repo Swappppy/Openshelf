@@ -2295,4 +2295,7 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get statsHeatmapScaleHelp =>
       'Пусто: максимум задаёт самый активный день. Шкала логарифмическая, поэтому обычные дни остаются заметными даже после исключительного.';
+
+  @override
+  String get settingsLanguageChinese => 'Упрощённый китайский';
 }
