@@ -2284,4 +2284,307 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get settingsLanguageChinese => 'Simplified Chinese';
+
+  @override
+  String get onboardingSkip => 'Skip';
+
+  @override
+  String get onboardingWelcomeBody =>
+      'Everything stays on your device, with no accounts or ads. In a few steps you can bring your library in and set the app up your way.';
+
+  @override
+  String get onboardingLibraryTitle => 'Bring your library';
+
+  @override
+  String get onboardingLibraryText =>
+      'Import from another app or restore an Openshelf backup. You can also start with an empty library.';
+
+  @override
+  String get onboardingLibraryEmpty =>
+      'Your library is empty. You can add books later by scanning or searching.';
+
+  @override
+  String onboardingLibraryCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Your library has $count books',
+      one: 'Your library has 1 book',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get onboardingSourcesTitle => 'Where books come from';
+
+  @override
+  String get onboardingSourcesText =>
+      'When you scan or search for a book, Openshelf looks it up in these open sources. You can turn them on or off and reorder them in Settings.';
+
+  @override
+  String get onboardingSourceOpenLibrary =>
+      'Internet Archive\'s open catalogue. The main source, with nothing to set up.';
+
+  @override
+  String get onboardingSourceGoogleBooks =>
+      'Widens coverage. Works best with your own free key, which is optional.';
+
+  @override
+  String get onboardingSourceInventaire =>
+      'A free, collaborative database built on Wikidata.';
+
+  @override
+  String get onboardingAppearanceTitle => 'Language and theme';
+
+  @override
+  String get onboardingAppearanceText =>
+      'Choose how the app looks. You can change it at any time.';
+
+  @override
+  String get onboardingDoneTitle => 'All set';
+
+  @override
+  String get onboardingDoneText =>
+      'You can change all of this at any time in Settings.';
+
+  @override
+  String get onboardingTipsSwitch => 'Show tips while using the app';
+
+  @override
+  String get onboardingTipsSwitchSub =>
+      'Short hints the first time you open each screen.';
+
+  @override
+  String get tipLibraryAddTitle => 'Add books';
+
+  @override
+  String get tipLibraryAddText =>
+      'Scan a barcode, search by title or ISBN, or go through your search history.';
+
+  @override
+  String get tipLibrarySearchTitle => 'Search';
+
+  @override
+  String get tipLibrarySearchText =>
+      'Type to find books by title, author or ISBN. At the top you pick the mode: basic, advanced or boolean.';
+
+  @override
+  String get tipLibrarySelectTitle => 'Select several books';
+
+  @override
+  String get tipLibrarySelectText =>
+      'Long-press a book to select several and duplicate, delete or edit them at once.';
+
+  @override
+  String get tipDetailProgressTitle => 'Log your progress';
+
+  @override
+  String get tipDetailProgressText =>
+      'Tap here to record how far you\'ve read or listened. Every step goes into your history and stats.';
+
+  @override
+  String get tipDetailSectionsTitle => 'Sections and markers';
+
+  @override
+  String get tipDetailSectionsText =>
+      'Here you see the progress of each section and the book\'s markers. Tap a section to continue reading in it.';
+
+  @override
+  String get tipDetailRereadsTitle => 'Rereads and history';
+
+  @override
+  String get tipDetailRereadsText =>
+      'In Details you can start a reread, of the whole book or just some sections, and see your reading and ownership history.';
+
+  @override
+  String get tipFormMediaTitle => 'Format and medium';
+
+  @override
+  String get tipFormMediaText =>
+      'Say whether the book is for reading, listening or both. The physical format is chosen just below.';
+
+  @override
+  String get tipFormPaginationTitle => 'Advanced pagination';
+
+  @override
+  String get tipFormPaginationText =>
+      'Split the book into sections with their own numbering (Roman, Arabic) and add markers to track progress part by part.';
+
+  @override
+  String get tipFormImprintsTitle => 'Imprints and collections';
+
+  @override
+  String get tipFormImprintsText =>
+      'In Details you set the book\'s imprint, collections and categories.';
+
+  @override
+  String get tipShelvesSmartTitle => 'Smart shelves';
+
+  @override
+  String get tipShelvesSmartText =>
+      'Create shelves from filters: they update themselves when you add books that match.';
+
+  @override
+  String get tipShelvesCategoriesTitle =>
+      'Categories, imprints and collections';
+
+  @override
+  String get tipShelvesCategoriesText =>
+      'From here you manage your categories, the imprints you curate and your collections.';
+
+  @override
+  String get tipStatsAddTitle => 'Add widgets';
+
+  @override
+  String get tipStatsAddText =>
+      'Choose which stats to see: pages, streaks, goals, the activity heatmap and more.';
+
+  @override
+  String get tipStatsArrangeTitle => 'Arrange';
+
+  @override
+  String get tipStatsArrangeText =>
+      'Tap here to move, resize or remove widgets. Tap again when you\'re done.';
+
+  @override
+  String get tipStatsConfigureTitle => 'Adjust each widget';
+
+  @override
+  String get tipStatsConfigureText =>
+      'Some widgets have a ⋮ menu to choose their period, what they measure or their threshold. Tap a goal to edit it.';
+
+  @override
+  String get tipNext => 'Next';
+
+  @override
+  String get tipDone => 'Got it';
+
+  @override
+  String get tipSkipAll => 'Skip tips';
+
+  @override
+  String get settingsShowTipsAgain => 'Show tips again';
+
+  @override
+  String get settingsShowTipsAgainSub => 'Show each screen\'s tips again';
+
+  @override
+  String get settingsTipsReset =>
+      'Tips will show again when you open each screen';
+
+  @override
+  String get tipLibrarySortTitle => 'Sort';
+
+  @override
+  String get tipLibrarySortText =>
+      'Choose how the library is sorted. Drag the criteria to set their priority and switch the direction of each one.';
+
+  @override
+  String get tipLibrarySettingsTitle => 'View settings';
+
+  @override
+  String get tipLibrarySettingsText =>
+      'This is where you decide what each book shows in the library. Let\'s take a look.';
+
+  @override
+  String get tipDisplayFieldsTitle => 'Book fields';
+
+  @override
+  String get tipDisplayFieldsText =>
+      'Turn on the details you want to see for each book and drag them by the handle to change their order.';
+
+  @override
+  String get tipDisplayAppSettingsTitle => 'App settings';
+
+  @override
+  String get tipDisplayAppSettingsText =>
+      'This button leads to all the settings: appearance, search, storage, imports and backups.';
+
+  @override
+  String get tipLibrarySearchAdvancedTitle => 'Advanced search';
+
+  @override
+  String get tipLibrarySearchAdvancedText =>
+      'Search specific fields (title, author, publisher, ISBN, language, notes or reading dates) and filter in its tabs by status, format and medium, imprint, category or collection.';
+
+  @override
+  String get tipLibrarySearchBooleanTitle => 'Boolean search';
+
+  @override
+  String get tipLibrarySearchBooleanText =>
+      'Chain conditions on any field and choose how they combine, for what filters can\'t reach. A filtered search can be saved as a shelf.';
+
+  @override
+  String get whatsNewTitle => 'What\'s new';
+
+  @override
+  String whatsNewVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String get whatsNewFullNotes =>
+      'The full notes for each version are on Openshelf\'s releases page on GitHub.';
+
+  @override
+  String get whatsNewShowTips => 'Show tips around the app';
+
+  @override
+  String get whatsNewClose => 'Close';
+
+  @override
+  String get whatsNew16AudioTitle => 'Audiobooks and mixed mode';
+
+  @override
+  String get whatsNew16AudioText =>
+      'Track books in print, in audio or both. Mixed progress combines pages and time, with a segment for each medium.';
+
+  @override
+  String get whatsNew16ListeningTitle => 'Listening stats';
+
+  @override
+  String get whatsNew16ListeningText =>
+      'Time listened, an activity heatmap and listening goals alongside your reading ones.';
+
+  @override
+  String get whatsNew16RereadsTitle => 'Rereads by section';
+
+  @override
+  String get whatsNew16RereadsText =>
+      'Rereads work by section too, and the history shows pages read and time listened separately.';
+
+  @override
+  String get whatsNew16FiltersTitle => 'Filter by medium';
+
+  @override
+  String get whatsNew16FiltersText =>
+      'Advanced search and smart shelves can filter by print, audio or mixed.';
+
+  @override
+  String get whatsNew16CropTitle => '2:3 crop';
+
+  @override
+  String get whatsNew16CropText =>
+      'A new 2:3 portrait preset when cropping covers.';
+
+  @override
+  String get whatsNew17TipsTitle => 'Tips around the app';
+
+  @override
+  String get whatsNew17TipsText =>
+      'Each screen can explain its controls the first time you open it. Turn them on below or in Settings.';
+
+  @override
+  String get whatsNew17StatsTitle => 'Stats by period';
+
+  @override
+  String get whatsNew17StatsText =>
+      'The pages and average pages widgets choose their period, there\'s a new books read widget, and the activity heatmap has an adjustable threshold.';
+
+  @override
+  String get whatsNew17ChineseTitle => 'Simplified Chinese';
+
+  @override
+  String get whatsNew17ChineseText =>
+      'Openshelf is now available in Simplified Chinese, and anything not yet translated in any language shows in English.';
 }

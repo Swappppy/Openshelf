@@ -8,21 +8,31 @@ import '../../../widgets/app_color_picker.dart';
 import '../../../widgets/bookshelf_icon.dart';
 import '../widgets/section_header.dart';
 import '../widgets/icon_apply_button.dart';
+import '../../../widgets/appearance_selectors.dart';
+import '../../../controllers/tips_controller.dart';
 
 class AppearanceSection extends ConsumerWidget {
   const AppearanceSection({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final localeCode = ref.watch(appSettingsProvider.select((s) => s.locale?.toString()));
-    final themeMode = ref.watch(appSettingsProvider.select((s) => s.themeMode));
     final seedColor = ref.watch(appSettingsProvider.select((s) => s.seedColor));
-    final dynamicIconEnabled = ref.watch(appSettingsProvider.select((s) => s.dynamicIconEnabled));
-    final activeIconName = ref.watch(appSettingsProvider.select((s) => s.activeIconName));
-    final gridColumns = ref.watch(appSettingsProvider.select((s) => s.libraryGridColumns));
-    final autoNoCover = ref.watch(appSettingsProvider.select((s) => s.autoNoCoverShelf));
-    final compressImages = ref.watch(appSettingsProvider.select((s) => s.compressImages));
-    
+    final dynamicIconEnabled = ref.watch(
+      appSettingsProvider.select((s) => s.dynamicIconEnabled),
+    );
+    final activeIconName = ref.watch(
+      appSettingsProvider.select((s) => s.activeIconName),
+    );
+    final gridColumns = ref.watch(
+      appSettingsProvider.select((s) => s.libraryGridColumns),
+    );
+    final autoNoCover = ref.watch(
+      appSettingsProvider.select((s) => s.autoNoCoverShelf),
+    );
+    final compressImages = ref.watch(
+      appSettingsProvider.select((s) => s.compressImages),
+    );
+
     final controller = ref.read(appSettingsProvider.notifier);
     final colorScheme = Theme.of(context).colorScheme;
 
@@ -40,70 +50,12 @@ class AppearanceSection extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(context.l10n.settingsLanguage,
-                    style: Theme.of(context).textTheme.titleSmall),
-                const SizedBox(height: 12),
-                DropdownButtonFormField<String>(
-                  initialValue: localeCode,
-                  decoration: const InputDecoration(
-                    border: OutlineInputBorder(),
-                    isDense: true,
-                  ),
-                  items: [
-                    DropdownMenuItem(
-                      value: null,
-                      child: Text(context.l10n.settingsLanguageSystem),
-                    ),
-                    DropdownMenuItem(
-                      value: 'es',
-                      child: Text(context.l10n.settingsLanguageSpanish),
-                    ),
-                    DropdownMenuItem(
-                      value: 'en',
-                      child: Text(context.l10n.settingsLanguageEnglish),
-                    ),
-                    DropdownMenuItem(
-                      value: 'de',
-                      child: Text(context.l10n.settingsLanguageGerman),
-                    ),
-                    DropdownMenuItem(
-                      value: 'fr',
-                      child: Text(context.l10n.settingsLanguageFrench),
-                    ),
-                    DropdownMenuItem(
-                      value: 'it',
-                      child: Text(context.l10n.settingsLanguageItalian),
-                    ),
-                    DropdownMenuItem(
-                      value: 'ca',
-                      child: Text(context.l10n.settingsLanguageCatalan),
-                    ),
-                    DropdownMenuItem(
-                      value: 'pt',
-                      child: Text(context.l10n.settingsLanguagePortuguese),
-                    ),
-                    DropdownMenuItem(
-                      value: 'pt_BR',
-                      child: Text(context.l10n.settingsLanguagePortugueseBR),
-                    ),
-                    DropdownMenuItem(
-                      value: 'ru',
-                      child: Text(context.l10n.settingsLanguageRussian),
-                    ),
-                    DropdownMenuItem(
-                      value: 'zh',
-                      child: Text(context.l10n.settingsLanguageChinese),
-                    ),
-                  ],
-                  onChanged: (code) {
-                    if (code == null) {
-                      controller.setLocale(null);
-                    } else {
-                      final parts = code.split('_');
-                      controller.setLocale(parts.length > 1 ? Locale(parts[0], parts[1]) : Locale(parts[0]));
-                    }
-                  },
+                Text(
+                  context.l10n.settingsLanguage,
+                  style: Theme.of(context).textTheme.titleSmall,
                 ),
+                const SizedBox(height: 12),
+                const LanguageDropdown(),
               ],
             ),
           ),
@@ -118,34 +70,32 @@ class AppearanceSection extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(context.l10n.settingsThemeMode,
-                    style: Theme.of(context).textTheme.titleSmall),
-                const SizedBox(height: 12),
-                SegmentedButton<ThemeMode>(
-                  showSelectedIcon: false,
-                  segments: [
-                    ButtonSegment(
-                      value: ThemeMode.light,
-                      icon: const Icon(Icons.light_mode_outlined),
-                      label: Text(context.l10n.settingsThemeLight),
-                    ),
-                    ButtonSegment(
-                      value: ThemeMode.system,
-                      icon: const Icon(Icons.brightness_auto_outlined),
-                      label: Text(context.l10n.settingsThemeSystem),
-                    ),
-                    ButtonSegment(
-                      value: ThemeMode.dark,
-                      icon: const Icon(Icons.dark_mode_outlined),
-                      label: Text(context.l10n.settingsThemeDark),
-                    ),
-                  ],
-                  selected: {themeMode},
-                  onSelectionChanged: (s) =>
-                      controller.setThemeMode(s.first),
+                Text(
+                  context.l10n.settingsThemeMode,
+                  style: Theme.of(context).textTheme.titleSmall,
                 ),
+                const SizedBox(height: 12),
+                const ThemeModeSelector(),
               ],
             ),
+          ),
+        ),
+        const SizedBox(height: 12),
+
+        // Contextual tips (onboarding tour)
+        Card(
+          margin: EdgeInsets.zero,
+          child: ListTile(
+            leading: const Icon(Icons.lightbulb_outline),
+            title: Text(context.l10n.settingsShowTipsAgain),
+            subtitle: Text(context.l10n.settingsShowTipsAgainSub),
+            onTap: () async {
+              await ref.read(tipsControllerProvider.notifier).resetAll();
+              if (!context.mounted) return;
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(content: Text(context.l10n.settingsTipsReset)),
+              );
+            },
           ),
         ),
         const SizedBox(height: 12),
@@ -164,14 +114,15 @@ class AppearanceSection extends ConsumerWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(context.l10n.settingsAccentColor,
-                              style: Theme.of(context).textTheme.titleSmall),
+                          Text(
+                            context.l10n.settingsAccentColor,
+                            style: Theme.of(context).textTheme.titleSmall,
+                          ),
                           const SizedBox(height: 4),
                           Text(
                             context.l10n.settingsAccentColorHint,
-                            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                              color: colorScheme.outline,
-                            ),
+                            style: Theme.of(context).textTheme.bodySmall
+                                ?.copyWith(color: colorScheme.outline),
                           ),
                         ],
                       ),
@@ -193,7 +144,9 @@ class AppearanceSection extends ConsumerWidget {
                   IconApplyButton(
                     currentColor: seedColor,
                     activeIconName: activeIconName,
-                    onApply: () => ref.read(appIconProvider.notifier).updateIcon(seedColor),
+                    onApply: () => ref
+                        .read(appIconProvider.notifier)
+                        .updateIcon(seedColor),
                   ),
                 ],
                 const Divider(height: 32),
@@ -219,14 +172,16 @@ class AppearanceSection extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(context.l10n.settingsLibraryColumns,
-                    style: Theme.of(context).textTheme.titleSmall),
+                Text(
+                  context.l10n.settingsLibraryColumns,
+                  style: Theme.of(context).textTheme.titleSmall,
+                ),
                 const SizedBox(height: 4),
                 Text(
                   context.l10n.settingsLibraryColumnsSub,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: colorScheme.outline,
-                  ),
+                  style: Theme.of(
+                    context,
+                  ).textTheme.bodySmall?.copyWith(color: colorScheme.outline),
                 ),
                 const SizedBox(height: 16),
                 Row(
@@ -239,7 +194,8 @@ class AppearanceSection extends ConsumerWidget {
                         max: 3,
                         divisions: 2,
                         label: gridColumns.toString(),
-                        onChanged: (val) => controller.setLibraryGridColumns(val.toInt()),
+                        onChanged: (val) =>
+                            controller.setLibraryGridColumns(val.toInt()),
                       ),
                     ),
                     Text(
@@ -254,7 +210,10 @@ class AppearanceSection extends ConsumerWidget {
                 const Divider(height: 32),
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
-                  secondary: const Icon(Icons.no_photography_outlined, size: 20),
+                  secondary: const Icon(
+                    Icons.no_photography_outlined,
+                    size: 20,
+                  ),
                   title: Text(context.l10n.settingsAutoNoCoverTitle),
                   subtitle: Text(context.l10n.settingsAutoNoCoverSub),
                   value: autoNoCover,
@@ -264,7 +223,10 @@ class AppearanceSection extends ConsumerWidget {
                 ),
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
-                  secondary: const Icon(Icons.photo_size_select_small, size: 20),
+                  secondary: const Icon(
+                    Icons.photo_size_select_small,
+                    size: 20,
+                  ),
                   title: Text(context.l10n.settingsCompressImagesTitle),
                   subtitle: Text(context.l10n.settingsCompressImagesSub),
                   value: compressImages,
@@ -280,7 +242,11 @@ class AppearanceSection extends ConsumerWidget {
                     final count = await UiTweaksController.optimizeImages(ref);
                     if (context.mounted) {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text(context.l10n.settingsBatchCompressSuccess(count))),
+                        SnackBar(
+                          content: Text(
+                            context.l10n.settingsBatchCompressSuccess(count),
+                          ),
+                        ),
                       );
                     }
                   },

@@ -19,6 +19,9 @@ import '../../widgets/library_app_bar.dart';
 import '../../controllers/search_filters_controller.dart';
 import '../../controllers/shelf_creation_buffer_controller.dart';
 import '../../widgets/shelves_settings_menu.dart';
+import '../../widgets/tips/tip_tour.dart';
+import '../../models/tips.dart';
+import '../../controllers/library_navigation_controller.dart';
 
 enum _ShelvesTab { shelves, categories, imprints, collections }
 
@@ -33,6 +36,9 @@ class ShelvesScreen extends ConsumerStatefulWidget {
 class _ShelvesScreenState extends ConsumerState<ShelvesScreen> {
   late _ShelvesTab _activeTab;
   late final ScrollController _scrollController;
+  final _createKey = GlobalKey();
+  final _emptyCreateKey = GlobalKey();
+  final _sectionsKey = GlobalKey();
 
   @override
   void initState() {
@@ -236,7 +242,16 @@ class _ShelvesScreenState extends ConsumerState<ShelvesScreen> {
         break;
     }
 
-    return Scaffold(
+    return TipTourHost(
+      screen: TipScreen.shelves,
+      // On the shelves section, so the add button really creates a shelf.
+      active: ref.watch(libraryNavigationProvider) == 1 && _activeTab == _ShelvesTab.shelves,
+      // No shelves yet: the tip points at the empty state's own button.
+      targets: {
+        TipId.shelvesSmart: isEmpty ? _emptyCreateKey : _createKey,
+        TipId.shelvesCategories: _sectionsKey,
+      },
+      child: Scaffold(
       appBar: AppBar(
         title: Text(
           context.l10n.shelvesTitle,
@@ -260,6 +275,7 @@ class _ShelvesScreenState extends ConsumerState<ShelvesScreen> {
       body: Column(
         children: [
           ScrollableSelectionBar<_ShelvesTab>(
+            key: _sectionsKey,
             items: orderedTabs.map((tab) => SelectionItem(
               value: tab, 
               label: sectionLabels[tab] ?? '', 
@@ -276,13 +292,18 @@ class _ShelvesScreenState extends ConsumerState<ShelvesScreen> {
             child: _TabContent(
               activeTab: _activeTab,
               scrollController: _scrollController,
+              emptyActionKey: _emptyCreateKey,
             ),
           ),
         ],
       ),
-      floatingActionButton: isEmpty ? null : AddEntityFab(
-        visible: isFabVisible,
-        onPressed: _activeTab == _ShelvesTab.shelves ? _showCreateShelfDialog : _showAddEntityDialog,
+      floatingActionButton: isEmpty ? null : KeyedSubtree(
+        key: _createKey,
+        child: AddEntityFab(
+          visible: isFabVisible,
+          onPressed: _activeTab == _ShelvesTab.shelves ? _showCreateShelfDialog : _showAddEntityDialog,
+        ),
+      ),
       ),
     );
   }
@@ -291,16 +312,18 @@ class _ShelvesScreenState extends ConsumerState<ShelvesScreen> {
 class _TabContent extends StatelessWidget {
   final _ShelvesTab activeTab;
   final ScrollController scrollController;
-  
+  final Key? emptyActionKey;
+
   const _TabContent({
     required this.activeTab,
     required this.scrollController,
+    this.emptyActionKey,
   });
 
   @override
   Widget build(BuildContext context) {
     switch (activeTab) {
-      case _ShelvesTab.shelves: return ShelvesSection(scrollController: scrollController);
+      case _ShelvesTab.shelves: return ShelvesSection(scrollController: scrollController, emptyActionKey: emptyActionKey);
       case _ShelvesTab.categories: return CategoriesCloud(scrollController: scrollController);
       case _ShelvesTab.imprints: return ImprintsList(scrollController: scrollController);
       case _ShelvesTab.collections: return CollectionsList(scrollController: scrollController);

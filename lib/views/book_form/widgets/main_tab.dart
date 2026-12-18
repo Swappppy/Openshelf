@@ -50,8 +50,15 @@ class MainTab extends ConsumerWidget {
   final PaginationConfig? audioPaginationConfig;
   final ValueChanged<PaginationConfig> onAudioPaginationChanged;
 
+  /// Mark the media selector and the advanced pagination button for the
+  /// form tour.
+  final Key? mediaKey;
+  final Key? paginationKey;
+
   const MainTab({
     super.key,
+    this.mediaKey,
+    this.paginationKey,
     required this.titleCtrl,
     required this.subtitleCtrl,
     required this.authorCtrl,
@@ -232,6 +239,7 @@ class MainTab extends ConsumerWidget {
             children: [
               SectionHeader(label: context.l10n.fieldReadingProgress),
               TextButton.icon(
+                key: paginationKey,
                 onPressed: () {
                   final total = int.tryParse(totalPagesCtrl.text) ?? 0;
                   if (total <= 0) return;
@@ -288,6 +296,7 @@ class MainTab extends ConsumerWidget {
               // the page ones, edited with the page pagination).
               if (!_isMixed)
                 TextButton.icon(
+                  key: paginationKey,
                   onPressed: () {
                     final duration = parseDuration(durationCtrl.text) ?? 0;
                     if (duration <= 0) return;
@@ -345,7 +354,7 @@ class MainTab extends ConsumerWidget {
         // --- Format Section ---
         SectionHeader(label: context.l10n.sectionFormat),
         const SizedBox(height: 12),
-        MediaTypeSelector(selected: mediaType, onChanged: onMediaTypeChanged),
+        MediaTypeSelector(key: mediaKey, selected: mediaType, onChanged: onMediaTypeChanged),
         const SizedBox(height: 12),
         if (_showPages) FormatSelector(selected: format, onChanged: onFormatChanged),
         if (_showAudio) ...[

@@ -47,6 +47,16 @@ class _SearchPanelState extends ConsumerState<SearchPanel> with SingleTickerProv
   }
 
   @override
+  void didUpdateWidget(SearchPanel old) {
+    super.didUpdateWidget(old);
+    // The mode changed from outside (the search tips walk through them):
+    // show it open, as a tap on its button would.
+    if (old.filters.mode != widget.filters.mode && !_isExpanded) {
+      _isExpanded = true;
+    }
+  }
+
+  @override
   void dispose() {
     _queryCtrl.dispose();
     _subtitleCtrl.dispose();

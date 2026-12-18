@@ -24,6 +24,9 @@ import 'widgets/daily_reading_tile.dart';
 import 'widgets/listening_tile.dart';
 import 'widgets/heatmap_tile.dart';
 import 'widgets/books_read_tile.dart';
+import '../../widgets/tips/tip_tour.dart';
+import '../../models/tips.dart';
+import '../../controllers/library_navigation_controller.dart';
 
 class StatsView extends ConsumerStatefulWidget {
   const StatsView({super.key});
@@ -36,6 +39,10 @@ class _StatsViewState extends ConsumerState<StatsView> {
   bool _isEditing = false;
   List<StatWidgetConfig> _localConfigs = [];
   bool _initialized = false;
+  final _addKey = GlobalKey();
+  final _emptyAddKey = GlobalKey();
+  final _editKey = GlobalKey();
+  final _firstTileKey = GlobalKey();
 
   @override
   void initState() {
@@ -77,7 +84,20 @@ class _StatsViewState extends ConsumerState<StatsView> {
     final isFabVisible = ref.watch(fabVisibilityProvider);
     final theme = Theme.of(context);
 
-    return Scaffold(
+    // The empty state has its own add button: no floating one then.
+    final isEmpty = !_isEditing && (widgetsAsync.value?.isEmpty ?? false);
+
+    return TipTourHost(
+      screen: TipScreen.stats,
+      active: ref.watch(libraryNavigationProvider) == 2 && !_isEditing && widgetsAsync.hasValue,
+      targets: isEmpty
+          ? {TipId.statsAdd: _emptyAddKey}
+          : {
+              TipId.statsAdd: _addKey,
+              TipId.statsArrange: _editKey,
+              TipId.statsConfigure: _firstTileKey,
+            },
+      child: Scaffold(
       appBar: AppBar(
         title: Text(
           context.l10n.navStats,
@@ -90,6 +110,7 @@ class _StatsViewState extends ConsumerState<StatsView> {
         scrolledUnderElevation: 0,
         actions: [
           IconButton(
+            key: _editKey,
             icon: Icon(_isEditing ? Icons.check : Icons.edit_outlined),
             onPressed: () {
               HapticFeedback.selectionClick();
@@ -111,11 +132,15 @@ class _StatsViewState extends ConsumerState<StatsView> {
           return _buildGrid();
         },
       ),
-      floatingActionButton: _isEditing
+      floatingActionButton: _isEditing || isEmpty
           ? null
-          : AddEntityFab(
-        onPressed: _showAddWidgetSheet,
-        visible: isFabVisible,
+          : KeyedSubtree(
+              key: _addKey,
+              child: AddEntityFab(
+                onPressed: _showAddWidgetSheet,
+                visible: isFabVisible,
+              ),
+            ),
       ),
     );
   }
@@ -127,10 +152,12 @@ class _StatsViewState extends ConsumerState<StatsView> {
       subtitle: context.l10n.statsEmptySubtitle,
       actionLabel: context.l10n.statsAddFirstWidget,
       onActionPressed: _showAddWidgetSheet,
+      actionKey: _emptyAddKey,
     );
   }
 
   Widget _buildGrid() {
+    final firstId = _localConfigs.firstOrNull?.id;
     final gridItems = _localConfigs.map((c) {
       final size = StatWidgetSize.values
           .firstWhereOrNull((e) => e.name == c.size) ??
@@ -149,11 +176,15 @@ class _StatsViewState extends ConsumerState<StatsView> {
         crossSpan: cross,
         mainSpan: main,
         draggable: _isEditing,
-        child: _StatTile(
-          config: c,
-          isEditing: _isEditing,
-          onRemove: () => _handleRemove(c.id),
-          onResize: (newSize) => _handleResize(c, newSize),
+        child: KeyedSubtree(
+          // The first widget stands for all of them in the stats tour.
+          key: c.id == firstId ? _firstTileKey : null,
+          child: _StatTile(
+            config: c,
+            isEditing: _isEditing,
+            onRemove: () => _handleRemove(c.id),
+            onResize: (newSize) => _handleResize(c, newSize),
+          ),
         ),
       );
     }).toList();

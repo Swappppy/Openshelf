@@ -15,6 +15,9 @@ class OsEmptyState extends StatefulWidget {
   final VoidCallback? onActionPressed;
   final Color? accentColor;
 
+  /// Marks the action button (e.g. for a contextual tip pointing at it).
+  final Key? actionKey;
+
   const OsEmptyState({
     super.key,
     this.iconWidget,
@@ -25,6 +28,7 @@ class OsEmptyState extends StatefulWidget {
     this.actionIcon,
     this.onActionPressed,
     this.accentColor,
+    this.actionKey,
   });
 
   @override
@@ -167,6 +171,7 @@ class _OsEmptyStateState extends State<OsEmptyState> with SingleTickerProviderSt
                           if (widget.actionLabel != null && widget.onActionPressed != null) ...[
                             const SizedBox(height: 40),
                             FilledButton(
+                              key: widget.actionKey,
                               onPressed: () {
                                 HapticFeedback.lightImpact();
                                 widget.onActionPressed!();

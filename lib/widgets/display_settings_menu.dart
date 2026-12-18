@@ -5,9 +5,16 @@ import '../controllers/display_preferences_controller.dart';
 import '../models/display_preferences.dart';
 import '../l10n/l10n_extension.dart';
 import '../views/settings/settings_view.dart';
+import '../models/tips.dart';
+import 'tips/tip_tour.dart';
 
 class DisplaySettingsMenu extends ConsumerWidget {
   const DisplaySettingsMenu({super.key});
+
+  // One sheet at a time, so static keys are safe; they mark its controls
+  // for the tips it shows the first time it opens.
+  static final _fieldsKey = GlobalKey();
+  static final _appSettingsKey = GlobalKey();
 
   static void show(BuildContext context) {
     showModalBottomSheet(
@@ -51,7 +58,10 @@ class DisplaySettingsMenu extends ConsumerWidget {
       'spacer': p.showSpacer,
     };
 
-    return Padding(
+    return TipTourHost(
+      screen: TipScreen.displaySettings,
+      targets: {TipId.displayFields: _fieldsKey, TipId.displayAppSettings: _appSettingsKey},
+      child: Padding(
       padding: EdgeInsets.fromLTRB(
         16, 16, 16,
         MediaQuery.of(context).padding.bottom + 16,
@@ -82,6 +92,7 @@ class DisplaySettingsMenu extends ConsumerWidget {
                 ),
               ),
               IconButton(
+                key: _appSettingsKey,
                 icon: const Icon(Icons.settings_outlined, size: 18),
                 onPressed: () {
                   Navigator.pop(context);
@@ -105,6 +116,7 @@ class DisplaySettingsMenu extends ConsumerWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   ReorderableListView(
+                    key: _fieldsKey,
                     buildDefaultDragHandles: false,
                     onReorderStart: (index) => HapticFeedback.mediumImpact(),
                     onReorderItem: (oldIndex, newIndex) {
@@ -148,6 +160,7 @@ class DisplaySettingsMenu extends ConsumerWidget {
             ),
           ),
         ],
+      ),
       ),
     );
   }

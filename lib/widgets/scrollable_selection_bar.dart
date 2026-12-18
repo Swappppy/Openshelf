@@ -22,12 +22,16 @@ class ScrollableSelectionBar<T> extends StatelessWidget {
   final ValueChanged<T> onSelected;
   final VoidCallback? onSortTap;
 
+  /// Marks the sort button (e.g. for a contextual tip pointing at it).
+  final Key? sortKey;
+
   const ScrollableSelectionBar({
     super.key,
     required this.items,
     required this.selectedValue,
     required this.onSelected,
     this.onSortTap,
+    this.sortKey,
   });
 
   @override
@@ -38,6 +42,7 @@ class ScrollableSelectionBar<T> extends StatelessWidget {
       children: [
         if (onSortTap != null) ...[
           GestureDetector(
+            key: sortKey,
             onTap: onSortTap,
             behavior: HitTestBehavior.opaque,
             child: Container(

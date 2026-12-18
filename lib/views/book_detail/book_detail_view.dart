@@ -3,6 +3,8 @@ import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../widgets/tips/tip_tour.dart';
+import '../../models/tips.dart';
 import 'package:intl/intl.dart';
 import '../../services/database.dart';
 import '../../controllers/database_provider.dart';
@@ -66,6 +68,9 @@ class _BookDetailScaffold extends ConsumerStatefulWidget {
 class _BookDetailScaffoldState extends ConsumerState<_BookDetailScaffold>
     with SingleTickerProviderStateMixin {
   late final TabController _tabController;
+  final _progressKey = GlobalKey();
+  final _sectionsKey = GlobalKey();
+  final _detailsTabKey = GlobalKey();
 
   @override
   void initState() {
@@ -575,7 +580,16 @@ class _BookDetailScaffoldState extends ConsumerState<_BookDetailScaffold>
   Widget build(BuildContext context) {
     final book = widget.book;
 
-    return Scaffold(
+    return TipTourHost(
+      screen: TipScreen.bookDetail,
+      // On the main tab: the tips point at its progress and sections.
+      active: _tabController.index == 0,
+      targets: {
+        TipId.detailProgress: _progressKey,
+        TipId.detailSections: _sectionsKey,
+        TipId.detailRereads: _detailsTabKey,
+      },
+      child: Scaffold(
       appBar: AppBar(
         title: const Text(''),
         scrolledUnderElevation: 0,
@@ -620,7 +634,7 @@ class _BookDetailScaffoldState extends ConsumerState<_BookDetailScaffold>
             dividerColor: Colors.transparent,
             tabs: [
               Tab(icon: const Icon(Icons.menu_book_outlined), text: context.l10n.tabMain),
-              Tab(icon: const Icon(Icons.label_outline), text: context.l10n.tabDetails),
+              Tab(key: _detailsTabKey, icon: const Icon(Icons.label_outline), text: context.l10n.tabDetails),
             ],
           ),
           Expanded(
@@ -628,6 +642,8 @@ class _BookDetailScaffoldState extends ConsumerState<_BookDetailScaffold>
               controller: _tabController,
               children: [
                 MainTab(
+                  progressKey: _progressKey,
+                  sectionsKey: _sectionsKey,
                   book: book,
                   onTapPages: () => switch (widget.book.mediaType) {
                     MediaType.audio => _showAudioPicker(context),
@@ -650,6 +666,7 @@ class _BookDetailScaffoldState extends ConsumerState<_BookDetailScaffold>
             ),
           ),
         ],
+      ),
       ),
     );
   }

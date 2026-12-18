@@ -2298,4 +2298,310 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get settingsLanguageChinese => 'Упрощённый китайский';
+
+  @override
+  String get onboardingSkip => 'Пропустить';
+
+  @override
+  String get onboardingWelcomeBody =>
+      'Всё хранится на вашем устройстве, без аккаунтов и рекламы. За несколько шагов вы можете перенести свою библиотеку и настроить приложение под себя.';
+
+  @override
+  String get onboardingLibraryTitle => 'Перенесите свою библиотеку';
+
+  @override
+  String get onboardingLibraryText =>
+      'Импортируйте из другого приложения или восстановите резервную копию Openshelf. Можно начать и с пустой библиотеки.';
+
+  @override
+  String get onboardingLibraryEmpty =>
+      'Ваша библиотека пуста. Книги можно добавить позже — сканированием или поиском.';
+
+  @override
+  String onboardingLibraryCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'В вашей библиотеке $count книги',
+      many: 'В вашей библиотеке $count книг',
+      few: 'В вашей библиотеке $count книги',
+      one: 'В вашей библиотеке $count книга',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get onboardingSourcesTitle => 'Откуда берутся данные о книгах';
+
+  @override
+  String get onboardingSourcesText =>
+      'Когда вы сканируете или ищете книгу, Openshelf обращается к этим открытым источникам. Их можно включать, отключать и упорядочивать в настройках.';
+
+  @override
+  String get onboardingSourceOpenLibrary =>
+      'Открытый каталог Internet Archive. Основной источник, настройка не нужна.';
+
+  @override
+  String get onboardingSourceGoogleBooks =>
+      'Расширяет охват. Лучше всего работает с вашим собственным бесплатным ключом, который необязателен.';
+
+  @override
+  String get onboardingSourceInventaire =>
+      'Свободная совместная база данных на основе Wikidata.';
+
+  @override
+  String get onboardingAppearanceTitle => 'Язык и тема';
+
+  @override
+  String get onboardingAppearanceText =>
+      'Выберите, как будет выглядеть приложение. Это можно изменить в любой момент.';
+
+  @override
+  String get onboardingDoneTitle => 'Всё готово';
+
+  @override
+  String get onboardingDoneText =>
+      'Всё это можно изменить в любой момент в настройках.';
+
+  @override
+  String get onboardingTipsSwitch => 'Показывать подсказки';
+
+  @override
+  String get onboardingTipsSwitchSub =>
+      'Короткие подсказки при первом открытии каждого экрана.';
+
+  @override
+  String get tipLibraryAddTitle => 'Добавление книг';
+
+  @override
+  String get tipLibraryAddText =>
+      'Отсканируйте штрихкод, найдите книгу по названию или ISBN или просмотрите историю поиска.';
+
+  @override
+  String get tipLibrarySearchTitle => 'Поиск';
+
+  @override
+  String get tipLibrarySearchText =>
+      'Вводите текст, чтобы найти книги по названию, автору или ISBN. Вверху выбирается режим: простой, расширенный или логический.';
+
+  @override
+  String get tipLibrarySelectTitle => 'Выбор нескольких книг';
+
+  @override
+  String get tipLibrarySelectText =>
+      'Нажмите и удерживайте книгу, чтобы выбрать несколько и дублировать, удалить или изменить их сразу.';
+
+  @override
+  String get tipDetailProgressTitle => 'Отметка прогресса';
+
+  @override
+  String get tipDetailProgressText =>
+      'Нажмите здесь, чтобы отметить, докуда вы прочитали или прослушали. Каждый шаг попадает в историю и статистику.';
+
+  @override
+  String get tipDetailSectionsTitle => 'Разделы и закладки';
+
+  @override
+  String get tipDetailSectionsText =>
+      'Здесь виден прогресс по каждому разделу и закладки книги. Нажмите на раздел, чтобы продолжить чтение с него.';
+
+  @override
+  String get tipDetailRereadsTitle => 'Перечитывание и история';
+
+  @override
+  String get tipDetailRereadsText =>
+      'На вкладке «Информация» можно начать перечитывание — всей книги или отдельных разделов — и посмотреть историю чтения и владения.';
+
+  @override
+  String get tipFormMediaTitle => 'Формат и носитель';
+
+  @override
+  String get tipFormMediaText =>
+      'Укажите, читаете вы книгу, слушаете или и то и другое. Физический формат выбирается чуть ниже.';
+
+  @override
+  String get tipFormPaginationTitle => 'Расширенная пагинация';
+
+  @override
+  String get tipFormPaginationText =>
+      'Разделите книгу на разделы со своей нумерацией (римской, арабской) и добавьте закладки, чтобы отслеживать прогресс по частям.';
+
+  @override
+  String get tipFormImprintsTitle => 'Издательские марки и коллекции';
+
+  @override
+  String get tipFormImprintsText =>
+      'На вкладке «Информация» указываются издательская марка, коллекции и категории книги.';
+
+  @override
+  String get tipShelvesSmartTitle => 'Умные полки';
+
+  @override
+  String get tipShelvesSmartText =>
+      'Создавайте полки по фильтрам: они обновляются сами, когда вы добавляете подходящие книги.';
+
+  @override
+  String get tipShelvesCategoriesTitle =>
+      'Категории, издательские марки и коллекции';
+
+  @override
+  String get tipShelvesCategoriesText =>
+      'Здесь вы управляете категориями, отобранными вами издательскими марками и коллекциями.';
+
+  @override
+  String get tipStatsAddTitle => 'Добавление виджетов';
+
+  @override
+  String get tipStatsAddText =>
+      'Выберите, какую статистику видеть: страницы, серии, цели, карту активности и многое другое.';
+
+  @override
+  String get tipStatsArrangeTitle => 'Упорядочивание';
+
+  @override
+  String get tipStatsArrangeText =>
+      'Нажмите здесь, чтобы перемещать, менять размер или удалять виджеты. Нажмите ещё раз, когда закончите.';
+
+  @override
+  String get tipStatsConfigureTitle => 'Настройка виджетов';
+
+  @override
+  String get tipStatsConfigureText =>
+      'У некоторых виджетов есть меню ⋮ для выбора периода, показателя или порога. Цели редактируются нажатием.';
+
+  @override
+  String get tipNext => 'Далее';
+
+  @override
+  String get tipDone => 'Понятно';
+
+  @override
+  String get tipSkipAll => 'Пропустить подсказки';
+
+  @override
+  String get settingsShowTipsAgain => 'Показать подсказки снова';
+
+  @override
+  String get settingsShowTipsAgainSub =>
+      'Снова показывать подсказки на каждом экране';
+
+  @override
+  String get settingsTipsReset =>
+      'Подсказки снова появятся при открытии экранов';
+
+  @override
+  String get tipLibrarySortTitle => 'Сортировка';
+
+  @override
+  String get tipLibrarySortText =>
+      'Выберите порядок сортировки библиотеки. Перетаскивайте критерии, чтобы задать их приоритет, и меняйте направление каждого.';
+
+  @override
+  String get tipLibrarySettingsTitle => 'Настройки вида';
+
+  @override
+  String get tipLibrarySettingsText =>
+      'Здесь вы решаете, что показывает каждая книга в библиотеке. Давайте посмотрим.';
+
+  @override
+  String get tipDisplayFieldsTitle => 'Поля книг';
+
+  @override
+  String get tipDisplayFieldsText =>
+      'Включите сведения, которые хотите видеть у каждой книги, и перетаскивайте их за маркер, чтобы изменить порядок.';
+
+  @override
+  String get tipDisplayAppSettingsTitle => 'Настройки приложения';
+
+  @override
+  String get tipDisplayAppSettingsText =>
+      'Эта кнопка ведёт ко всем настройкам: оформлению, поиску, хранилищу, импорту и резервным копиям.';
+
+  @override
+  String get tipLibrarySearchAdvancedTitle => 'Расширенный поиск';
+
+  @override
+  String get tipLibrarySearchAdvancedText =>
+      'Ищите по отдельным полям (название, автор, издательство, ISBN, язык, заметки или даты чтения) и фильтруйте на вкладках по статусу, формату и носителю, издательской марке, категории или коллекции.';
+
+  @override
+  String get tipLibrarySearchBooleanTitle => 'Логический поиск';
+
+  @override
+  String get tipLibrarySearchBooleanText =>
+      'Составляйте цепочки условий по любым полям и выбирайте, как они сочетаются, — для того, что не охватывают фильтры. Поиск с фильтрами можно сохранить как полку.';
+
+  @override
+  String get whatsNewTitle => 'Что нового';
+
+  @override
+  String whatsNewVersion(String version) {
+    return 'Версия $version';
+  }
+
+  @override
+  String get whatsNewFullNotes =>
+      'Полные заметки к каждой версии — на странице релизов Openshelf на GitHub.';
+
+  @override
+  String get whatsNewShowTips => 'Показать подсказки в приложении';
+
+  @override
+  String get whatsNewClose => 'Закрыть';
+
+  @override
+  String get whatsNew16AudioTitle => 'Аудиокниги и смешанный режим';
+
+  @override
+  String get whatsNew16AudioText =>
+      'Отмечайте книги в печатном виде, в аудио или в обоих форматах. Смешанный прогресс объединяет страницы и время, с отдельным сегментом для каждого носителя.';
+
+  @override
+  String get whatsNew16ListeningTitle => 'Статистика прослушивания';
+
+  @override
+  String get whatsNew16ListeningText =>
+      'Время прослушивания, карта активности и цели по прослушиванию рядом с целями по чтению.';
+
+  @override
+  String get whatsNew16RereadsTitle => 'Перечитывание по разделам';
+
+  @override
+  String get whatsNew16RereadsText =>
+      'Перечитывание теперь работает и по разделам, а история показывает прочитанные страницы и время прослушивания отдельно.';
+
+  @override
+  String get whatsNew16FiltersTitle => 'Фильтр по носителю';
+
+  @override
+  String get whatsNew16FiltersText =>
+      'Расширенный поиск и умные полки фильтруют по печатным, аудио или смешанным книгам.';
+
+  @override
+  String get whatsNew16CropTitle => 'Обрезка 2:3';
+
+  @override
+  String get whatsNew16CropText =>
+      'Новая вертикальная пропорция 2:3 при обрезке обложек.';
+
+  @override
+  String get whatsNew17TipsTitle => 'Подсказки в приложении';
+
+  @override
+  String get whatsNew17TipsText =>
+      'Каждый экран может объяснить свои элементы управления при первом открытии. Включите их ниже или в настройках.';
+
+  @override
+  String get whatsNew17StatsTitle => 'Статистика по периодам';
+
+  @override
+  String get whatsNew17StatsText =>
+      'Виджеты страниц и среднего числа страниц выбирают свой период, появился новый виджет прочитанных книг, а у карты активности настраиваемый порог.';
+
+  @override
+  String get whatsNew17ChineseTitle => 'Упрощённый китайский';
+
+  @override
+  String get whatsNew17ChineseText =>
+      'Openshelf теперь доступен на упрощённом китайском, а всё, что ещё не переведено на какой-либо язык, отображается на английском.';
 }

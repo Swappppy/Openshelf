@@ -10,11 +10,17 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:openshelf/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:drift/drift.dart' hide isNull, isNotNull;
+import 'package:openshelf/controllers/tips_controller.dart';
+import 'package:openshelf/utils/app_version.dart';
 
 void main() {
   testWidgets('Simplified LibraryView smoke test', (WidgetTester tester) async {
     final db = AppDatabase(NativeDatabase.memory());
-    SharedPreferences.setMockInitialValues({});
+    // No "What's new" sheet or tips over the screen under test.
+    SharedPreferences.setMockInitialValues({
+      TipsController.keyLastSeenVersion: kAppVersion,
+      TipsController.keyEnabled: false,
+    });
     final prefs = await SharedPreferences.getInstance();
 
     await tester.pumpWidget(
@@ -47,7 +53,11 @@ void main() {
 
   testWidgets('LibraryView displays books from database', (WidgetTester tester) async {
     final db = AppDatabase(NativeDatabase.memory());
-    SharedPreferences.setMockInitialValues({});
+    // No "What's new" sheet or tips over the screen under test.
+    SharedPreferences.setMockInitialValues({
+      TipsController.keyLastSeenVersion: kAppVersion,
+      TipsController.keyEnabled: false,
+    });
     final prefs = await SharedPreferences.getInstance();
 
     // Insert a book
@@ -86,7 +96,11 @@ void main() {
 
   testWidgets('LibraryView search panel toggle', (WidgetTester tester) async {
     final db = AppDatabase(NativeDatabase.memory());
-    SharedPreferences.setMockInitialValues({});
+    // No "What's new" sheet or tips over the screen under test.
+    SharedPreferences.setMockInitialValues({
+      TipsController.keyLastSeenVersion: kAppVersion,
+      TipsController.keyEnabled: false,
+    });
     final prefs = await SharedPreferences.getInstance();
 
     await tester.pumpWidget(

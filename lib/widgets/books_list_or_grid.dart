@@ -24,6 +24,9 @@ class BooksListOrGrid extends ConsumerWidget {
   final String? emptyMessage;
   final String? emptySubtitle;
   final VoidCallback? onAddPressed;
+
+  /// Marks the empty state's add button (library tour).
+  final Key? emptyActionKey;
   final void Function(Book)? onLongPress;
 
   const BooksListOrGrid({
@@ -35,6 +38,7 @@ class BooksListOrGrid extends ConsumerWidget {
     this.emptyMessage,
     this.emptySubtitle,
     this.onAddPressed,
+    this.emptyActionKey,
     this.onLongPress,
   });
 
@@ -159,6 +163,7 @@ class BooksListOrGrid extends ConsumerWidget {
         actionLabel: context.l10n.libraryAddFirstBook,
         onActionPressed: onAddPressed,
         accentColor: colorScheme.primary,
+        actionKey: emptyActionKey,
       );
     }
 

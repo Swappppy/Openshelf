@@ -28,12 +28,18 @@ class MainTab extends StatelessWidget {
   final VoidCallback? onTapAudio;
   final Function(int) onTapSection;
 
+  /// Mark the progress block and the sections tile for the book tour.
+  final Key? progressKey;
+  final Key? sectionsKey;
+
   const MainTab({
     super.key,
     required this.book,
     required this.onTapPages,
     this.onTapAudio,
     required this.onTapSection,
+    this.progressKey,
+    this.sectionsKey,
   });
 
   void _showFullDescription(BuildContext context, String description) {
@@ -163,6 +169,7 @@ class MainTab extends StatelessWidget {
 
         // Progress Section - Tap to edit
         GestureDetector(
+          key: progressKey,
           onTap: onTapPages,
           behavior: HitTestBehavior.opaque,
           child: Column(
@@ -236,6 +243,7 @@ class MainTab extends StatelessWidget {
                       if (hasStructure && duration > 0) ...[
                         const SizedBox(height: 16),
                         _MarkersAndSegmentsTile(
+                          key: sectionsKey,
                           book: book,
                           history: history,
                           onTapSection: (_) => onTapPages(),
@@ -351,6 +359,7 @@ class MainTab extends StatelessWidget {
                                 book.paginationConfig!.segments.length > 1)) ...[
                           const SizedBox(height: 16),
                           _MarkersAndSegmentsTile(
+                            key: sectionsKey,
                             book: book,
                             history: history,
                             onTapSection: onTapSection,
@@ -424,6 +433,7 @@ class _MarkersAndSegmentsTile extends StatefulWidget {
   final PaginationConfig? audioConfig;
 
   const _MarkersAndSegmentsTile({
+    super.key,
     required this.book,
     required this.history,
     required this.onTapSection,

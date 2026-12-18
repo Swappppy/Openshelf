@@ -4220,6 +4220,510 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Chino simplificado'**
   String get settingsLanguageChinese;
+
+  /// No description provided for @onboardingSkip.
+  ///
+  /// In es, this message translates to:
+  /// **'Saltar'**
+  String get onboardingSkip;
+
+  /// No description provided for @onboardingWelcomeBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Todo se guarda en tu dispositivo, sin cuentas ni anuncios. En unos pasos puedes traer tu biblioteca y dejar la app a tu gusto.'**
+  String get onboardingWelcomeBody;
+
+  /// No description provided for @onboardingLibraryTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Trae tu biblioteca'**
+  String get onboardingLibraryTitle;
+
+  /// No description provided for @onboardingLibraryText.
+  ///
+  /// In es, this message translates to:
+  /// **'Importa desde otra app o restaura una copia de Openshelf. También puedes empezar con la biblioteca vacía.'**
+  String get onboardingLibraryText;
+
+  /// No description provided for @onboardingLibraryEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu biblioteca está vacía. Puedes añadir libros más tarde escaneando o buscando.'**
+  String get onboardingLibraryEmpty;
+
+  /// No description provided for @onboardingLibraryCount.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{Tu biblioteca tiene 1 libro} other{Tu biblioteca tiene {count} libros}}'**
+  String onboardingLibraryCount(int count);
+
+  /// No description provided for @onboardingSourcesTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Dónde busca los libros'**
+  String get onboardingSourcesTitle;
+
+  /// No description provided for @onboardingSourcesText.
+  ///
+  /// In es, this message translates to:
+  /// **'Al escanear o buscar un libro, Openshelf consulta estas fuentes abiertas. Puedes activarlas, desactivarlas y ordenarlas en Ajustes.'**
+  String get onboardingSourcesText;
+
+  /// No description provided for @onboardingSourceOpenLibrary.
+  ///
+  /// In es, this message translates to:
+  /// **'Catálogo abierto de Internet Archive. Es la fuente principal y no necesita configuración.'**
+  String get onboardingSourceOpenLibrary;
+
+  /// No description provided for @onboardingSourceGoogleBooks.
+  ///
+  /// In es, this message translates to:
+  /// **'Amplía la cobertura. Funciona mejor con tu propia clave gratuita, que es opcional.'**
+  String get onboardingSourceGoogleBooks;
+
+  /// No description provided for @onboardingSourceInventaire.
+  ///
+  /// In es, this message translates to:
+  /// **'Base de datos libre y colaborativa, basada en Wikidata.'**
+  String get onboardingSourceInventaire;
+
+  /// No description provided for @onboardingAppearanceTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Idioma y tema'**
+  String get onboardingAppearanceTitle;
+
+  /// No description provided for @onboardingAppearanceText.
+  ///
+  /// In es, this message translates to:
+  /// **'Elige cómo quieres ver la app. Puedes cambiarlo cuando quieras.'**
+  String get onboardingAppearanceText;
+
+  /// No description provided for @onboardingDoneTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Todo listo'**
+  String get onboardingDoneTitle;
+
+  /// No description provided for @onboardingDoneText.
+  ///
+  /// In es, this message translates to:
+  /// **'Puedes cambiar todo esto cuando quieras en Ajustes.'**
+  String get onboardingDoneText;
+
+  /// No description provided for @onboardingTipsSwitch.
+  ///
+  /// In es, this message translates to:
+  /// **'Mostrar consejos al usar la app'**
+  String get onboardingTipsSwitch;
+
+  /// No description provided for @onboardingTipsSwitchSub.
+  ///
+  /// In es, this message translates to:
+  /// **'Breves avisos la primera vez que abras cada pantalla.'**
+  String get onboardingTipsSwitchSub;
+
+  /// No description provided for @tipLibraryAddTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir libros'**
+  String get tipLibraryAddTitle;
+
+  /// No description provided for @tipLibraryAddText.
+  ///
+  /// In es, this message translates to:
+  /// **'Escanea un código de barras, busca por título o ISBN, o repasa tu historial de búsquedas.'**
+  String get tipLibraryAddText;
+
+  /// No description provided for @tipLibrarySearchTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Búsqueda'**
+  String get tipLibrarySearchTitle;
+
+  /// No description provided for @tipLibrarySearchText.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe para encontrar libros por título, autor o ISBN. Arriba eliges el modo: básica, avanzada o booleana.'**
+  String get tipLibrarySearchText;
+
+  /// No description provided for @tipLibrarySelectTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Selección múltiple'**
+  String get tipLibrarySelectTitle;
+
+  /// No description provided for @tipLibrarySelectText.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantén pulsado un libro para seleccionar varios y duplicarlos, borrarlos o editarlos a la vez.'**
+  String get tipLibrarySelectText;
+
+  /// No description provided for @tipDetailProgressTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Registrar el progreso'**
+  String get tipDetailProgressTitle;
+
+  /// No description provided for @tipDetailProgressText.
+  ///
+  /// In es, this message translates to:
+  /// **'Toca aquí para anotar hasta dónde has leído o escuchado. Cada avance queda en el historial y en las estadísticas.'**
+  String get tipDetailProgressText;
+
+  /// No description provided for @tipDetailSectionsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Secciones y marcadores'**
+  String get tipDetailSectionsTitle;
+
+  /// No description provided for @tipDetailSectionsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Aquí ves el progreso de cada sección y los marcadores del libro. Toca una sección para seguir leyendo en ella.'**
+  String get tipDetailSectionsText;
+
+  /// No description provided for @tipDetailRereadsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Relecturas e historial'**
+  String get tipDetailRereadsTitle;
+
+  /// No description provided for @tipDetailRereadsText.
+  ///
+  /// In es, this message translates to:
+  /// **'En Detalles puedes empezar una relectura, completa o solo de algunas secciones, y consultar el historial de lecturas y de propiedad.'**
+  String get tipDetailRereadsText;
+
+  /// No description provided for @tipFormMediaTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Formato y medio'**
+  String get tipFormMediaTitle;
+
+  /// No description provided for @tipFormMediaText.
+  ///
+  /// In es, this message translates to:
+  /// **'Indica si el libro es para leer, escuchar o ambas cosas. El formato físico se elige justo debajo.'**
+  String get tipFormMediaText;
+
+  /// No description provided for @tipFormPaginationTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Paginación avanzada'**
+  String get tipFormPaginationTitle;
+
+  /// No description provided for @tipFormPaginationText.
+  ///
+  /// In es, this message translates to:
+  /// **'Divide el libro en secciones con su propia numeración (romanos, arábigos) y añade marcadores para seguir el progreso por partes.'**
+  String get tipFormPaginationText;
+
+  /// No description provided for @tipFormImprintsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sellos y colecciones'**
+  String get tipFormImprintsTitle;
+
+  /// No description provided for @tipFormImprintsText.
+  ///
+  /// In es, this message translates to:
+  /// **'En Detalles asignas el sello editorial, las colecciones y las categorías del libro.'**
+  String get tipFormImprintsText;
+
+  /// No description provided for @tipShelvesSmartTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Estanterías inteligentes'**
+  String get tipShelvesSmartTitle;
+
+  /// No description provided for @tipShelvesSmartText.
+  ///
+  /// In es, this message translates to:
+  /// **'Crea estanterías a partir de filtros: se actualizan solas cuando añades libros que encajan.'**
+  String get tipShelvesSmartText;
+
+  /// No description provided for @tipShelvesCategoriesTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Categorías, sellos y colecciones'**
+  String get tipShelvesCategoriesTitle;
+
+  /// No description provided for @tipShelvesCategoriesText.
+  ///
+  /// In es, this message translates to:
+  /// **'Desde aquí gestionas tus categorías, los sellos editoriales que curas y tus colecciones.'**
+  String get tipShelvesCategoriesText;
+
+  /// No description provided for @tipStatsAddTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir widgets'**
+  String get tipStatsAddTitle;
+
+  /// No description provided for @tipStatsAddText.
+  ///
+  /// In es, this message translates to:
+  /// **'Elige qué estadísticas ver: páginas, rachas, metas, mapa de actividad y más.'**
+  String get tipStatsAddText;
+
+  /// No description provided for @tipStatsArrangeTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Organizar'**
+  String get tipStatsArrangeTitle;
+
+  /// No description provided for @tipStatsArrangeText.
+  ///
+  /// In es, this message translates to:
+  /// **'Toca aquí para mover, redimensionar o quitar widgets. Vuelve a tocar para terminar.'**
+  String get tipStatsArrangeText;
+
+  /// No description provided for @tipStatsConfigureTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Ajustar cada widget'**
+  String get tipStatsConfigureTitle;
+
+  /// No description provided for @tipStatsConfigureText.
+  ///
+  /// In es, this message translates to:
+  /// **'Algunos widgets tienen un menú ⋮ para elegir el periodo, lo que miden o su umbral. Las metas se editan tocándolas.'**
+  String get tipStatsConfigureText;
+
+  /// No description provided for @tipNext.
+  ///
+  /// In es, this message translates to:
+  /// **'Siguiente'**
+  String get tipNext;
+
+  /// No description provided for @tipDone.
+  ///
+  /// In es, this message translates to:
+  /// **'Entendido'**
+  String get tipDone;
+
+  /// No description provided for @tipSkipAll.
+  ///
+  /// In es, this message translates to:
+  /// **'Omitir consejos'**
+  String get tipSkipAll;
+
+  /// No description provided for @settingsShowTipsAgain.
+  ///
+  /// In es, this message translates to:
+  /// **'Mostrar consejos de nuevo'**
+  String get settingsShowTipsAgain;
+
+  /// No description provided for @settingsShowTipsAgainSub.
+  ///
+  /// In es, this message translates to:
+  /// **'Vuelve a mostrar los avisos de cada pantalla'**
+  String get settingsShowTipsAgainSub;
+
+  /// No description provided for @settingsTipsReset.
+  ///
+  /// In es, this message translates to:
+  /// **'Los consejos volverán a aparecer al abrir cada pantalla'**
+  String get settingsTipsReset;
+
+  /// No description provided for @tipLibrarySortTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Ordenar'**
+  String get tipLibrarySortTitle;
+
+  /// No description provided for @tipLibrarySortText.
+  ///
+  /// In es, this message translates to:
+  /// **'Elige cómo se ordena la biblioteca. Arrastra los criterios para fijar su prioridad y cambia el sentido de cada uno.'**
+  String get tipLibrarySortText;
+
+  /// No description provided for @tipLibrarySettingsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Ajustes de vista'**
+  String get tipLibrarySettingsTitle;
+
+  /// No description provided for @tipLibrarySettingsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Aquí decides qué muestra cada libro en la biblioteca. Vamos a verlo.'**
+  String get tipLibrarySettingsText;
+
+  /// No description provided for @tipDisplayFieldsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Campos de cada libro'**
+  String get tipDisplayFieldsTitle;
+
+  /// No description provided for @tipDisplayFieldsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Activa los datos que quieres ver en cada libro y arrástralos por el asa para cambiar su orden.'**
+  String get tipDisplayFieldsText;
+
+  /// No description provided for @tipDisplayAppSettingsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Ajustes de la app'**
+  String get tipDisplayAppSettingsTitle;
+
+  /// No description provided for @tipDisplayAppSettingsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Este botón lleva a todos los ajustes: apariencia, búsqueda, almacenamiento, importación y copias de seguridad.'**
+  String get tipDisplayAppSettingsText;
+
+  /// No description provided for @tipLibrarySearchAdvancedTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Búsqueda avanzada'**
+  String get tipLibrarySearchAdvancedTitle;
+
+  /// No description provided for @tipLibrarySearchAdvancedText.
+  ///
+  /// In es, this message translates to:
+  /// **'Busca por campos concretos (título, autor, editorial, ISBN, idioma, notas o fechas de lectura) y filtra en sus pestañas por estado, formato y medio, sello, categoría o colección.'**
+  String get tipLibrarySearchAdvancedText;
+
+  /// No description provided for @tipLibrarySearchBooleanTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Búsqueda booleana'**
+  String get tipLibrarySearchBooleanTitle;
+
+  /// No description provided for @tipLibrarySearchBooleanText.
+  ///
+  /// In es, this message translates to:
+  /// **'Encadena condiciones sobre cualquier campo y elige cómo se combinan, para lo que los filtros no alcanzan. Una búsqueda con filtros se puede guardar como estantería.'**
+  String get tipLibrarySearchBooleanText;
+
+  /// No description provided for @whatsNewTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Novedades'**
+  String get whatsNewTitle;
+
+  /// No description provided for @whatsNewVersion.
+  ///
+  /// In es, this message translates to:
+  /// **'Versión {version}'**
+  String whatsNewVersion(String version);
+
+  /// No description provided for @whatsNewFullNotes.
+  ///
+  /// In es, this message translates to:
+  /// **'Las notas completas de cada versión están en la página de releases de Openshelf en GitHub.'**
+  String get whatsNewFullNotes;
+
+  /// No description provided for @whatsNewShowTips.
+  ///
+  /// In es, this message translates to:
+  /// **'Ver consejos por la app'**
+  String get whatsNewShowTips;
+
+  /// No description provided for @whatsNewClose.
+  ///
+  /// In es, this message translates to:
+  /// **'Cerrar'**
+  String get whatsNewClose;
+
+  /// No description provided for @whatsNew16AudioTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Audiolibros y modo mixto'**
+  String get whatsNew16AudioTitle;
+
+  /// No description provided for @whatsNew16AudioText.
+  ///
+  /// In es, this message translates to:
+  /// **'Registra libros en papel, en audio o en ambos. El progreso mixto combina páginas y tiempo, con un segmento para cada medio.'**
+  String get whatsNew16AudioText;
+
+  /// No description provided for @whatsNew16ListeningTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Estadísticas de escucha'**
+  String get whatsNew16ListeningTitle;
+
+  /// No description provided for @whatsNew16ListeningText.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo escuchado, un mapa de actividad y objetivos de escucha junto a los de lectura.'**
+  String get whatsNew16ListeningText;
+
+  /// No description provided for @whatsNew16RereadsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Relecturas por secciones'**
+  String get whatsNew16RereadsTitle;
+
+  /// No description provided for @whatsNew16RereadsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Las relecturas funcionan también por secciones, y el historial separa las páginas leídas del tiempo escuchado.'**
+  String get whatsNew16RereadsText;
+
+  /// No description provided for @whatsNew16FiltersTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Filtrar por medio'**
+  String get whatsNew16FiltersTitle;
+
+  /// No description provided for @whatsNew16FiltersText.
+  ///
+  /// In es, this message translates to:
+  /// **'La búsqueda avanzada y las estanterías inteligentes filtran por papel, audio o mixto.'**
+  String get whatsNew16FiltersText;
+
+  /// No description provided for @whatsNew16CropTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Recorte 2:3'**
+  String get whatsNew16CropTitle;
+
+  /// No description provided for @whatsNew16CropText.
+  ///
+  /// In es, this message translates to:
+  /// **'Nuevo formato vertical 2:3 al recortar portadas.'**
+  String get whatsNew16CropText;
+
+  /// No description provided for @whatsNew17TipsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Consejos por la app'**
+  String get whatsNew17TipsTitle;
+
+  /// No description provided for @whatsNew17TipsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada pantalla puede explicar sus controles la primera vez que la abres. Actívalos aquí abajo o desde Ajustes.'**
+  String get whatsNew17TipsText;
+
+  /// No description provided for @whatsNew17StatsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Estadísticas por periodo'**
+  String get whatsNew17StatsTitle;
+
+  /// No description provided for @whatsNew17StatsText.
+  ///
+  /// In es, this message translates to:
+  /// **'Los widgets de páginas y de media de páginas eligen su periodo, hay un nuevo widget de libros leídos y el mapa de actividad tiene un umbral configurable.'**
+  String get whatsNew17StatsText;
+
+  /// No description provided for @whatsNew17ChineseTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Chino simplificado'**
+  String get whatsNew17ChineseTitle;
+
+  /// No description provided for @whatsNew17ChineseText.
+  ///
+  /// In es, this message translates to:
+  /// **'Openshelf ya está en chino simplificado, y lo que falte por traducir en cualquier idioma aparece en inglés.'**
+  String get whatsNew17ChineseText;
 }
 
 class _AppLocalizationsDelegate

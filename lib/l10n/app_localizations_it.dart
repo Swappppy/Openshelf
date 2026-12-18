@@ -2296,4 +2296,307 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get settingsLanguageChinese => 'Cinese semplificato';
+
+  @override
+  String get onboardingSkip => 'Salta';
+
+  @override
+  String get onboardingWelcomeBody =>
+      'Tutto resta sul tuo dispositivo, senza account né pubblicità. In pochi passi puoi portare qui la tua biblioteca e configurare l\'app a tuo piacimento.';
+
+  @override
+  String get onboardingLibraryTitle => 'Porta la tua biblioteca';
+
+  @override
+  String get onboardingLibraryText =>
+      'Importa da un\'altra app o ripristina un backup di Openshelf. Puoi anche iniziare con la biblioteca vuota.';
+
+  @override
+  String get onboardingLibraryEmpty =>
+      'La tua biblioteca è vuota. Potrai aggiungere libri più tardi scansionando o cercando.';
+
+  @override
+  String onboardingLibraryCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'La tua biblioteca contiene $count libri',
+      one: 'La tua biblioteca contiene 1 libro',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get onboardingSourcesTitle => 'Da dove arrivano i libri';
+
+  @override
+  String get onboardingSourcesText =>
+      'Quando scansioni o cerchi un libro, Openshelf consulta queste fonti aperte. Puoi attivarle, disattivarle e riordinarle nelle Impostazioni.';
+
+  @override
+  String get onboardingSourceOpenLibrary =>
+      'Il catalogo aperto di Internet Archive. È la fonte principale e non richiede configurazione.';
+
+  @override
+  String get onboardingSourceGoogleBooks =>
+      'Amplia la copertura. Funziona meglio con una tua chiave gratuita, che è facoltativa.';
+
+  @override
+  String get onboardingSourceInventaire =>
+      'Database libero e collaborativo, basato su Wikidata.';
+
+  @override
+  String get onboardingAppearanceTitle => 'Lingua e tema';
+
+  @override
+  String get onboardingAppearanceText =>
+      'Scegli come vuoi vedere l\'app. Puoi cambiarlo quando vuoi.';
+
+  @override
+  String get onboardingDoneTitle => 'Tutto pronto';
+
+  @override
+  String get onboardingDoneText =>
+      'Puoi cambiare tutto questo quando vuoi nelle Impostazioni.';
+
+  @override
+  String get onboardingTipsSwitch => 'Mostra suggerimenti durante l\'uso';
+
+  @override
+  String get onboardingTipsSwitchSub =>
+      'Brevi indicazioni la prima volta che apri ogni schermata.';
+
+  @override
+  String get tipLibraryAddTitle => 'Aggiungi libri';
+
+  @override
+  String get tipLibraryAddText =>
+      'Scansiona un codice a barre, cerca per titolo o ISBN, oppure rivedi la cronologia delle ricerche.';
+
+  @override
+  String get tipLibrarySearchTitle => 'Ricerca';
+
+  @override
+  String get tipLibrarySearchText =>
+      'Scrivi per trovare libri per titolo, autore o ISBN. In alto scegli la modalità: base, avanzata o booleana.';
+
+  @override
+  String get tipLibrarySelectTitle => 'Selezione multipla';
+
+  @override
+  String get tipLibrarySelectText =>
+      'Tieni premuto un libro per selezionarne diversi e duplicarli, eliminarli o modificarli insieme.';
+
+  @override
+  String get tipDetailProgressTitle => 'Registra i progressi';
+
+  @override
+  String get tipDetailProgressText =>
+      'Tocca qui per annotare fin dove hai letto o ascoltato. Ogni avanzamento finisce nella cronologia e nelle statistiche.';
+
+  @override
+  String get tipDetailSectionsTitle => 'Sezioni e segnalibri';
+
+  @override
+  String get tipDetailSectionsText =>
+      'Qui vedi i progressi di ogni sezione e i segnalibri del libro. Tocca una sezione per continuare a leggerla.';
+
+  @override
+  String get tipDetailRereadsTitle => 'Riletture e cronologia';
+
+  @override
+  String get tipDetailRereadsText =>
+      'In Dettagli puoi iniziare una rilettura, completa o solo di alcune sezioni, e consultare la cronologia di lettura e di possesso.';
+
+  @override
+  String get tipFormMediaTitle => 'Formato e supporto';
+
+  @override
+  String get tipFormMediaText =>
+      'Indica se il libro è da leggere, da ascoltare o entrambe le cose. Il formato fisico si sceglie subito sotto.';
+
+  @override
+  String get tipFormPaginationTitle => 'Paginazione avanzata';
+
+  @override
+  String get tipFormPaginationText =>
+      'Dividi il libro in sezioni con numerazione propria (romana, araba) e aggiungi segnalibri per seguire i progressi parte per parte.';
+
+  @override
+  String get tipFormImprintsTitle => 'Marchi e collezioni';
+
+  @override
+  String get tipFormImprintsText =>
+      'In Dettagli assegni il marchio editoriale, le collezioni e le categorie del libro.';
+
+  @override
+  String get tipShelvesSmartTitle => 'Scaffali intelligenti';
+
+  @override
+  String get tipShelvesSmartText =>
+      'Crea scaffali a partire da filtri: si aggiornano da soli quando aggiungi libri che corrispondono.';
+
+  @override
+  String get tipShelvesCategoriesTitle => 'Categorie, marchi e collezioni';
+
+  @override
+  String get tipShelvesCategoriesText =>
+      'Da qui gestisci le tue categorie, i marchi editoriali che curi e le tue collezioni.';
+
+  @override
+  String get tipStatsAddTitle => 'Aggiungi widget';
+
+  @override
+  String get tipStatsAddText =>
+      'Scegli quali statistiche vedere: pagine, serie, obiettivi, mappa di attività e altro.';
+
+  @override
+  String get tipStatsArrangeTitle => 'Organizza';
+
+  @override
+  String get tipStatsArrangeText =>
+      'Tocca qui per spostare, ridimensionare o rimuovere i widget. Tocca di nuovo per finire.';
+
+  @override
+  String get tipStatsConfigureTitle => 'Regola ogni widget';
+
+  @override
+  String get tipStatsConfigureText =>
+      'Alcuni widget hanno un menu ⋮ per scegliere il periodo, cosa misurano o la soglia. Gli obiettivi si modificano toccandoli.';
+
+  @override
+  String get tipNext => 'Avanti';
+
+  @override
+  String get tipDone => 'Capito';
+
+  @override
+  String get tipSkipAll => 'Salta i suggerimenti';
+
+  @override
+  String get settingsShowTipsAgain => 'Mostra di nuovo i suggerimenti';
+
+  @override
+  String get settingsShowTipsAgainSub =>
+      'Mostra di nuovo gli avvisi di ogni schermata';
+
+  @override
+  String get settingsTipsReset =>
+      'I suggerimenti riappariranno aprendo ogni schermata';
+
+  @override
+  String get tipLibrarySortTitle => 'Ordina';
+
+  @override
+  String get tipLibrarySortText =>
+      'Scegli come ordinare la biblioteca. Trascina i criteri per fissarne la priorità e cambia il verso di ciascuno.';
+
+  @override
+  String get tipLibrarySettingsTitle => 'Impostazioni di visualizzazione';
+
+  @override
+  String get tipLibrarySettingsText =>
+      'Qui decidi cosa mostra ogni libro nella biblioteca. Vediamolo.';
+
+  @override
+  String get tipDisplayFieldsTitle => 'Campi dei libri';
+
+  @override
+  String get tipDisplayFieldsText =>
+      'Attiva i dati che vuoi vedere per ogni libro e trascinali dalla maniglia per cambiarne l\'ordine.';
+
+  @override
+  String get tipDisplayAppSettingsTitle => 'Impostazioni dell\'app';
+
+  @override
+  String get tipDisplayAppSettingsText =>
+      'Questo pulsante porta a tutte le impostazioni: aspetto, ricerca, archiviazione, importazione e backup.';
+
+  @override
+  String get tipLibrarySearchAdvancedTitle => 'Ricerca avanzata';
+
+  @override
+  String get tipLibrarySearchAdvancedText =>
+      'Cerca in campi specifici (titolo, autore, editore, ISBN, lingua, note o date di lettura) e filtra nelle sue schede per stato, formato e supporto, marchio, categoria o collezione.';
+
+  @override
+  String get tipLibrarySearchBooleanTitle => 'Ricerca booleana';
+
+  @override
+  String get tipLibrarySearchBooleanText =>
+      'Concatena condizioni su qualsiasi campo e scegli come si combinano, per ciò che i filtri non coprono. Una ricerca con filtri si può salvare come scaffale.';
+
+  @override
+  String get whatsNewTitle => 'Novità';
+
+  @override
+  String whatsNewVersion(String version) {
+    return 'Versione $version';
+  }
+
+  @override
+  String get whatsNewFullNotes =>
+      'Le note complete di ogni versione sono nella pagina delle release di Openshelf su GitHub.';
+
+  @override
+  String get whatsNewShowTips => 'Mostra i consigli nell\'app';
+
+  @override
+  String get whatsNewClose => 'Chiudi';
+
+  @override
+  String get whatsNew16AudioTitle => 'Audiolibri e modalità mista';
+
+  @override
+  String get whatsNew16AudioText =>
+      'Registra libri su carta, in audio o in entrambi. Il progresso misto combina pagine e tempo, con un segmento per ogni supporto.';
+
+  @override
+  String get whatsNew16ListeningTitle => 'Statistiche di ascolto';
+
+  @override
+  String get whatsNew16ListeningText =>
+      'Tempo ascoltato, una mappa di attività e obiettivi di ascolto accanto a quelli di lettura.';
+
+  @override
+  String get whatsNew16RereadsTitle => 'Riletture per sezioni';
+
+  @override
+  String get whatsNew16RereadsText =>
+      'Le riletture funzionano anche per sezioni, e la cronologia separa le pagine lette dal tempo ascoltato.';
+
+  @override
+  String get whatsNew16FiltersTitle => 'Filtra per supporto';
+
+  @override
+  String get whatsNew16FiltersText =>
+      'La ricerca avanzata e gli scaffali intelligenti filtrano per carta, audio o misto.';
+
+  @override
+  String get whatsNew16CropTitle => 'Ritaglio 2:3';
+
+  @override
+  String get whatsNew16CropText =>
+      'Nuovo formato verticale 2:3 per ritagliare le copertine.';
+
+  @override
+  String get whatsNew17TipsTitle => 'Consigli nell\'app';
+
+  @override
+  String get whatsNew17TipsText =>
+      'Ogni schermata può spiegare i suoi comandi la prima volta che la apri. Attivali qui sotto o dalle impostazioni.';
+
+  @override
+  String get whatsNew17StatsTitle => 'Statistiche per periodo';
+
+  @override
+  String get whatsNew17StatsText =>
+      'I widget delle pagine e della media di pagine scelgono il loro periodo, c\'è un nuovo widget dei libri letti e la mappa di attività ha una soglia regolabile.';
+
+  @override
+  String get whatsNew17ChineseTitle => 'Cinese semplificato';
+
+  @override
+  String get whatsNew17ChineseText =>
+      'Openshelf è ora disponibile in cinese semplificato, e ciò che manca da tradurre in qualsiasi lingua appare in inglese.';
 }

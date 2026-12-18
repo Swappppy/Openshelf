@@ -10,10 +10,14 @@ class LibraryAppBar extends ConsumerWidget implements PreferredSizeWidget {
   final bool searchVisible;
   final VoidCallback onSearchToggle;
 
+  /// Marks the display-settings button for the library tour.
+  final Key? settingsKey;
+
   const LibraryAppBar({
     super.key,
     required this.searchVisible,
     required this.onSearchToggle,
+    this.settingsKey,
   });
 
   @override
@@ -45,9 +49,12 @@ class LibraryAppBar extends ConsumerWidget implements PreferredSizeWidget {
           isActive: false,
         ),
         const SizedBox(width: 8),
-        BoxedIconButton(
-          icon: Icons.settings_outlined,
-          onPressed: () => DisplaySettingsMenu.show(context),
+        KeyedSubtree(
+          key: settingsKey,
+          child: BoxedIconButton(
+            icon: Icons.settings_outlined,
+            onPressed: () => DisplaySettingsMenu.show(context),
+          ),
         ),
         const SizedBox(width: 16),
       ],

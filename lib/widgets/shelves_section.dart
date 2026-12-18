@@ -12,8 +12,11 @@ import 'os_empty_state.dart';
 
 class ShelvesSection extends ConsumerWidget {
   final ScrollController scrollController;
-  
-  const ShelvesSection({super.key, required this.scrollController});
+
+  /// Marks the empty state's "add first shelf" button (shelves tour).
+  final Key? emptyActionKey;
+
+  const ShelvesSection({super.key, required this.scrollController, this.emptyActionKey});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -29,6 +32,7 @@ class ShelvesSection extends ConsumerWidget {
             message: context.l10n.shelfEmpty,
             subtitle: context.l10n.shelfEmptySubtitle,
             actionLabel: context.l10n.shelvesAddFirstShelf,
+            actionKey: emptyActionKey,
             accentColor: Theme.of(context).colorScheme.primary,
             onActionPressed: () => showModalBottomSheet(
               context: context,

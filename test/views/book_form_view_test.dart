@@ -8,6 +8,7 @@ import 'package:openshelf/services/database.dart';
 import 'package:openshelf/views/book_form/book_form_view.dart';
 import 'package:openshelf/models/book_search_result.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:openshelf/controllers/tips_controller.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:openshelf/l10n/app_localizations.dart';
 
@@ -17,7 +18,8 @@ void main() {
 
   setUp(() async {
     db = AppDatabase(NativeDatabase.memory());
-    SharedPreferences.setMockInitialValues({});
+    // No contextual tour over the form: these tests drive it themselves.
+    SharedPreferences.setMockInitialValues({TipsController.keyEnabled: false});
     prefs = await SharedPreferences.getInstance();
   });
 

@@ -37,11 +37,12 @@ void main() {
     // Verify that the app builds and shows something
     expect(find.byType(OpenshelfApp), findsOneWidget);
 
-    // Close the database to clean up resources
-    await db.close();
-    
-    // Explicitly dispose the widget tree
+    // Dispose the widget tree first: the first-launch screen watches the
+    // books table, and closing the database under a live query stream hangs.
     await tester.pumpWidget(Container());
     await tester.pump(const Duration(milliseconds: 100));
+
+    // Close the database to clean up resources
+    await db.close();
   });
 }

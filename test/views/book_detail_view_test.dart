@@ -8,6 +8,9 @@ import 'package:openshelf/controllers/books_controller.dart';
 import 'package:openshelf/views/book_detail/book_detail_view.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:openshelf/l10n/app_localizations.dart';
+import 'package:openshelf/controllers/shared_prefs_provider.dart';
+import 'package:openshelf/controllers/tips_controller.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   final testBook = Book(
@@ -22,10 +25,14 @@ void main() {
 
   testWidgets('BookDetailView displays book information', (WidgetTester tester) async {
     final db = AppDatabase(NativeDatabase.memory());
+    // Tips off: no tour over the screen under test.
+    SharedPreferences.setMockInitialValues({TipsController.keyEnabled: false});
+    final prefs = await SharedPreferences.getInstance();
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
           databaseProvider.overrideWithValue(db),
+          sharedPrefsProvider.overrideWithValue(prefs),
           bookByIdProvider(1).overrideWith((ref) => Stream.value(testBook)),
         ],
         child: MaterialApp(
@@ -51,10 +58,14 @@ void main() {
 
   testWidgets('BookDetailView shows delete dialog', (WidgetTester tester) async {
     final db = AppDatabase(NativeDatabase.memory());
+    // Tips off: no tour over the screen under test.
+    SharedPreferences.setMockInitialValues({TipsController.keyEnabled: false});
+    final prefs = await SharedPreferences.getInstance();
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
           databaseProvider.overrideWithValue(db),
+          sharedPrefsProvider.overrideWithValue(prefs),
           bookByIdProvider(1).overrideWith((ref) => Stream.value(testBook)),
         ],
         child: MaterialApp(

@@ -2302,4 +2302,307 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get settingsLanguageChinese => 'Xinès simplificat';
+
+  @override
+  String get onboardingSkip => 'Omet';
+
+  @override
+  String get onboardingWelcomeBody =>
+      'Tot es desa al teu dispositiu, sense comptes ni anuncis. En uns quants passos pots portar-hi la teva biblioteca i deixar l\'app al teu gust.';
+
+  @override
+  String get onboardingLibraryTitle => 'Porta la teva biblioteca';
+
+  @override
+  String get onboardingLibraryText =>
+      'Importa des d\'una altra app o restaura una còpia d\'Openshelf. També pots començar amb la biblioteca buida.';
+
+  @override
+  String get onboardingLibraryEmpty =>
+      'La teva biblioteca és buida. Pots afegir llibres més tard escanejant o cercant.';
+
+  @override
+  String onboardingLibraryCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'La teva biblioteca té $count llibres',
+      one: 'La teva biblioteca té 1 llibre',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get onboardingSourcesTitle => 'On busca els llibres';
+
+  @override
+  String get onboardingSourcesText =>
+      'Quan escaneges o cerques un llibre, Openshelf consulta aquestes fonts obertes. Les pots activar, desactivar i ordenar a Configuració.';
+
+  @override
+  String get onboardingSourceOpenLibrary =>
+      'Catàleg obert d\'Internet Archive. És la font principal i no cal configurar-la.';
+
+  @override
+  String get onboardingSourceGoogleBooks =>
+      'Amplia la cobertura. Funciona millor amb la teva pròpia clau gratuïta, que és opcional.';
+
+  @override
+  String get onboardingSourceInventaire =>
+      'Base de dades lliure i col·laborativa, basada en Wikidata.';
+
+  @override
+  String get onboardingAppearanceTitle => 'Idioma i tema';
+
+  @override
+  String get onboardingAppearanceText =>
+      'Tria com vols veure l\'app. Ho pots canviar quan vulguis.';
+
+  @override
+  String get onboardingDoneTitle => 'Tot a punt';
+
+  @override
+  String get onboardingDoneText =>
+      'Pots canviar tot això quan vulguis a Configuració.';
+
+  @override
+  String get onboardingTipsSwitch => 'Mostra consells en fer servir l\'app';
+
+  @override
+  String get onboardingTipsSwitchSub =>
+      'Avisos breus la primera vegada que obris cada pantalla.';
+
+  @override
+  String get tipLibraryAddTitle => 'Afegeix llibres';
+
+  @override
+  String get tipLibraryAddText =>
+      'Escaneja un codi de barres, cerca per títol o ISBN, o repassa l\'historial de cerques.';
+
+  @override
+  String get tipLibrarySearchTitle => 'Cerca';
+
+  @override
+  String get tipLibrarySearchText =>
+      'Escriu per trobar llibres per títol, autor o ISBN. A dalt tries el mode: bàsica, avançada o booleana.';
+
+  @override
+  String get tipLibrarySelectTitle => 'Selecció múltiple';
+
+  @override
+  String get tipLibrarySelectText =>
+      'Mantén premut un llibre per seleccionar-ne diversos i duplicar-los, esborrar-los o editar-los alhora.';
+
+  @override
+  String get tipDetailProgressTitle => 'Registra el progrés';
+
+  @override
+  String get tipDetailProgressText =>
+      'Toca aquí per anotar fins on has llegit o escoltat. Cada avenç queda a l\'historial i a les estadístiques.';
+
+  @override
+  String get tipDetailSectionsTitle => 'Seccions i marcadors';
+
+  @override
+  String get tipDetailSectionsText =>
+      'Aquí veus el progrés de cada secció i els marcadors del llibre. Toca una secció per continuar-hi llegint.';
+
+  @override
+  String get tipDetailRereadsTitle => 'Relectures i historial';
+
+  @override
+  String get tipDetailRereadsText =>
+      'A Detalls pots començar una relectura, completa o només d\'algunes seccions, i consultar l\'historial de lectures i de propietat.';
+
+  @override
+  String get tipFormMediaTitle => 'Format i mitjà';
+
+  @override
+  String get tipFormMediaText =>
+      'Indica si el llibre és per llegir, escoltar o totes dues coses. El format físic es tria just a sota.';
+
+  @override
+  String get tipFormPaginationTitle => 'Paginació avançada';
+
+  @override
+  String get tipFormPaginationText =>
+      'Divideix el llibre en seccions amb numeració pròpia (romans, aràbics) i afegeix marcadors per seguir el progrés per parts.';
+
+  @override
+  String get tipFormImprintsTitle => 'Segells i col·leccions';
+
+  @override
+  String get tipFormImprintsText =>
+      'A Detalls hi assignes el segell editorial, les col·leccions i les categories del llibre.';
+
+  @override
+  String get tipShelvesSmartTitle => 'Prestatgeries intel·ligents';
+
+  @override
+  String get tipShelvesSmartText =>
+      'Crea prestatgeries a partir de filtres: s\'actualitzen soles quan afegeixes llibres que hi encaixen.';
+
+  @override
+  String get tipShelvesCategoriesTitle => 'Categories, segells i col·leccions';
+
+  @override
+  String get tipShelvesCategoriesText =>
+      'Des d\'aquí gestiones les teves categories, els segells editorials que cures i les teves col·leccions.';
+
+  @override
+  String get tipStatsAddTitle => 'Afegeix ginys';
+
+  @override
+  String get tipStatsAddText =>
+      'Tria quines estadístiques vols veure: pàgines, ratxes, objectius, mapa d\'activitat i més.';
+
+  @override
+  String get tipStatsArrangeTitle => 'Organitza';
+
+  @override
+  String get tipStatsArrangeText =>
+      'Toca aquí per moure, redimensionar o treure ginys. Torna a tocar per acabar.';
+
+  @override
+  String get tipStatsConfigureTitle => 'Ajusta cada giny';
+
+  @override
+  String get tipStatsConfigureText =>
+      'Alguns ginys tenen un menú ⋮ per triar el període, què mesuren o el llindar. Els objectius s\'editen tocant-los.';
+
+  @override
+  String get tipNext => 'Següent';
+
+  @override
+  String get tipDone => 'Entesos';
+
+  @override
+  String get tipSkipAll => 'Omet els consells';
+
+  @override
+  String get settingsShowTipsAgain => 'Torna a mostrar els consells';
+
+  @override
+  String get settingsShowTipsAgainSub =>
+      'Torna a mostrar els avisos de cada pantalla';
+
+  @override
+  String get settingsTipsReset =>
+      'Els consells tornaran a aparèixer en obrir cada pantalla';
+
+  @override
+  String get tipLibrarySortTitle => 'Ordena';
+
+  @override
+  String get tipLibrarySortText =>
+      'Tria com s\'ordena la biblioteca. Arrossega els criteris per fixar-ne la prioritat i canvia el sentit de cadascun.';
+
+  @override
+  String get tipLibrarySettingsTitle => 'Configuració de la vista';
+
+  @override
+  String get tipLibrarySettingsText =>
+      'Aquí decideixes què mostra cada llibre a la biblioteca. Vegem-ho.';
+
+  @override
+  String get tipDisplayFieldsTitle => 'Camps de cada llibre';
+
+  @override
+  String get tipDisplayFieldsText =>
+      'Activa les dades que vols veure a cada llibre i arrossega-les per la nansa per canviar-ne l\'ordre.';
+
+  @override
+  String get tipDisplayAppSettingsTitle => 'Configuració de l\'app';
+
+  @override
+  String get tipDisplayAppSettingsText =>
+      'Aquest botó porta a tota la configuració: aparença, cerca, emmagatzematge, importació i còpies de seguretat.';
+
+  @override
+  String get tipLibrarySearchAdvancedTitle => 'Cerca avançada';
+
+  @override
+  String get tipLibrarySearchAdvancedText =>
+      'Cerca per camps concrets (títol, autor, editorial, ISBN, idioma, notes o dates de lectura) i filtra a les seves pestanyes per estat, format i mitjà, segell, categoria o col·lecció.';
+
+  @override
+  String get tipLibrarySearchBooleanTitle => 'Cerca booleana';
+
+  @override
+  String get tipLibrarySearchBooleanText =>
+      'Encadena condicions sobre qualsevol camp i tria com es combinen, per al que els filtres no abasten. Una cerca amb filtres es pot desar com a prestatgeria.';
+
+  @override
+  String get whatsNewTitle => 'Novetats';
+
+  @override
+  String whatsNewVersion(String version) {
+    return 'Versió $version';
+  }
+
+  @override
+  String get whatsNewFullNotes =>
+      'Les notes completes de cada versió són a la pàgina de releases d\'Openshelf a GitHub.';
+
+  @override
+  String get whatsNewShowTips => 'Mostra consells per l\'app';
+
+  @override
+  String get whatsNewClose => 'Tanca';
+
+  @override
+  String get whatsNew16AudioTitle => 'Audiollibres i mode mixt';
+
+  @override
+  String get whatsNew16AudioText =>
+      'Registra llibres en paper, en àudio o en tots dos. El progrés mixt combina pàgines i temps, amb un segment per a cada mitjà.';
+
+  @override
+  String get whatsNew16ListeningTitle => 'Estadístiques d\'escolta';
+
+  @override
+  String get whatsNew16ListeningText =>
+      'Temps escoltat, un mapa d\'activitat i objectius d\'escolta al costat dels de lectura.';
+
+  @override
+  String get whatsNew16RereadsTitle => 'Relectures per seccions';
+
+  @override
+  String get whatsNew16RereadsText =>
+      'Les relectures també funcionen per seccions, i l\'historial separa les pàgines llegides del temps escoltat.';
+
+  @override
+  String get whatsNew16FiltersTitle => 'Filtra per mitjà';
+
+  @override
+  String get whatsNew16FiltersText =>
+      'La cerca avançada i les prestatgeries intel·ligents filtren per paper, àudio o mixt.';
+
+  @override
+  String get whatsNew16CropTitle => 'Retall 2:3';
+
+  @override
+  String get whatsNew16CropText =>
+      'Nou format vertical 2:3 en retallar cobertes.';
+
+  @override
+  String get whatsNew17TipsTitle => 'Consells per l\'app';
+
+  @override
+  String get whatsNew17TipsText =>
+      'Cada pantalla pot explicar-ne els controls la primera vegada que l\'obres. Activa\'ls aquí sota o des de la configuració.';
+
+  @override
+  String get whatsNew17StatsTitle => 'Estadístiques per període';
+
+  @override
+  String get whatsNew17StatsText =>
+      'Els widgets de pàgines i de mitjana de pàgines trien el període, hi ha un widget nou de llibres llegits i el mapa d\'activitat té un llindar configurable.';
+
+  @override
+  String get whatsNew17ChineseTitle => 'Xinès simplificat';
+
+  @override
+  String get whatsNew17ChineseText =>
+      'Openshelf ja està en xinès simplificat, i el que falti per traduir en qualsevol idioma apareix en anglès.';
 }

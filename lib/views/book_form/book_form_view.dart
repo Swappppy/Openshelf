@@ -2,6 +2,8 @@ import 'package:drift/drift.dart' hide Column;
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../widgets/tips/tip_tour.dart';
+import '../../models/tips.dart';
 import '../../services/database.dart';
 import '../../controllers/database_provider.dart';
 import '../../controllers/book_form_controller.dart';
@@ -74,6 +76,9 @@ class _BookFormViewState extends ConsumerState<BookFormView>
   PaginationConfig? _paginationConfig;
   Map<int, int>? _segmentProgress;
   bool _isInitializing = true;
+  final _mediaKey = GlobalKey();
+  final _paginationKey = GlobalKey();
+  final _detailsTabKey = GlobalKey();
 
   @override
   void initState() {
@@ -615,7 +620,15 @@ class _BookFormViewState extends ConsumerState<BookFormView>
 
   @override
   Widget build(BuildContext context) {
-    return LoadingOverlay(
+    return TipTourHost(
+      screen: TipScreen.bookForm,
+      active: _tabController.index == 0,
+      targets: {
+        TipId.formMedia: _mediaKey,
+        TipId.formPagination: _paginationKey,
+        TipId.formImprints: _detailsTabKey,
+      },
+      child: LoadingOverlay(
       isLoading: _isProcessingImage,
       message: _processingMessage,
       child: Scaffold(
@@ -645,7 +658,7 @@ class _BookFormViewState extends ConsumerState<BookFormView>
             controller: _tabController,
             tabs: [
               Tab(icon: const Icon(Icons.menu_book_outlined), text: context.l10n.tabMain),
-              Tab(icon: const Icon(Icons.label_outline), text: context.l10n.tabDetails),
+              Tab(key: _detailsTabKey, icon: const Icon(Icons.label_outline), text: context.l10n.tabDetails),
             ],
           ),
         ),
@@ -655,6 +668,8 @@ class _BookFormViewState extends ConsumerState<BookFormView>
             controller: _tabController,
             children: [
               MainTab(
+                mediaKey: _mediaKey,
+                paginationKey: _paginationKey,
                 titleCtrl: _titleCtrl,
                 subtitleCtrl: _subtitleCtrl,
                 authorCtrl: _authorCtrl,
@@ -734,6 +749,7 @@ class _BookFormViewState extends ConsumerState<BookFormView>
             ],
           ),
         ),
+      ),
       ),
     );
   }
