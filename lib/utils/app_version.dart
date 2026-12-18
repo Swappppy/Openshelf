@@ -3,7 +3,7 @@
 /// Kept by hand next to `version:` in pubspec.yaml (a test fails when they
 /// drift apart), so the app needs no extra plugin to know its own version.
 /// Used to decide whether the "What's new" sheet is due after an update.
-const kAppVersion = '1.6.0';
+const kAppVersion = '1.7.0';
 
 /// Compares dotted versions numerically: negative when [a] is older than
 /// [b], zero when equal, positive when newer. Missing parts count as 0 and
